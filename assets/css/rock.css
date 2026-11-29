@@ -40,7 +40,7 @@ html body .ent-hero .gc-btn{background:transparent;border:2px solid #fff;color:#
 html body .ent-hero .gc-btn:hover{background:#fff;color:var(--rk-black);filter:none}
 html body .ent-hero .gc-btn-a{background:var(--rk-amp);border-color:var(--rk-amp);color:var(--rk-black)}
 html body .ent-hero .gc-btn-a:hover{background:#fff;border-color:#fff;color:var(--rk-black)}
-html body .ent-cycle div{background:rgba(18,18,20,.82);border:1px solid rgba(255,255,255,.14);border-left:4px solid var(--rk-amp);border-radius:2px;-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px);box-shadow:none}
+html body .ent-cycle div{background:rgba(18,18,20,.82);border:1px solid rgba(255,255,255,.14);border-radius:2px;-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px);box-shadow:none}
 html body .ent-cycle b{color:#fff}
 html body .ent-cycle span{color:#cfcfd6}
 /* bordo seghettato tra hero e pagina: l'unico elemento "scenico" */
