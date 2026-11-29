@@ -2,11 +2,11 @@
    Regola: le zone di LETTURA restano su sfondo bianco con testo scuro (contrasto alto); il nero sta solo in hero, contatti e footer.
    Arancio su bianco = --rk-amp-ink (#b34700, contrasto 5.5:1); arancio puro (#f58a1f) solo su nero.
    Per tornare indietro: git checkout backup-pre-dark-rock (tag) oppure togliere il link a rock.css da custom.html. */
-:root{--rk-black:#0b0b0c;--rk-iron:#17171a;--rk-amp:#f58a1f;--rk-amp-ink:#b34700;--rk-bone:#f1efeb;--rk-ink:#16161a;--rk-mut:#464650;--rk-line:#d9d7d2;--rk-head:'Big Shoulders Display','Archivo Narrow',Impact,sans-serif;--gc-head:var(--rk-head);--gc-ink:#16161a;--gc-mut:#464650;--gc-soft:#f1efeb;--gc-line:#d9d7d2}
+:root{--rk-black:#0b0b0c;--rk-iron:#17171a;--rk-amp:#f58a1f;--rk-amp-ink:#b34700;--rk-bone:#f1efeb;--rk-ink:#16161a;--rk-mut:#464650;--rk-line:#d9d7d2;--rk-bl:'UnifrakturCook','Pirata One',Georgia,serif;--rk-head:'Big Shoulders Display','Archivo Narrow',Impact,sans-serif;--gc-head:var(--rk-head);--gc-ink:#16161a;--gc-mut:#464650;--gc-soft:#f1efeb;--gc-line:#d9d7d2}
 
 /* titoli: font condensato, maiuscolo */
-html body .gc-h1,html body .gc-h2,html body .page__title,html body .page__content h1,html body .page__content h2{font-family:var(--rk-head)!important;font-weight:800;text-transform:uppercase;letter-spacing:.01em}
-html body .gc-h2,html body .page__content h2{font-size:clamp(2rem,4vw,3.1rem);line-height:1.02;color:var(--rk-ink)}
+html body .gc-h1,html body .gc-h2,html body .page__title,html body .page__content h1,html body .page__content h2{font-family:var(--rk-bl)!important;font-weight:700;text-transform:none;letter-spacing:0}
+html body .gc-h2,html body .page__content h2{font-size:clamp(2.1rem,4vw,3.2rem);line-height:1.12;color:var(--rk-ink)}
 html body .page__content h3{font-family:var(--rk-head)!important;font-weight:700;letter-spacing:.02em}
 
 /* sezioni di lettura: bianco + testo scuro. Barra arancio = intestazione di sezione */
@@ -20,7 +20,7 @@ html body .gc-link:hover{color:var(--rk-amp-ink)}
 
 /* schede: bordo nero in alto (come il battipenna), niente numeri */
 html body .gc-pl{background:#fff;border:1px solid var(--rk-line);border-radius:6px;box-shadow:none}
-html body .gc-pl b{font-family:var(--rk-head);font-weight:800;font-size:1.65rem;line-height:1.05;text-transform:uppercase;color:var(--rk-ink)}
+html body .gc-pl b{font-family:var(--rk-bl);font-weight:700;font-size:1.7rem;line-height:1.12;text-transform:none;color:var(--rk-ink)}
 html body .gc-pl .n{display:none}
 html body .gc-pl ul,html body .gc-pl p{color:var(--rk-mut)}
 
@@ -32,7 +32,7 @@ html body .gc-btn-a:hover,html body .gc-btn-k:hover{background:#fff;border-color
 /* HERO scura */
 html body .ent-hero{background-color:var(--rk-black);color:#fff;min-height:calc(100vh - 80px);min-height:calc(100svh - 80px)}
 html body .ent-hero::before{background:linear-gradient(90deg,rgba(8,8,9,.94) 0%,rgba(8,8,9,.78) 45%,rgba(8,8,9,.3) 100%)}
-html body .ent-hero .gc-h1{color:#fff;font-size:clamp(2.6rem,5.2vw,5rem);line-height:.98;text-shadow:none}
+html body .ent-hero .gc-h1{color:#fff;font-size:clamp(2.4rem,4.6vw,4.4rem);line-height:1.08;text-shadow:none}
 html body .ent-hero .gc-h1 em{color:var(--rk-amp)}
 html body .ent-hero .gc-lead{color:#dcdce2;text-shadow:none}
 html body .ent-hero .gc-eyebrow{color:var(--rk-amp);text-shadow:none}
@@ -71,7 +71,7 @@ html body a:focus-visible,html body .gc-btn:focus-visible{outline:3px solid var(
 
 /* pagine interne: card (servizi/blog), bottoni del tema, link leggibili */
 html body .archive__item{border:1px solid var(--rk-line);border-radius:6px;box-shadow:none;background:#fff}
-html body .archive__item-title,html body .archive__item-title a{font-family:var(--rk-head);font-weight:800;text-transform:uppercase;letter-spacing:.01em;color:var(--rk-ink);font-size:1.5rem;line-height:1.05}
+html body .archive__item-title,html body .archive__item-title a{font-family:var(--rk-bl);font-weight:700;text-transform:none;letter-spacing:0;color:var(--rk-ink);font-size:1.6rem;line-height:1.12}
 html body .archive__item-excerpt{color:var(--rk-mut)}
 html body .page__content .btn,html body .page__content a.btn{background:var(--rk-amp);color:var(--rk-black);border:2px solid var(--rk-amp);border-radius:2px;font-family:var(--rk-head);font-weight:700;font-size:1.15rem;letter-spacing:.06em;text-transform:uppercase;box-shadow:none;opacity:1;margin-top:1.2rem}
 html body .page__content .btn:hover,html body .page__content a.btn:hover{background:var(--rk-black);border-color:var(--rk-black);color:var(--rk-amp)}
