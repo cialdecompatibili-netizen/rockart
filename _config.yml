@@ -161,7 +161,7 @@ defaults:
       type: servizi
     values:
       layout: single
-      author_profile: false
+      author_profile: true
       read_time: true
       share: true
   - scope:
