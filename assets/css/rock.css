@@ -30,7 +30,7 @@ html body .gc-btn-a,html body .gc-btn-k{background:var(--rk-amp);border-color:va
 html body .gc-btn-a:hover,html body .gc-btn-k:hover{background:#fff;border-color:#fff;color:var(--rk-black)}
 
 /* HERO scura */
-html body .ent-hero{background-color:var(--rk-black);color:#fff;min-height:clamp(540px,calc(100svh - 80px),780px);background-position:center 55%}
+html body .ent-hero{background-color:var(--rk-black);color:#fff;min-height:calc(100vh - 80px);min-height:calc(100svh - 80px)}
 html body .ent-hero::before{background:linear-gradient(90deg,rgba(8,8,9,.94) 0%,rgba(8,8,9,.78) 45%,rgba(8,8,9,.3) 100%)}
 html body .ent-hero .gc-h1{color:#fff;font-size:clamp(2.6rem,5.2vw,5rem);line-height:.98;text-shadow:none}
 html body .ent-hero .gc-h1 em{color:var(--rk-amp)}
