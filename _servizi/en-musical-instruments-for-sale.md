@@ -1,4 +1,4 @@
-﻿---
+---
 layout: single
 title: "Musical instruments for sale"
 description: "Electric, acoustic and classical guitars, basses, drums, percussion and accessories."

@@ -1,4 +1,4 @@
-﻿/* ROCK ART - tema dark rock/metal. Caricato da _includes/head/custom.html DOPO gli altri CSS.
+/* ROCK ART - tema dark rock/metal. Caricato da _includes/head/custom.html DOPO gli altri CSS.
    Regola: le zone di LETTURA restano su sfondo bianco con testo scuro (contrasto alto); il nero sta solo in hero, contatti e footer.
    Arancio su bianco = --rk-amp-ink (#b34700, contrasto 5.5:1); arancio puro (#f58a1f) solo su nero.
    Per tornare indietro: git checkout backup-pre-dark-rock (tag) oppure togliere il link a rock.css da custom.html. */

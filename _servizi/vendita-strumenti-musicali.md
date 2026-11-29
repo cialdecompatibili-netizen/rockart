@@ -1,4 +1,4 @@
-﻿---
+---
 layout: single
 title: "Vendita di strumenti musicali"
 description: "Chitarre elettriche, acustiche e classiche, bassi, batterie, percussioni e accessori."

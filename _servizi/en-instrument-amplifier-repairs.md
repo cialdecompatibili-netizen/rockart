@@ -1,4 +1,4 @@
-﻿---
+---
 layout: single
 title: "Repairs for instruments and amplifiers"
 description: "Repairs for musical instruments and amplifiers in the shop in Fonte Nuova (Rome)."

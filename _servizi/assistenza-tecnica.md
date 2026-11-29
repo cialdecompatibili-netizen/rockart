@@ -1,4 +1,4 @@
-﻿---
+---
 layout: single
 title: "Assistenza tecnica"
 description: "Assistenza tecnica per strumenti musicali e amplificatori, direttamente in negozio a Fonte Nuova."

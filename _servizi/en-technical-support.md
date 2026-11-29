@@ -1,4 +1,4 @@
-﻿---
+---
 layout: single
 title: "Technical support"
 description: "Technical support for musical instruments and amplifiers, right in the shop in Fonte Nuova."
