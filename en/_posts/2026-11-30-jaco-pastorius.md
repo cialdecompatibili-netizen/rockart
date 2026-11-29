@@ -1,11 +1,11 @@
 ---
 layout: single
 ref: blog-jaco-pastorius
-title: "Jaco Pastorius: biography, style, bass and records"
+title: "Jaco Pastorius"
 date: 2026-11-30
 permalink: /en/blog/bassists/jaco-pastorius/
 excerpt: "Who is Jaco Pastorius: the fretless bass, Weather Report and the records to start with."
-seo_title: "Jaco Pastorius: biography, style, bass and records"
+seo_title: "Jaco Pastorius"
 seo_description: "Jaco Pastorius: who he is, the fretless Jazz Bass, Donna Lee, Weather Report and the records to hear to discover the most innovative bassist."
 header:
   teaser: /assets/images/artisti/jaco-pastorius.jpg

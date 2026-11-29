@@ -1,11 +1,11 @@
 ---
 layout: single
 ref: blog-freddie-mercury
-title: "Freddie Mercury: biografia, voce, Queen e dischi"
+title: "Freddie Mercury"
 date: 2026-11-30
 permalink: /blog/cantanti/freddie-mercury/
 excerpt: "Chi è Freddie Mercury: la voce dei Queen, i brani più famosi, il Live Aid e i dischi da cui partire."
-seo_title: "Freddie Mercury: biografia, voce, Queen e dischi"
+seo_title: "Freddie Mercury"
 seo_description: "Freddie Mercury dei Queen: chi è, la voce, Bohemian Rhapsody, il Live Aid e i dischi da ascoltare, da A Night at the Opera a Jazz."
 header:
   teaser: /assets/images/artisti/freddie-mercury.jpg

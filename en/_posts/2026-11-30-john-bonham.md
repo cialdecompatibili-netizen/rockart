@@ -1,11 +1,11 @@
 ---
 layout: single
 ref: blog-john-bonham
-title: "John Bonham: biography, style, drums and records"
+title: "John Bonham"
 date: 2026-11-30
 permalink: /en/blog/drummers/john-bonham/
 excerpt: "Who is John Bonham, Led Zeppelin's drummer: sound, groove, solos and the records to start with."
-seo_title: "John Bonham: biography, style, drums and records"
+seo_title: "John Bonham"
 seo_description: "John Bonham of Led Zeppelin: who he is, the Ludwig drum sound, When the Levee Breaks, Moby Dick and the records to hear."
 header:
   teaser: /assets/images/artisti/john-bonham.jpg

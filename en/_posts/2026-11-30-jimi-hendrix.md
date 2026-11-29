@@ -1,11 +1,11 @@
 ---
 layout: single
 ref: blog-jimi-hendrix
-title: "Jimi Hendrix: biography, style, guitar and records"
+title: "Jimi Hendrix"
 date: 2026-11-30
 permalink: /en/blog/guitarists/jimi-hendrix/
 excerpt: "Who is Jimi Hendrix: the upside-down Stratocaster, feedback, the Experience and the records to start with."
-seo_title: "Jimi Hendrix: biography, style, guitar and records"
+seo_title: "Jimi Hendrix"
 seo_description: "Jimi Hendrix: who he is, the left-handed Stratocaster, his sound, Monterey and Woodstock and the records to hear, from Are You Experienced to Electric Ladyland."
 header:
   teaser: /assets/images/artisti/hendrix.jpg

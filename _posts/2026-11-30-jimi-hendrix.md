@@ -1,11 +1,11 @@
 ---
 layout: single
 ref: blog-jimi-hendrix
-title: "Jimi Hendrix: biografia, stile, chitarra e dischi"
+title: "Jimi Hendrix"
 date: 2026-11-30
 permalink: /blog/chitarristi/jimi-hendrix/
 excerpt: "Chi è Jimi Hendrix: la Stratocaster al contrario, il feedback, la Experience e i dischi da cui partire."
-seo_title: "Jimi Hendrix: biografia, stile, chitarra e dischi"
+seo_title: "Jimi Hendrix"
 seo_description: "Jimi Hendrix: chi è, la Stratocaster da mancino, il suono, Monterey e Woodstock e i dischi da ascoltare, da Are You Experienced a Electric Ladyland."
 header:
   teaser: /assets/images/artisti/hendrix.jpg

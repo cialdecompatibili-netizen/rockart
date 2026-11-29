@@ -1,11 +1,11 @@
 ---
 layout: single
 ref: blog-john-bonham
-title: "John Bonham: biografia, stile, batteria e dischi"
+title: "John Bonham"
 date: 2026-11-30
 permalink: /blog/batteristi/john-bonham/
 excerpt: "Chi è John Bonham, il batterista dei Led Zeppelin: suono, groove, assoli e dischi da cui partire."
-seo_title: "John Bonham: biografia, stile, batteria e dischi"
+seo_title: "John Bonham"
 seo_description: "John Bonham dei Led Zeppelin: chi è, il suono della batteria Ludwig, When the Levee Breaks, Moby Dick e i dischi da ascoltare."
 header:
   teaser: /assets/images/artisti/john-bonham.jpg

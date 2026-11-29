@@ -1,11 +1,11 @@
 ---
 layout: single
 ref: blog-freddie-mercury
-title: "Freddie Mercury: biography, voice, Queen and records"
+title: "Freddie Mercury"
 date: 2026-11-30
 permalink: /en/blog/singers/freddie-mercury/
 excerpt: "Who is Freddie Mercury: the voice of Queen, the best-known songs, Live Aid and the records to start with."
-seo_title: "Freddie Mercury: biography, voice, Queen and records"
+seo_title: "Freddie Mercury"
 seo_description: "Freddie Mercury of Queen: who he is, the voice, Bohemian Rhapsody, Live Aid and the records to hear, from A Night at the Opera to Jazz."
 header:
   teaser: /assets/images/artisti/freddie-mercury.jpg
