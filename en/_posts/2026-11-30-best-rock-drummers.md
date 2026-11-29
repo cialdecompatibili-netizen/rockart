@@ -7,6 +7,8 @@ permalink: /en/blog/drummers/best-rock-drummers/
 excerpt: "Ten drummers who made history: technique, groove and records to hear."
 categories:
   - Drummers
+seo_title: "The best rock drummers ever: 10 names"
+seo_description: "Ten drummers who made history, from John Bonham to Neil Peart and Keith Moon: technique, groove and records to hear."
 ---
 
 The drums are the engine of the band. This is a Rock Art selection: ten drummers who made history, with a record or track to start from. It is not an order of merit.

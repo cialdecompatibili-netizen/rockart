@@ -40,9 +40,9 @@ Per trovare hreflang e sitemap: cerca 'hreflang' in _includes e il file sitemap.
 {% endif %}
 
 {% if seo_title %}
-  {% assign seo_title_full = seo_title | append: ' - ' | append: site_name %}
+  {% assign seo_title_full = seo_title | append: ' | Rock Art' %}
 {% else %}
-  {% assign seo_title_full = site_name %}
+  {% assign seo_title_full = 'Rock Art Strumenti Musicali' %}
 {% endif %}
 
 <!-- CMSPush SEO Plugin -->
@@ -68,12 +68,14 @@ Per trovare hreflang e sitemap: cerca 'hreflang' in _includes e il file sitemap.
 <meta property="og:title"       content="{{ seo_title | escape }}">
 <meta property="og:url"         content="{{ seo_url }}">
 <meta property="og:locale"      content="{{ page.locale | default: seo_lang }}">
-<meta property="og:site_name"   content="{{ site_name | escape }}">
+<meta property="og:site_name"   content="Rock Art Strumenti Musicali">
 {% if seo_description %}
   <meta property="og:description" content="{{ seo_description | truncate: 200 | escape }}">
 {% endif %}
 {% if seo_image %}
   <meta property="og:image" content="{{ seo_image | absolute_url }}">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
 {% endif %}
 
 <!-- Twitter Card -->

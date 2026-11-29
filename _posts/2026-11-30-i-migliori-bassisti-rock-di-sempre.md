@@ -7,6 +7,8 @@ permalink: /blog/bassisti/i-migliori-bassisti-rock-di-sempre/
 excerpt: "Dieci bassisti che hanno cambiato il suono delle band: stile, dischi chiave e perché ascoltarli."
 categories:
   - Bassisti
+seo_title: "I migliori bassisti rock di sempre: 10 nomi"
+seo_description: "Dieci bassisti che hanno cambiato il suono delle band, da Jaco Pastorius a Geddy Lee e Lemmy: stile, dischi chiave e perché ascoltarli."
 ---
 
 Il basso si sente poco ma tiene in piedi la canzone. Questa è una scelta di Rock Art: dieci bassisti che hanno cambiato il suono delle loro band, con un disco da cui iniziare. Non è una classifica di valore.

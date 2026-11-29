@@ -7,6 +7,8 @@ permalink: /blog/guide/quando-portare-lamplificatore-in-assistenza/
 excerpt: "Fruscii, ronzii, volume che salta, un canale che muore: i segnali da non ignorare e la regola di sicurezza."
 categories:
   - Guide
+seo_title: "Quando portare l'amplificatore in assistenza"
+seo_description: "I segnali che indicano un problema all'amplificatore, cosa controllare prima di portarlo in assistenza e la regola di sicurezza da non dimenticare."
 ---
 
 Un amplificatore che dà problemi spesso si può sistemare, ma solo se lo si porta prima che il guasto peggiori. Ecco come riconoscere i segnali e cosa puoi controllare da solo.

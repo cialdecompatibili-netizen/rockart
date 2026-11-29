@@ -7,6 +7,8 @@ permalink: /blog/batteristi/i-migliori-batteristi-rock-di-sempre/
 excerpt: "Dieci batteristi che hanno fatto la storia: tecnica, groove e dischi da ascoltare."
 categories:
   - Batteristi
+seo_title: "I migliori batteristi rock di sempre: 10 nomi"
+seo_description: "Dieci batteristi che hanno fatto la storia, da John Bonham a Neil Peart e Keith Moon: tecnica, groove e dischi da ascoltare."
 ---
 
 La batteria è il motore della band. Questa è una scelta di Rock Art: dieci batteristi che hanno fatto la storia, con un disco o un brano da cui iniziare. Non è una classifica di valore.

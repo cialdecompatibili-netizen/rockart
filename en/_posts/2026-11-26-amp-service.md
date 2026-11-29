@@ -9,6 +9,8 @@ categories:
   - Guides
 tr: tradotto
 tr_hash: 1c2rlmo
+seo_title: "When to take your amp in for service"
+seo_description: "The signs of an amplifier problem, what to check before taking it in for service and the safety rule you should never forget."
 ---
 
 A misbehaving amp can often be fixed, but only if you bring it in before the fault gets worse. Here is how to recognise the signs and what you can check yourself.

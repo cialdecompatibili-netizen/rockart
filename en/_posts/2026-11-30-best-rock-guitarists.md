@@ -7,6 +7,8 @@ permalink: /en/blog/guitarists/best-rock-guitarists/
 excerpt: "Ten guitarists who shaped rock, blues and metal: style, records to start with and gear."
 categories:
   - Guitarists
+seo_title: "The best rock guitarists ever: 10 names"
+seo_description: "Ten guitarists who shaped rock, blues and metal: Hendrix, Page, Clapton, Van Halen and more, with a record to start with and the guitars they play."
 ---
 
 Any ranking of the best is subjective. This is a Rock Art selection: ten guitarists who left a mark on rock, blues and metal, with a record to start from for each. It is not an order of merit: begin with whoever intrigues you most.

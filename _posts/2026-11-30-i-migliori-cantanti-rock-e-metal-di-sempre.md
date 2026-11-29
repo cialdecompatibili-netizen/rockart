@@ -7,6 +7,8 @@ permalink: /blog/cantanti/i-migliori-cantanti-rock-e-metal-di-sempre/
 excerpt: "Dieci voci e frontman che hanno fatto la storia di rock e metal: stile, band e dischi chiave."
 categories:
   - Cantanti
+seo_title: "I migliori cantanti rock e metal: 10 voci"
+seo_description: "Dieci voci e frontman che hanno fatto la storia di rock e metal, da Freddie Mercury a Robert Plant e Bruce Dickinson, con un disco da cui iniziare."
 ---
 
 Una voce riconoscibile fa una band. Questa è una scelta di Rock Art: dieci cantanti di rock e metal, con un disco da cui iniziare. Non è una classifica di valore.

@@ -9,6 +9,8 @@ categories:
   - Guides
 tr: tradotto
 tr_hash: q1gr1q
+seo_title: "How to change guitar strings"
+seo_description: "Step-by-step guide: when to change them, one string at a time, how to wind and stretch them, and graphite in the nut for stable tuning."
 ---
 
 Changing strings is the simplest and most useful maintenance you can do yourself. With fresh strings the instrument sounds brighter, responds better to your touch and holds its tuning. Here is how to do it well.

@@ -7,6 +7,8 @@ permalink: /blog/guide/calibro-corde-chitarra-elettrica-9-10-11/
 excerpt: "Cosa significano i numeri, come cambiano tensione e sensazione, e come scegliere in base a scala e accordatura."
 categories:
   - Guide
+seo_title: "Calibro corde chitarra elettrica: 9, 10 o 11"
+seo_description: "Cosa significano i numeri dei calibri, come cambiano tensione e feeling con scala e accordatura, e come scegliere tra nichel e acciaio."
 ---
 
 Sulla confezione delle corde trovi numeri come 9-42, 10-46, 11-49. Capire cosa significano evita di scegliere a caso.

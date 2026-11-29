@@ -7,6 +7,8 @@ permalink: /blog/chitarristi/i-migliori-chitarristi-rock-di-sempre/
 excerpt: "Dieci chitarristi che hanno segnato il rock, il blues e il metal: stile, dischi da cui partire e strumento."
 categories:
   - Chitarristi
+seo_title: "I migliori chitarristi rock di sempre: 10 nomi"
+seo_description: "Dieci chitarristi che hanno segnato rock, blues e metal: Hendrix, Page, Clapton, Van Halen e altri, con il disco da cui iniziare e la chitarra che usano."
 ---
 
 Una classifica dei migliori è sempre soggettiva. Questa è una scelta di Rock Art: dieci chitarristi che hanno lasciato un segno nel rock, nel blues e nel metal, con un disco da cui iniziare per ognuno. Non è un ordine di valore: parti da chi ti incuriosisce di più.

@@ -7,6 +7,8 @@ permalink: /en/blog/bassists/best-rock-bassists/
 excerpt: "Ten bass players who changed how bands sound: style, key records and why to listen."
 categories:
   - Bassists
+seo_title: "The best rock bassists ever: 10 names"
+seo_description: "Ten bass players who changed how bands sound, from Jaco Pastorius to Geddy Lee and Lemmy: style, key records and why to listen."
 ---
 
 The bass is easy to miss but holds the song up. This is a Rock Art selection: ten bass players who changed how their bands sound, with a record to start from. It is not an order of merit.

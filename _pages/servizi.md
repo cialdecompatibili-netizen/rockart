@@ -5,7 +5,8 @@ permalink: /servizi/
 ref: servizi
 author_profile: false
 toc: false
-seo_description: "Assistenza tecnica, liuteria in sede e riparazioni di strumenti e amplificatori a Fonte Nuova (Roma)."
+seo_title: "Servizi: assistenza, liuteria e riparazioni"
+seo_description: "Assistenza tecnica, liuteria in sede, riparazioni di strumenti e amplificatori e vendita di strumenti musicali a Fonte Nuova, vicino a Roma."
 ---
 Assistenza tecnica, liuteria in sede, riparazioni e vendita di strumenti musicali a Fonte Nuova (Roma). Scegli un servizio per leggere i dettagli.
 

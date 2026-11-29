@@ -3,6 +3,8 @@ ref: contatti
 layout: single
 title: "Contatti"
 permalink: /contatti/
+seo_title: "Contatti e indirizzo: Rock Art Fonte Nuova"
+seo_description: "Come raggiungere Rock Art: Via Nomentana 339, Fonte Nuova (Roma). Telefono 06 90024091. Passa in negozio per assistenza, riparazioni e strumenti musicali."
 ---
 
 {%- comment -%}

@@ -7,6 +7,8 @@ locale: en
 tr: tradotto
 tr_hash: 1c27qcn
 permalink: /en/contact/
+seo_title: "Contact and address: Rock Art Fonte Nuova"
+seo_description: "How to reach Rock Art: Via Nomentana 339, Fonte Nuova (Rome). Phone +39 06 90024091. Visit the store for repairs, support and musical instruments."
 ---
 
 {%- comment -%}

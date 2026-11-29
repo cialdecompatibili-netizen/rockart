@@ -7,6 +7,8 @@ permalink: /en/blog/singers/best-rock-and-metal-singers/
 excerpt: "Ten voices and frontmen who shaped rock and metal: style, bands and key records."
 categories:
   - Singers
+seo_title: "The best rock and metal singers: 10 voices"
+seo_description: "Ten voices and frontmen who shaped rock and metal, from Freddie Mercury to Robert Plant and Bruce Dickinson, with a record to start from."
 ---
 
 A recognisable voice makes a band. This is a Rock Art selection: ten rock and metal singers, with a record to start from. It is not an order of merit.

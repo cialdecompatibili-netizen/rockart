@@ -8,5 +8,7 @@ author_profile: false
 classes: wide
 lang: en
 locale: en
+seo_title: "The best rock drummers"
+seo_description: "The greatest drummers in rock history: technique, groove and the records to hear to understand them."
 ---
 {% include lista-categoria.html cat=page.categoria %}

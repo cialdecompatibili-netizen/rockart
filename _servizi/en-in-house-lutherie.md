@@ -2,7 +2,6 @@
 layout: single
 title: "In-house lutherie service"
 description: "Lutherie work on your instrument, done right in the shop in Fonte Nuova."
-seo_description: "Lutherie work on your instrument, done right in the shop in Fonte Nuova."
 ref: sv-servizio-di-liuteria-in-sede
 lang: en
 locale: en
@@ -13,6 +12,8 @@ categories:
   - servizi
 author_profile: true
 tr: tradotto
+seo_title: "In-house lutherie in Fonte Nuova (Rome)"
+seo_description: "In-house lutherie: setups, adjustments and work on guitars and basses in Fonte Nuova, near Rome. Visit the store at Via Nomentana 339."
 ---
 
 The lutherie service is carried out on site, in the shop itself, with no need to send your instrument elsewhere.

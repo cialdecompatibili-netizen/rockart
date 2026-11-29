@@ -7,6 +7,8 @@ permalink: /blog/guide/come-cambiare-le-corde-della-chitarra/
 excerpt: "Quando cambiarle, come montarle e come farle assestare: la guida completa per chitarra elettrica e acustica."
 categories:
   - Guide
+seo_title: "Come cambiare le corde della chitarra"
+seo_description: "Guida passo per passo: quando cambiarle, una corda alla volta, come avvolgerle e stirarle, e la grafite sul capotasto per un'accordatura stabile."
 ---
 
 Cambiare le corde è la manutenzione più semplice e più utile che puoi fare da solo. Con corde nuove lo strumento suona più brillante, risponde meglio al tocco e tiene l'accordatura. Ecco come farlo bene.
