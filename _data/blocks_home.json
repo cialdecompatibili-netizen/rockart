@@ -21,7 +21,7 @@
     "id": "negozio",
     "nome": "Il negozio",
     "enabled": true,
-    "html": "<div class=\"gc\"><section class=\"gc-sec gc-soft\" id=\"negozio\"><div class=\"gc-wrap\"><p class=\"gc-eyebrow\">Il negozio</p><h2 class=\"gc-h2\">Vieni a trovarci</h2><p class=\"gc-lead\">Una parete di chitarre, accessori, amplificatori e il banco per le riparazioni: il negozio si trova in Via Nomentana 339, a Fonte Nuova (Roma).</p><img src=\"__BASEURL__/assets/images/negozio-rockart.jpg\" alt=\"Rock Art Strumenti Musicali\" style=\"max-width:100%;height:auto;border-radius:8px\"></div></section></div>"
+    "html": "<div class=\"gc\"><section class=\"gc-sec gc-soft\" id=\"negozio\"><div class=\"gc-wrap\"><p class=\"gc-eyebrow\">Il negozio</p><h2 class=\"gc-h2\">Vieni a trovarci</h2><p class=\"gc-lead\">Una parete di chitarre, accessori e amplificatori: il negozio si trova in Via Nomentana 339, a Fonte Nuova (Roma).</p><img src=\"__BASEURL__/assets/images/negozio-rockart.jpg\" alt=\"Rock Art Strumenti Musicali\" style=\"max-width:100%;height:auto;border-radius:8px\"></div></section></div>"
   },
   {
     "id": "contatti",

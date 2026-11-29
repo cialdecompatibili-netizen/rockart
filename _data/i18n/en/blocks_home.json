@@ -21,7 +21,7 @@
     "id": "negozio",
     "nome": "Il negozio",
     "enabled": true,
-    "html": "<div class=\"gc\"><section class=\"gc-sec gc-soft\" id=\"negozio\"><div class=\"gc-wrap\"><p class=\"gc-eyebrow\">The shop</p><h2 class=\"gc-h2\">Come and see us</h2><p class=\"gc-lead\">A wall of guitars, accessories, amplifiers and the repair bench: the shop is at Via Nomentana 339, Fonte Nuova (Rome).</p><img src=\"__BASEURL__/assets/images/negozio-rockart.jpg\" alt=\"Rock Art Strumenti Musicali\" style=\"max-width:100%;height:auto;border-radius:8px\"></div></section></div>"
+    "html": "<div class=\"gc\"><section class=\"gc-sec gc-soft\" id=\"negozio\"><div class=\"gc-wrap\"><p class=\"gc-eyebrow\">The shop</p><h2 class=\"gc-h2\">Come and see us</h2><p class=\"gc-lead\">A wall of guitars, accessories and amplifiers: the shop is at Via Nomentana 339, Fonte Nuova (Rome).</p><img src=\"__BASEURL__/assets/images/negozio-rockart.jpg\" alt=\"Rock Art Strumenti Musicali\" style=\"max-width:100%;height:auto;border-radius:8px\"></div></section></div>"
   },
   {
     "id": "contatti",
