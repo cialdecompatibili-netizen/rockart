@@ -4,24 +4,34 @@ ref: blog-amp-service
 title: "Quando portare l'amplificatore in assistenza"
 date: 2026-11-26
 permalink: /blog/guide/quando-portare-lamplificatore-in-assistenza/
-excerpt: "Fruscii, ronzii, volume che salta: i segnali da non ignorare."
+excerpt: "Fruscii, ronzii, volume che salta, un canale che muore: i segnali da non ignorare e la regola di sicurezza."
 categories:
   - Guide
 ---
 
-Un amplificatore che dà problemi spesso si può sistemare, ma solo se lo si porta prima che il guasto peggiori.
+Un amplificatore che dà problemi spesso si può sistemare, ma solo se lo si porta prima che il guasto peggiori. Ecco come riconoscere i segnali e cosa puoi controllare da solo.
 
 ## I segnali più comuni
-- **fruscii o scricchiolii** girando le manopole;
-- **ronzio** continuo che non dipende dallo strumento o dal cavo;
-- **volume che salta** o il suono che va e viene;
-- nessun suono, o suono molto distorto anche con volume basso;
-- odore di bruciato o fusibile che si brucia ripetutamente.
+- **Fruscii o scricchiolii** girando le manopole: di solito sono potenziometri sporchi o consumati.
+- **Ronzio o fruscio continuo** che non dipende da strumento e cavo.
+- **Volume che salta**, suono che va e viene: spesso un contatto (jack, cavo interno, zoccolo).
+- **Un canale che non suona più** o suona molto piano.
+- **Suono spento**, senza acuti, o sempre sporco e "fuzzy", anche con volume basso.
+- **Fischio** o rumore sottile anche senza chitarra collegata: nei modelli a valvole può essere una valvola microfonica.
+- **Fusibile che si brucia** più di una volta, odore di bruciato, fumo: spegni e stacca la spina subito.
 
-## Prima di portarlo
-Prova con un altro cavo e un altro strumento: spesso il problema è lì. Se persiste, spegni e stacca la spina.
+## Cosa controllare prima
+1. Cambia il **cavo** e prova un altro strumento: molti problemi stanno lì.
+2. Prova un altro **altoparlante** o presa, se possibile.
+3. Controlla **volume, canale e interruttori**: sembra banale ma capita.
+4. Nei pedali e nelle uscite, scollega tutto e collega solo chitarra e amplificatore.
 
-## Una regola di sicurezza
-Non aprire l'amplificatore da solo. All'interno, soprattutto nei modelli a valvole, ci sono tensioni pericolose anche a macchina spenta.
+Se il problema resta, non insistere.
+
+## La regola di sicurezza
+**Non aprire l'amplificatore da solo.** Soprattutto nei modelli a valvole, all'interno ci sono tensioni elevate e i condensatori di filtro possono restare carichi anche a macchina spenta e spina staccata. È un rischio serio, non una precauzione teorica.
+
+## Cosa fa l'assistenza
+Pulizia e sostituzione dei potenziometri, controllo di jack, zoccoli e saldature, verifica dei componenti e delle tensioni. Quanto costa e quanto tempo serve dipende dal guasto: serve guardare l'amplificatore.
 
 L'assistenza tecnica e le riparazioni di amplificatori si fanno in negozio, in Via Nomentana 339 a Fonte Nuova.

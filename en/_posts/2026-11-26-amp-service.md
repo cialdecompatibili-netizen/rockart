@@ -4,26 +4,36 @@ ref: blog-amp-service
 title: "When to take your amplifier in for repair"
 date: 2026-11-26
 permalink: /en/blog/guides/amp-service/
-excerpt: "Crackling, hum, cutting-out volume: the signs not to ignore."
+excerpt: "Crackling, hum, cutting-out volume, a dead channel: the signs not to ignore and the key safety rule."
 categories:
   - Guides
 tr: tradotto
-tr_hash: 1jbvw0a
+tr_hash: 1c2rlmo
 ---
 
-A misbehaving amp can often be fixed, but only if you bring it in before the fault gets worse.
+A misbehaving amp can often be fixed, but only if you bring it in before the fault gets worse. Here is how to recognise the signs and what you can check yourself.
 
 ## The most common signs
-- **crackling** when you turn the knobs;
-- constant **hum** that doesn't depend on the guitar or the cable;
-- **volume cutting out** or the sound coming and going;
-- no sound, or heavy distortion even at low volume;
-- a burning smell or a fuse that keeps blowing.
+- **Crackling** when you turn the knobs: usually dirty or worn potentiometers.
+- **Constant hum or hiss** that doesn't depend on the guitar or cable.
+- **Volume cutting out**, sound coming and going: often a contact problem (jack, internal wire, socket).
+- **A channel that no longer works** or is very quiet.
+- **Dull sound**, no highs, or always dirty and "fuzzy", even at low volume.
+- **Squeal** or thin noise even with no guitar plugged in: in tube amps it can be a microphonic tube.
+- **A fuse that keeps blowing**, a burning smell, smoke: switch off and unplug immediately.
 
-## Before you bring it in
-Try another cable and another instrument: the problem is often there. If it persists, switch off and unplug.
+## What to check first
+1. Swap the **cable** and try another instrument: many problems are there.
+2. Try another **speaker** or outlet if you can.
+3. Check **volume, channel and switches**: it sounds trivial but it happens.
+4. With pedals and outputs, disconnect everything and connect only guitar and amp.
 
-## A safety rule
-Never open the amp yourself. Inside, especially in tube models, there are dangerous voltages even when it is switched off.
+If the problem remains, don't push it.
+
+## The safety rule
+**Never open the amp yourself.** Especially in tube amps, there are high voltages inside, and the filter capacitors can stay charged even when the amp is off and unplugged. This is a real risk, not a theoretical precaution.
+
+## What the repair involves
+Cleaning or replacing potentiometers, checking jacks, sockets and solder joints, testing components and voltages. Cost and time depend on the fault: the amp has to be looked at.
 
 Technical support and amplifier repairs are done in the shop, Via Nomentana 339, Fonte Nuova.
