@@ -102,3 +102,15 @@ html body .archive__item{background:rgba(18,18,20,.96);border:1px solid rgba(255
 html body .archive__item-title,html body .archive__item-title a{color:#fff;font-size:1.35rem}
 html body .archive__item-excerpt{color:#cfcfd6;margin-top:.3rem}
 html body .archive__item-teaser img{border-radius:0}
+
+/* servizi e blog: stesse card compatte e scure (regole piu' specifiche del tema) */
+html body .page__related .archive__item,html body .grid__item .archive__item{background:rgba(18,18,20,.96)!important;border:1px solid rgba(255,255,255,.14)!important;border-radius:2px!important;box-shadow:none!important;padding:.85rem 1.2rem!important}
+html body .page__related .archive__item-title,html body .page__related .archive__item-title a{font-family:var(--rk-head)!important;font-size:1.3rem!important;color:#fff!important;margin:0 0 .25rem!important;line-height:1.2}
+html body .page__related .archive__item-excerpt{color:#cfcfd6!important;font-size:.95rem;line-height:1.45;margin:0!important}
+html body .cl-item{background:rgba(18,18,20,.96)!important;border:1px solid rgba(255,255,255,.14)!important;border-radius:2px!important;box-shadow:none!important}
+html body .cl-img:empty,html body .cl-img:not([style]):not(:has(img)){display:none!important}
+html body .cl-body{padding:.85rem 1.2rem!important;gap:.25rem}
+html body .cl-title{font-family:var(--rk-head)!important;font-weight:700;font-size:1.35rem!important;line-height:1.2;color:#fff!important}
+html body .cl-kick,html body .cl-more{color:var(--rk-amp)!important}
+html body .cl-ex{color:#cfcfd6!important}
+html body .cl-meta{color:#9a9aa4!important}
