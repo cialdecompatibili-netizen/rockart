@@ -1,4 +1,4 @@
-﻿{%- include site-name.html -%}
+{%- include site-name.html -%}
 {%- assign lg = include.locale | default: site.locale -%}{%- assign i18n = site.data.i18n[lg] -%}{%- if i18n -%}{%- assign shopnav = i18n.shop_nav -%}{%- assign lg_home = '/' | append: lg | append: '/' -%}{%- else -%}{%- assign shopnav = shopnav -%}{%- assign lg_home = '/' -%}{%- endif -%}
 {%- comment -%}
 =====================================================================================
