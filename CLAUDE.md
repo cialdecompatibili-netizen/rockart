@@ -127,3 +127,13 @@ Tutto da Desktop Commander sul PC di Mirco, con Python. Il connettore GitHub non
 - Si ferma se la repo ha modifiche non committate (foto_sito fa `git add -A`): committarle o usare `--forza`. Se la foto manca non pubblica nulla e lo dice. Opzioni: `--no-foto`, `--no-push`, `--no-api` (watcher Chrome).
 - La foto va online subito: guardarla DOPO su `assets/images/prodotti/<id>.webp` o sul sito e rifarla con `foto_sito.py --repo . --ids <id> --extra "..."` se non va. Dare a Mirco solo l'URL online della categoria e del prodotto.
 - Copia del template: l'originale e' `Desktop\gemini_auto\core\prodotto.py`; se si corregge uno, allineare l'altro.
+
+
+## Articoli sugli artisti (regola di Mirco, 30/11/2026)
+- Un articolo per artista, nella categoria del suo ruolo: Chitarristi, Bassisti, Batteristi, Cantanti (Handpan e altre categorie di strumenti a parte). IT + EN, permalink /blog/<categoria>/<nome>/ e /en/blog/<categoria-en>/<nome>/.
+- TITOLO (`title`) e TAG TITLE (`seo_title`) = SOLO il nome dell'artista ("Jimi Hendrix"), niente sottotitoli. Le parole chiave (biografia, stile, chitarra, dischi) vanno nell'`excerpt` e nella `seo_description`.
+- Il tag title del sito finisce con " - Rock Art" (trattino, MAI "|"): `_includes/seo.html`. Nessun "|" nei titoli.
+- Foto: solo Wikimedia Commons con licenza libera, scaricata in assets/images/artisti/, con autore + licenza + link Commons nella didascalia (`<figure class="art-foto">`). Se non c'e' una foto libera, articolo senza foto. Nel front matter `header: teaser: /assets/images/artisti/<file>.jpg` (senza, la lista categoria non mostra l'anteprima).
+- Struttura testo: introduzione, stile, storia/band, strumenti, dischi da ascoltare, link a setup/vendita/assistenza e alla classifica. Solo fatti sicuri, niente prezzi o promesse sul negozio.
+- Dopo ogni articolo: `python automation/permalink_articoli.py --apply`, `python automation/allinea_hash.py en`, `..\pubblica.ps1 -Tutto`, verifica online. Script di esempio: claudetemp\artisti5.py e artisti6_page.py.
+- Le categorie senza articoli restano `noindex: true`; si toglie col primo articolo.
