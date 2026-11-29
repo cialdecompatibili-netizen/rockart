@@ -1,0 +1,49 @@
+---
+layout: single
+ref: blog-i-migliori-chitarristi-rock-di-sempre
+title: "The best rock guitarists ever: 10 names to know"
+date: 2026-11-30
+permalink: /en/blog/guitarists/best-rock-guitarists/
+excerpt: "Ten guitarists who shaped rock, blues and metal: style, records to start with and gear."
+categories:
+  - Guitarists
+---
+
+Any ranking of the best is subjective. This is a Rock Art selection: ten guitarists who left a mark on rock, blues and metal, with a record to start from for each. It is not an order of merit: begin with whoever intrigues you most.
+
+## 1. Jimi Hendrix
+With the Experience he rewrote what an electric guitar could sound like: feedback, wah and a Stratocaster played left-handed. Record: Are You Experienced (1967).
+
+## 2. Jimmy Page
+Guitarist and producer of Led Zeppelin, a master of riffs and layered arrangements, often with a Gibson Les Paul. Record: Led Zeppelin IV (1971).
+
+## 3. Eric Clapton
+From British blues with Cream to a very long solo career: expressive phrasing and a warm tone. Record: Layla and Other Assorted Love Songs (Derek and the Dominos, 1970).
+
+## 4. Eddie Van Halen
+He made tapping famous and changed how electric guitars are built and modified. Record: Van Halen (1978).
+
+## 5. David Gilmour
+Of Pink Floyd: few notes but instantly recognisable, with long bends and melodic solos. Records: The Dark Side of the Moon (1973), The Wall (1979).
+
+## 6. Brian May
+Of Queen: he plays the Red Special, built with his father, and creates guitar orchestras in the studio. Record: A Night at the Opera (1975).
+
+## 7. Tony Iommi
+Of Black Sabbath: his heavy, dark riffs are considered a foundation of heavy metal. Record: Paranoid (1970).
+
+## 8. Slash
+Of Guns N' Roses: melodic blues-rock solos with a Les Paul. Record: Appetite for Destruction (1987).
+
+## 9. Angus Young
+Of AC/DC: simple, powerful riffs on a Gibson SG and unmatched live energy. Record: Back in Black (1980).
+
+## 10. Stevie Ray Vaughan
+The Texas bluesman who brought blues back to a large audience in the 80s, on a Stratocaster. Record: Texas Flood (1983).
+
+## How to use this list
+Listen to one record per artist and note what strikes you: the sound, the rhythm, the voice. Then move on to the other records. Remember it is a selection, not an absolute truth.
+
+Want the sound of one of these guitarists? It all starts with a well-set-up guitar: read what a [setup](/en/blog/guides/guitar-setup/) is and bring your instrument in for a check.
+
+See also the other lists: [guitarists](/en/blog/guitarists/), [bassists](/en/blog/bassists/), [drummers](/en/blog/drummers/), [singers](/en/blog/singers/).
