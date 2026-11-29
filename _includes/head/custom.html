@@ -569,3 +569,12 @@ document.addEventListener('DOMContentLoaded',function(){
   c.appendChild(b);
 });
 </script>
+
+<script>
+/* hero adattiva: misura l'header reale e lo toglie dall'altezza dello schermo */
+(function(){
+  function m(){var h=document.querySelector('.nv-header')||document.querySelector('.masthead');
+    document.documentElement.style.setProperty('--hdr',(h?h.getBoundingClientRect().height:80)+'px');}
+  document.addEventListener('DOMContentLoaded',m);window.addEventListener('load',m);window.addEventListener('resize',m);
+})();
+</script>
