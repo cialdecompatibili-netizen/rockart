@@ -1,4 +1,4 @@
----
+﻿---
 layout: single
 title: "Riparazioni di strumenti e amplificatori"
 description: "Riparazioni di strumenti musicali e amplificatori in negozio a Fonte Nuova (Roma)."
@@ -8,7 +8,7 @@ ordine: 3
 in_home: true
 categories:
   - servizi
-author_profile: false
+author_profile: true
 ---
 
 Rock Art ripara strumenti musicali e amplificatori.

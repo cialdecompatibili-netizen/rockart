@@ -1,4 +1,4 @@
----
+﻿---
 layout: single
 title: "Musical instruments for sale"
 description: "Electric, acoustic and classical guitars, basses, drums, percussion and accessories."
@@ -11,7 +11,7 @@ ordine: 4
 in_home: false
 categories:
   - servizi
-author_profile: false
+author_profile: true
 tr: tradotto
 ---
 

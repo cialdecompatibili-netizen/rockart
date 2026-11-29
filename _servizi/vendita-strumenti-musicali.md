@@ -1,4 +1,4 @@
----
+﻿---
 layout: single
 title: "Vendita di strumenti musicali"
 description: "Chitarre elettriche, acustiche e classiche, bassi, batterie, percussioni e accessori."
@@ -8,7 +8,7 @@ ordine: 4
 in_home: true
 categories:
   - servizi
-author_profile: false
+author_profile: true
 ---
 
 In negozio trovi chitarre elettriche, acustiche e classiche, bassi, batterie, percussioni e accessori.

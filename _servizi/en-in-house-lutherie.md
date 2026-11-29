@@ -1,4 +1,4 @@
----
+﻿---
 layout: single
 title: "In-house lutherie service"
 description: "Lutherie work on your instrument, done right in the shop in Fonte Nuova."
@@ -11,7 +11,7 @@ ordine: 2
 in_home: false
 categories:
   - servizi
-author_profile: false
+author_profile: true
 tr: tradotto
 ---
 

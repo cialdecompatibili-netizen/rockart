@@ -1,4 +1,4 @@
----
+﻿---
 layout: single
 title: "Servizio di liuteria in sede"
 description: "Interventi di liuteria sul tuo strumento, fatti direttamente in negozio a Fonte Nuova."
@@ -8,7 +8,7 @@ ordine: 2
 in_home: true
 categories:
   - servizi
-author_profile: false
+author_profile: true
 ---
 
 Il servizio di liuteria si svolge in sede, cio&egrave; direttamente nel negozio, senza mandare lo strumento altrove.

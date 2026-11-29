@@ -1,4 +1,4 @@
----
+﻿---
 layout: single
 title: "Technical support"
 description: "Technical support for musical instruments and amplifiers, right in the shop in Fonte Nuova."
@@ -11,7 +11,7 @@ ordine: 1
 in_home: false
 categories:
   - servizi
-author_profile: false
+author_profile: true
 tr: tradotto
 ---
 

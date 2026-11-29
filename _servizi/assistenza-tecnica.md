@@ -1,4 +1,4 @@
----
+﻿---
 layout: single
 title: "Assistenza tecnica"
 description: "Assistenza tecnica per strumenti musicali e amplificatori, direttamente in negozio a Fonte Nuova."
@@ -8,7 +8,7 @@ ordine: 1
 in_home: true
 categories:
   - servizi
-author_profile: false
+author_profile: true
 ---
 
 L'assistenza tecnica di Rock Art riguarda gli strumenti musicali e gli amplificatori. Si fa in negozio, in Via Nomentana 339 a Fonte Nuova (Roma).

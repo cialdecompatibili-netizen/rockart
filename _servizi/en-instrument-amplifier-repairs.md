@@ -1,4 +1,4 @@
----
+﻿---
 layout: single
 title: "Repairs for instruments and amplifiers"
 description: "Repairs for musical instruments and amplifiers in the shop in Fonte Nuova (Rome)."
@@ -11,7 +11,7 @@ ordine: 3
 in_home: false
 categories:
   - servizi
-author_profile: false
+author_profile: true
 tr: tradotto
 ---
 
