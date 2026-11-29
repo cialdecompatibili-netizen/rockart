@@ -1,0 +1,70 @@
+/* ROCK ART - tema dark rock/metal. Caricato da _includes/head/custom.html DOPO gli altri CSS.
+   Regola: le zone di LETTURA restano su sfondo bianco con testo scuro (contrasto alto); il nero sta solo in hero, contatti e footer.
+   Arancio su bianco = --rk-amp-ink (#b34700, contrasto 5.5:1); arancio puro (#f58a1f) solo su nero.
+   Per tornare indietro: git checkout backup-pre-dark-rock (tag) oppure togliere il link a rock.css da custom.html. */
+:root{--rk-black:#0b0b0c;--rk-iron:#17171a;--rk-amp:#f58a1f;--rk-amp-ink:#b34700;--rk-bone:#f1efeb;--rk-ink:#16161a;--rk-mut:#464650;--rk-line:#d9d7d2;--rk-head:'Big Shoulders Display','Archivo Narrow',Impact,sans-serif;--gc-head:var(--rk-head);--gc-ink:#16161a;--gc-mut:#464650;--gc-soft:#f1efeb;--gc-line:#d9d7d2}
+
+/* titoli: font condensato, maiuscolo */
+html body .gc-h1,html body .gc-h2,html body .page__title,html body .page__content h1,html body .page__content h2{font-family:var(--rk-head)!important;font-weight:800;text-transform:uppercase;letter-spacing:.01em}
+html body .gc-h2,html body .page__content h2{font-size:clamp(2rem,4vw,3.1rem);line-height:1.02;color:var(--rk-ink)}
+html body .page__content h3{font-family:var(--rk-head)!important;font-weight:700;letter-spacing:.02em}
+
+/* sezioni di lettura: bianco + testo scuro. Barra arancio = intestazione di sezione */
+html body .gc-sec{background:#fff;color:var(--rk-ink)}
+html body .gc-sec.gc-soft{background:var(--rk-bone)}
+html body .gc-sec .gc-h2{padding-left:.9rem;border-left:6px solid var(--rk-amp)}
+html body .gc-eyebrow{font-family:var(--gc-sans);font-weight:600;font-size:.95rem;letter-spacing:.02em;text-transform:none;color:var(--rk-amp-ink)}
+html body .gc-lead{color:var(--rk-mut)}
+html body .gc-link{color:var(--rk-ink);border-bottom:3px solid var(--rk-amp)}
+html body .gc-link:hover{color:var(--rk-amp-ink)}
+
+/* schede: bordo nero in alto (come il battipenna), niente numeri */
+html body .gc-pl{background:#fff;border:1px solid var(--rk-line);border-top:5px solid var(--rk-black);border-radius:2px;box-shadow:none}
+html body .gc-pl b{font-family:var(--rk-head);font-weight:800;font-size:1.65rem;line-height:1.05;text-transform:uppercase;color:var(--rk-ink)}
+html body .gc-pl .n{display:none}
+html body .gc-pl ul,html body .gc-pl p{color:var(--rk-mut)}
+
+/* bottoni */
+html body .gc-btn{border-radius:2px;font-family:var(--rk-head);font-weight:700;font-size:1.15rem;letter-spacing:.06em;text-transform:uppercase;min-height:50px}
+html body .gc-btn-a,html body .gc-btn-k{background:var(--rk-amp);border-color:var(--rk-amp);color:var(--rk-black);text-shadow:none}
+html body .gc-btn-a:hover,html body .gc-btn-k:hover{background:#fff;border-color:#fff;color:var(--rk-black)}
+
+/* HERO scura */
+html body .ent-hero{background-color:var(--rk-black);color:#fff}
+html body .ent-hero::before{background:linear-gradient(90deg,rgba(8,8,9,.94) 0%,rgba(8,8,9,.78) 45%,rgba(8,8,9,.3) 100%)}
+html body .ent-hero .gc-h1{color:#fff;font-size:clamp(2.6rem,5.2vw,5rem);line-height:.98;text-shadow:none}
+html body .ent-hero .gc-h1 em{color:var(--rk-amp)}
+html body .ent-hero .gc-lead{color:#dcdce2;text-shadow:none}
+html body .ent-hero .gc-eyebrow{color:var(--rk-amp);text-shadow:none}
+html body .ent-hero .gc-btn{background:transparent;border:2px solid #fff;color:#fff;filter:none;-webkit-backdrop-filter:none;backdrop-filter:none;text-shadow:none}
+html body .ent-hero .gc-btn:hover{background:#fff;color:var(--rk-black);filter:none}
+html body .ent-hero .gc-btn-a{background:var(--rk-amp);border-color:var(--rk-amp);color:var(--rk-black)}
+html body .ent-hero .gc-btn-a:hover{background:#fff;border-color:#fff;color:var(--rk-black)}
+html body .ent-cycle div{background:rgba(18,18,20,.82);border:1px solid rgba(255,255,255,.14);border-left:4px solid var(--rk-amp);border-radius:2px;-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px);box-shadow:none}
+html body .ent-cycle b{color:#fff}
+html body .ent-cycle span{color:#cfcfd6}
+/* bordo seghettato tra hero e pagina: l'unico elemento "scenico" */
+html body .ent-hero::after{content:"";position:absolute;left:0;right:0;bottom:-1px;height:16px;z-index:2;pointer-events:none;background:linear-gradient(135deg,#fff 25%,transparent 25%) 0 0/32px 32px,linear-gradient(225deg,#fff 25%,transparent 25%) 0 0/32px 32px}
+@media(max-width:900px){html body .ent-hero::before{background:linear-gradient(180deg,rgba(8,8,9,.92),rgba(8,8,9,.8))}}
+
+/* fascia contatti (.gc-dark = nome storico) ora nera */
+html body .gc-sec.gc-dark{background:var(--rk-black);color:#fff;border-top:4px solid var(--rk-amp)}
+html body .gc-dark .gc-h2{color:#fff;border-left:0;padding-left:0}
+html body .gc-dark .gc-lead{color:#d6d6dc}
+html body .gc-dark .gc-lead a{color:var(--rk-amp)}
+html body .gc-dark .gc-eyebrow{color:var(--rk-amp)}
+html body .gc-dark .gc-btn{background:var(--rk-amp);border-color:var(--rk-amp);color:var(--rk-black)}
+html body .gc-dark .gc-btn:hover{background:#fff;border-color:#fff;color:var(--rk-black)}
+
+/* menu: bianco (il logo ha la chitarra nera) + filo arancio */
+html body .nv-header{border-bottom:4px solid var(--rk-amp)}
+html body .nv__link{font-weight:600}
+
+/* footer nero */
+html body .page__footer,html body .page__footer footer,html body .page__footer-follow,html body .page__footer-copyright{background:var(--rk-black)!important}
+html body .page__footer{border-top:4px solid var(--rk-amp)!important}
+html body .page__footer-follow ul li,html body .page__footer-follow ul li a,html body .page__footer-follow strong,html body .page__footer-copyright a,html body .page__footer-copyright,html body .page__footer-custom{color:#bdbdc5!important}
+html body .page__footer-follow ul li a:hover,html body .page__footer-copyright a:hover{color:var(--rk-amp)!important}
+
+/* focus visibile */
+html body a:focus-visible,html body .gc-btn:focus-visible{outline:3px solid var(--rk-amp);outline-offset:3px}
