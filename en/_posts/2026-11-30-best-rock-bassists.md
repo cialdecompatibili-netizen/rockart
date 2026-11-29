@@ -3,12 +3,14 @@ layout: single
 ref: blog-i-migliori-bassisti-rock-di-sempre
 title: "The best rock bassists ever: 10 names to know"
 date: 2026-11-30
-permalink: /en/blog/bassists/best-rock-bassists/
+permalink: /en/blog/rankings/best-rock-bassists/
 excerpt: "Ten bass players who changed how bands sound: style, key records and why to listen."
 categories:
-  - Bassists
+  - Rankings
 seo_title: "The best rock bassists ever: 10 names"
 seo_description: "Ten bass players who changed how bands sound, from Jaco Pastorius to Geddy Lee and Lemmy: style, key records and why to listen."
+tr: tradotto
+tr_hash: 13qaa0u
 ---
 
 The bass is easy to miss but holds the song up. This is a Rock Art selection: ten bass players who changed how their bands sound, with a record to start from. It is not an order of merit.
@@ -48,4 +50,4 @@ Listen to one record per artist and note what strikes you: the sound, the rhythm
 
 A well-set-up bass sounds better than an expensive, warped one: read what a [setup](/en/blog/guides/guitar-setup/) is, or come try basses in store.
 
-See also the other lists: [guitarists](/en/blog/guitarists/), [bassists](/en/blog/bassists/), [drummers](/en/blog/drummers/), [singers](/en/blog/singers/).
+See also the other rankings: [guitarists](/en/blog/rankings/best-rock-guitarists/), [bassists](/en/blog/rankings/best-rock-bassists/), [drummers](/en/blog/rankings/best-rock-drummers/), [singers](/en/blog/rankings/best-rock-and-metal-singers/).

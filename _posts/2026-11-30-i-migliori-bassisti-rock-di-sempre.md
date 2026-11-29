@@ -3,10 +3,10 @@ layout: single
 ref: blog-i-migliori-bassisti-rock-di-sempre
 title: "I migliori bassisti rock di sempre: 10 nomi da conoscere"
 date: 2026-11-30
-permalink: /blog/bassisti/i-migliori-bassisti-rock-di-sempre/
+permalink: /blog/classifiche/i-migliori-bassisti-rock-di-sempre/
 excerpt: "Dieci bassisti che hanno cambiato il suono delle band: stile, dischi chiave e perché ascoltarli."
 categories:
-  - Bassisti
+  - Classifiche
 seo_title: "I migliori bassisti rock di sempre: 10 nomi"
 seo_description: "Dieci bassisti che hanno cambiato il suono delle band, da Jaco Pastorius a Geddy Lee e Lemmy: stile, dischi chiave e perché ascoltarli."
 ---
@@ -48,4 +48,4 @@ Ascolta un disco per artista e annota cosa ti colpisce: il suono, il ritmo, la v
 
 Un basso regolato bene suona meglio di uno costoso e storto: leggi cos'è il [setup](/blog/guide/che-cose-il-setup-di-una-chitarra/) o passa in negozio a provare i bassi.
 
-Vedi anche le altre liste: [chitarristi](/blog/chitarristi/), [bassisti](/blog/bassisti/), [batteristi](/blog/batteristi/), [cantanti](/blog/cantanti/).
+Vedi anche le altre classifiche: [chitarristi](/blog/classifiche/i-migliori-chitarristi-rock-di-sempre/), [bassisti](/blog/classifiche/i-migliori-bassisti-rock-di-sempre/), [batteristi](/blog/classifiche/i-migliori-batteristi-rock-di-sempre/), [cantanti](/blog/classifiche/i-migliori-cantanti-rock-e-metal-di-sempre/).

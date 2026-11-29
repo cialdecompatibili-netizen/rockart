@@ -29,7 +29,7 @@ Da Rock Art, in Via Nomentana 339 a Fonte Nuova (Roma), puoi vedere e provare gl
 - **Accessori:** per suonare, accordare e mantenere lo strumento.
 
 ## Come scegliere lo strumento giusto
-Il genere che vuoi suonare conta più del prezzo. Ti aiutano due guide: [come scegliere la prima chitarra](/blog/guide/come-scegliere-la-prima-chitarra/) e [il calibro delle corde](/blog/guide/calibro-corde-chitarra-elettrica-9-10-11/). Se vuoi ispirarti, guarda i [migliori chitarristi rock](/blog/chitarristi/i-migliori-chitarristi-rock-di-sempre/).
+Il genere che vuoi suonare conta più del prezzo. Ti aiutano due guide: [come scegliere la prima chitarra](/blog/guide/come-scegliere-la-prima-chitarra/) e [il calibro delle corde](/blog/guide/calibro-corde-chitarra-elettrica-9-10-11/). Se vuoi ispirarti, guarda i [migliori chitarristi rock](/blog/classifiche/i-migliori-chitarristi-rock-di-sempre/).
 
 ## Provarlo prima di comprare
 Un buono strumento deve essere comodo in mano: dimensione, manico, peso. In negozio puoi provarlo e farti spiegare le differenze. Se qualcosa non ti convince, spesso basta una regolazione: [setup](/blog/guide/che-cose-il-setup-di-una-chitarra/).

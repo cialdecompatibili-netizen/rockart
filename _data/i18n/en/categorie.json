@@ -26,5 +26,13 @@
   {
     "nome": "Singers",
     "descrizione": "The voices and frontmen who shaped rock and metal: style, bands and key records."
+  },
+  {
+    "nome": "Rankings",
+    "descrizione": "Lists of the best rock and metal guitarists, bassists, drummers and singers."
+  },
+  {
+    "nome": "Handpan",
+    "descrizione": "The handpan: how it sounds, how to choose one and how to look after it."
   }
 ]

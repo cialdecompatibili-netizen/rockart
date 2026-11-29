@@ -3,10 +3,10 @@ layout: single
 ref: blog-i-migliori-batteristi-rock-di-sempre
 title: "I migliori batteristi rock di sempre: 10 nomi da conoscere"
 date: 2026-11-30
-permalink: /blog/batteristi/i-migliori-batteristi-rock-di-sempre/
+permalink: /blog/classifiche/i-migliori-batteristi-rock-di-sempre/
 excerpt: "Dieci batteristi che hanno fatto la storia: tecnica, groove e dischi da ascoltare."
 categories:
-  - Batteristi
+  - Classifiche
 seo_title: "I migliori batteristi rock di sempre: 10 nomi"
 seo_description: "Dieci batteristi che hanno fatto la storia, da John Bonham a Neil Peart e Keith Moon: tecnica, groove e dischi da ascoltare."
 ---
@@ -48,4 +48,4 @@ Ascolta un disco per artista e annota cosa ti colpisce: il suono, il ritmo, la v
 
 Una batteria suona bene solo se pelli, accordatura e hardware sono a posto: in negozio trovi batterie e percussioni da provare.
 
-Vedi anche le altre liste: [chitarristi](/blog/chitarristi/), [bassisti](/blog/bassisti/), [batteristi](/blog/batteristi/), [cantanti](/blog/cantanti/).
+Vedi anche le altre classifiche: [chitarristi](/blog/classifiche/i-migliori-chitarristi-rock-di-sempre/), [bassisti](/blog/classifiche/i-migliori-bassisti-rock-di-sempre/), [batteristi](/blog/classifiche/i-migliori-batteristi-rock-di-sempre/), [cantanti](/blog/classifiche/i-migliori-cantanti-rock-e-metal-di-sempre/).

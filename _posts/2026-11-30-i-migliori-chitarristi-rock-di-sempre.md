@@ -3,10 +3,10 @@ layout: single
 ref: blog-i-migliori-chitarristi-rock-di-sempre
 title: "I migliori chitarristi rock di sempre: 10 nomi da conoscere"
 date: 2026-11-30
-permalink: /blog/chitarristi/i-migliori-chitarristi-rock-di-sempre/
+permalink: /blog/classifiche/i-migliori-chitarristi-rock-di-sempre/
 excerpt: "Dieci chitarristi che hanno segnato il rock, il blues e il metal: stile, dischi da cui partire e strumento."
 categories:
-  - Chitarristi
+  - Classifiche
 seo_title: "I migliori chitarristi rock di sempre: 10 nomi"
 seo_description: "Dieci chitarristi che hanno segnato rock, blues e metal: Hendrix, Page, Clapton, Van Halen e altri, con il disco da cui iniziare e la chitarra che usano."
 ---
@@ -48,4 +48,4 @@ Ascolta un disco per artista e annota cosa ti colpisce: il suono, il ritmo, la v
 
 Vuoi il suono di uno di questi chitarristi? Parte tutto da una chitarra regolata bene: scopri come funziona il [setup](/blog/guide/che-cose-il-setup-di-una-chitarra/) e porta lo strumento in negozio per un controllo.
 
-Vedi anche le altre liste: [chitarristi](/blog/chitarristi/), [bassisti](/blog/bassisti/), [batteristi](/blog/batteristi/), [cantanti](/blog/cantanti/).
+Vedi anche le altre classifiche: [chitarristi](/blog/classifiche/i-migliori-chitarristi-rock-di-sempre/), [bassisti](/blog/classifiche/i-migliori-bassisti-rock-di-sempre/), [batteristi](/blog/classifiche/i-migliori-batteristi-rock-di-sempre/), [cantanti](/blog/classifiche/i-migliori-cantanti-rock-e-metal-di-sempre/).

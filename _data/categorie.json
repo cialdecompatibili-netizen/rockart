@@ -26,5 +26,13 @@
   {
     "nome": "Cantanti",
     "descrizione": "Le voci e i frontman che hanno fatto la storia di rock e metal: stile, band e dischi chiave."
+  },
+  {
+    "nome": "Classifiche",
+    "descrizione": "Le liste dei migliori chitarristi, bassisti, batteristi e cantanti del rock e del metal."
+  },
+  {
+    "nome": "Handpan",
+    "descrizione": "Lo strumento handpan: come suona, come si sceglie e come si cura."
   }
 ]

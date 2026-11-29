@@ -3,12 +3,14 @@ layout: single
 ref: blog-i-migliori-batteristi-rock-di-sempre
 title: "The best rock drummers ever: 10 names to know"
 date: 2026-11-30
-permalink: /en/blog/drummers/best-rock-drummers/
+permalink: /en/blog/rankings/best-rock-drummers/
 excerpt: "Ten drummers who made history: technique, groove and records to hear."
 categories:
-  - Drummers
+  - Rankings
 seo_title: "The best rock drummers ever: 10 names"
 seo_description: "Ten drummers who made history, from John Bonham to Neil Peart and Keith Moon: technique, groove and records to hear."
+tr: tradotto
+tr_hash: 6alhps
 ---
 
 The drums are the engine of the band. This is a Rock Art selection: ten drummers who made history, with a record or track to start from. It is not an order of merit.
@@ -48,4 +50,4 @@ Listen to one record per artist and note what strikes you: the sound, the rhythm
 
 A drum kit only sounds good when heads, tuning and hardware are right: in store you can try kits and percussion.
 
-See also the other lists: [guitarists](/en/blog/guitarists/), [bassists](/en/blog/bassists/), [drummers](/en/blog/drummers/), [singers](/en/blog/singers/).
+See also the other rankings: [guitarists](/en/blog/rankings/best-rock-guitarists/), [bassists](/en/blog/rankings/best-rock-bassists/), [drummers](/en/blog/rankings/best-rock-drummers/), [singers](/en/blog/rankings/best-rock-and-metal-singers/).

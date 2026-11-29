@@ -3,10 +3,10 @@ layout: single
 ref: blog-i-migliori-cantanti-rock-e-metal-di-sempre
 title: "I migliori cantanti rock e metal di sempre: 10 voci da conoscere"
 date: 2026-11-30
-permalink: /blog/cantanti/i-migliori-cantanti-rock-e-metal-di-sempre/
+permalink: /blog/classifiche/i-migliori-cantanti-rock-e-metal-di-sempre/
 excerpt: "Dieci voci e frontman che hanno fatto la storia di rock e metal: stile, band e dischi chiave."
 categories:
-  - Cantanti
+  - Classifiche
 seo_title: "I migliori cantanti rock e metal: 10 voci"
 seo_description: "Dieci voci e frontman che hanno fatto la storia di rock e metal, da Freddie Mercury a Robert Plant e Bruce Dickinson, con un disco da cui iniziare."
 ---
@@ -48,4 +48,4 @@ Ascolta un disco per artista e annota cosa ti colpisce: il suono, il ritmo, la v
 
 Chi canta ha bisogno di un buon amplificatore e di un microfono adatto: in negozio puoi chiedere consiglio.
 
-Vedi anche le altre liste: [chitarristi](/blog/chitarristi/), [bassisti](/blog/bassisti/), [batteristi](/blog/batteristi/), [cantanti](/blog/cantanti/).
+Vedi anche le altre classifiche: [chitarristi](/blog/classifiche/i-migliori-chitarristi-rock-di-sempre/), [bassisti](/blog/classifiche/i-migliori-bassisti-rock-di-sempre/), [batteristi](/blog/classifiche/i-migliori-batteristi-rock-di-sempre/), [cantanti](/blog/classifiche/i-migliori-cantanti-rock-e-metal-di-sempre/).

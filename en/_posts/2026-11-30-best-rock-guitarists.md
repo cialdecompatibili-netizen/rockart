@@ -3,12 +3,14 @@ layout: single
 ref: blog-i-migliori-chitarristi-rock-di-sempre
 title: "The best rock guitarists ever: 10 names to know"
 date: 2026-11-30
-permalink: /en/blog/guitarists/best-rock-guitarists/
+permalink: /en/blog/rankings/best-rock-guitarists/
 excerpt: "Ten guitarists who shaped rock, blues and metal: style, records to start with and gear."
 categories:
-  - Guitarists
+  - Rankings
 seo_title: "The best rock guitarists ever: 10 names"
 seo_description: "Ten guitarists who shaped rock, blues and metal: Hendrix, Page, Clapton, Van Halen and more, with a record to start with and the guitars they play."
+tr: tradotto
+tr_hash: 1oane9c
 ---
 
 Any ranking of the best is subjective. This is a Rock Art selection: ten guitarists who left a mark on rock, blues and metal, with a record to start from for each. It is not an order of merit: begin with whoever intrigues you most.
@@ -48,4 +50,4 @@ Listen to one record per artist and note what strikes you: the sound, the rhythm
 
 Want the sound of one of these guitarists? It all starts with a well-set-up guitar: read what a [setup](/en/blog/guides/guitar-setup/) is and bring your instrument in for a check.
 
-See also the other lists: [guitarists](/en/blog/guitarists/), [bassists](/en/blog/bassists/), [drummers](/en/blog/drummers/), [singers](/en/blog/singers/).
+See also the other rankings: [guitarists](/en/blog/rankings/best-rock-guitarists/), [bassists](/en/blog/rankings/best-rock-bassists/), [drummers](/en/blog/rankings/best-rock-drummers/), [singers](/en/blog/rankings/best-rock-and-metal-singers/).

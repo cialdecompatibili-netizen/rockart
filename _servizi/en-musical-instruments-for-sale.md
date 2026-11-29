@@ -33,7 +33,7 @@ At Rock Art, Via Nomentana 339 in Fonte Nuova (Rome), you can see and try instru
 - **Accessories:** for playing, tuning and looking after the instrument.
 
 ## How to choose the right instrument
-The genre you want to play matters more than the price. Two guides help: [how to choose your first guitar](/en/blog/guides/first-guitar/) and [string gauge](/en/blog/guides/string-gauge/). For inspiration, see the [best rock guitarists](/en/blog/guitarists/best-rock-guitarists/).
+The genre you want to play matters more than the price. Two guides help: [how to choose your first guitar](/en/blog/guides/first-guitar/) and [string gauge](/en/blog/guides/string-gauge/). For inspiration, see the [best rock guitarists](/en/blog/rankings/best-rock-guitarists/).
 
 ## Try it before you buy
 A good instrument has to feel comfortable in your hands: size, neck, weight. In the store you can try it and have the differences explained. If something does not convince you, a [setup](/en/blog/guides/guitar-setup/) is often enough.

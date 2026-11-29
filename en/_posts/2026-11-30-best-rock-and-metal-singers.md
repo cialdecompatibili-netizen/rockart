@@ -3,12 +3,14 @@ layout: single
 ref: blog-i-migliori-cantanti-rock-e-metal-di-sempre
 title: "The best rock and metal singers ever: 10 voices to know"
 date: 2026-11-30
-permalink: /en/blog/singers/best-rock-and-metal-singers/
+permalink: /en/blog/rankings/best-rock-and-metal-singers/
 excerpt: "Ten voices and frontmen who shaped rock and metal: style, bands and key records."
 categories:
-  - Singers
+  - Rankings
 seo_title: "The best rock and metal singers: 10 voices"
 seo_description: "Ten voices and frontmen who shaped rock and metal, from Freddie Mercury to Robert Plant and Bruce Dickinson, with a record to start from."
+tr: tradotto
+tr_hash: 2fi4fs
 ---
 
 A recognisable voice makes a band. This is a Rock Art selection: ten rock and metal singers, with a record to start from. It is not an order of merit.
@@ -48,4 +50,4 @@ Listen to one record per artist and note what strikes you: the sound, the rhythm
 
 Singers need a good amp and the right microphone: ask in store for advice.
 
-See also the other lists: [guitarists](/en/blog/guitarists/), [bassists](/en/blog/bassists/), [drummers](/en/blog/drummers/), [singers](/en/blog/singers/).
+See also the other rankings: [guitarists](/en/blog/rankings/best-rock-guitarists/), [bassists](/en/blog/rankings/best-rock-bassists/), [drummers](/en/blog/rankings/best-rock-drummers/), [singers](/en/blog/rankings/best-rock-and-metal-singers/).

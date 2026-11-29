@@ -107,3 +107,10 @@ html body .archive__item-teaser img{border-radius:0}
 html body .page__related .archive__item,html body .grid__item .archive__item{background:rgba(18,18,20,.96)!important;border:1px solid rgba(255,255,255,.14)!important;border-radius:2px!important;box-shadow:none!important;padding:.85rem 1.2rem!important}
 html body .page__related .archive__item-title,html body .page__related .archive__item-title a{font-family:var(--rk-head)!important;font-size:1.3rem!important;color:#fff!important;margin:0 0 .25rem!important;line-height:1.2}
 html body .page__related .archive__item-excerpt{color:#cfcfd6!important;font-size:.95rem;line-height:1.45;margin:0!important}
+
+/* foto artista negli articoli: a destra, con didascalia e licenza */
+html body .art-foto{float:right;width:min(320px,42%);margin:.3rem 0 1rem 1.6rem}
+html body .art-foto img{width:100%;height:auto;display:block;border-radius:2px}
+html body .art-foto figcaption{font-size:.78rem;line-height:1.4;color:var(--rk-mut);margin-top:.4rem}
+html body .art-foto figcaption a{color:var(--rk-amp-ink)}
+@media(max-width:700px){html body .art-foto{float:none;width:100%;margin:1rem 0}}
