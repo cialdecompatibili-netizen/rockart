@@ -92,3 +92,13 @@ html body .ent-cycle div{padding:clamp(.45rem,1.9vh,1rem) 1.2rem}
 html body .ent-cycle b{font-size:clamp(.92rem,2.5vh,1.15rem)}
 html body .ent-cycle span{font-size:clamp(.78rem,2vh,.93rem)}
 }
+
+/* card sotto la hero: stesso stile compatto e scuro delle card della hero */
+html body .gc-pl{background:rgba(18,18,20,.96);border:1px solid rgba(255,255,255,.14);border-radius:2px;padding:.85rem 1.2rem;box-shadow:none}
+html body .gc-pl b{font-family:var(--rk-head);font-weight:700;font-size:1.2rem;line-height:1.2;letter-spacing:.02em;color:#fff;margin:0 0 .25rem}
+html body .gc-pl ul,html body .gc-pl p{color:#cfcfd6;font-size:.93rem;line-height:1.45;margin:0;padding:0;list-style:none}
+html body .gc-pl li{margin:0 0 .15rem;padding:0}
+html body .archive__item{background:rgba(18,18,20,.96);border:1px solid rgba(255,255,255,.14);border-radius:2px}
+html body .archive__item-title,html body .archive__item-title a{color:#fff;font-size:1.35rem}
+html body .archive__item-excerpt{color:#cfcfd6;margin-top:.3rem}
+html body .archive__item-teaser img{border-radius:0}
