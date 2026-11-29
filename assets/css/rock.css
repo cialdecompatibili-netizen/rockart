@@ -19,7 +19,7 @@ html body .gc-link{color:var(--rk-ink);border-bottom:3px solid var(--rk-amp)}
 html body .gc-link:hover{color:var(--rk-amp-ink)}
 
 /* schede: bordo nero in alto (come il battipenna), niente numeri */
-html body .gc-pl{background:#fff;border:1px solid var(--rk-line);border-top:5px solid var(--rk-black);border-radius:2px;box-shadow:none}
+html body .gc-pl{background:#fff;border:1px solid var(--rk-line);border-radius:6px;box-shadow:none}
 html body .gc-pl b{font-family:var(--rk-head);font-weight:800;font-size:1.65rem;line-height:1.05;text-transform:uppercase;color:var(--rk-ink)}
 html body .gc-pl .n{display:none}
 html body .gc-pl ul,html body .gc-pl p{color:var(--rk-mut)}
@@ -70,7 +70,7 @@ html body .page__footer-follow ul li a:hover,html body .page__footer-copyright a
 html body a:focus-visible,html body .gc-btn:focus-visible{outline:3px solid var(--rk-amp);outline-offset:3px}
 
 /* pagine interne: card (servizi/blog), bottoni del tema, link leggibili */
-html body .archive__item{border:1px solid var(--rk-line);border-top:5px solid var(--rk-black);border-radius:2px;box-shadow:none;background:#fff}
+html body .archive__item{border:1px solid var(--rk-line);border-radius:6px;box-shadow:none;background:#fff}
 html body .archive__item-title,html body .archive__item-title a{font-family:var(--rk-head);font-weight:800;text-transform:uppercase;letter-spacing:.01em;color:var(--rk-ink);font-size:1.5rem;line-height:1.05}
 html body .archive__item-excerpt{color:var(--rk-mut)}
 html body .page__content .btn,html body .page__content a.btn{background:var(--rk-amp);color:var(--rk-black);border:2px solid var(--rk-amp);border-radius:2px;font-family:var(--rk-head);font-weight:700;font-size:1.15rem;letter-spacing:.06em;text-transform:uppercase;box-shadow:none;opacity:1;margin-top:1.2rem}
