@@ -70,9 +70,9 @@ PER CAMBIARE COSA COMPARE usa il front matter della pagina (header, share, relat
         {% endif %}
         {{ content }}
         {%- comment -%} Pagine servizio: FAQ + dati strutturati, poi blocco CTA finale (WhatsApp, telefono, modulo) {%- endcomment -%}
-        {% if page.collection == "servizi" or page.collection == "progetti" %}
+        {% if page.collection == "servizi" or page.collection == "progetti" %}{% if site.data.foto.size > 1 %}
           {% assign ft = site.data.foto_temi[page.slug] | default: "team" %}
-          {% include ex-galleria.html temi=ft max=6 gruppo="pagina" %}
+          {% include ex-galleria.html temi=ft max=6 gruppo="pagina" %}{% endif %}
         {% endif %}
         {% if page.collection == "servizi" %}
           {% include servizio-faq.html %}

@@ -43,14 +43,13 @@ NOTA: i testi di questo include sono in italiano fisso e NON passano da ui-text.
   <a class="sv-btn sv-btn--wa" href="{{ sv_wa }}" target="_blank" rel="noopener">Scrivici su WhatsApp</a>
 </div>
 {%- else -%}
-<aside class="sv-cta" aria-label="Richiedi un preventivo">
-  <p class="sv-cta__title">Parliamone: sopralluogo gratuito, preventivo chiaro</p>
-  <p>Il modo più veloce è WhatsApp: scrivici cosa c'è da fare e allega 2 o 3 foto del punto (anche scattate da terra). Ti diciamo subito come procedere, senza impegno.</p>
+{%- assign cl = page.lang | default: "it" -%}
+<aside class="sv-cta" aria-label="{% if cl == 'en' %}Contact the shop{% else %}Contatta il negozio{% endif %}">
+  <p class="sv-cta__title">{% if cl == 'en' %}Drop by the shop or give us a call{% else %}Passa in negozio o chiamaci{% endif %}</p>
+  <p>Via Nomentana 339, Fonte Nuova ({% if cl == 'en' %}Rome{% else %}Roma{% endif %}).</p>
   <div class="sv-cta__row">
-    <a class="sv-btn sv-btn--wa" href="{{ sv_wa }}" target="_blank" rel="noopener">Scrivici su WhatsApp</a>
-    <a class="sv-btn sv-btn--tel" href="{% if site.whatsapp != '' %}tel:+{{ site.whatsapp }}{% else %}#{% endif %}">{% if site.whatsapp != '' %}Chiama +{{ site.whatsapp }}{% else %}Chiama (numero in arrivo){% endif %}</a>
-    <a class="sv-btn sv-btn--form" href="{{ '/contatti/' | relative_url }}">Preferisci il modulo?</a>
+    <a class="sv-btn sv-btn--tel" href="tel:+390690024091">{% if cl == 'en' %}Call{% else %}Chiama{% endif %} 06 90024091</a>
+    <a class="sv-btn sv-btn--form" href="{% if cl == 'en' %}{{ '/en/contact/' | relative_url }}{% else %}{{ '/contatti/' | relative_url }}{% endif %}">{% if cl == 'en' %}Contact page{% else %}Pagina contatti{% endif %}</a>
   </div>
-  <p class="sv-cta__small">Rispondiamo entro 24 ore, festivi esclusi.</p>
 </aside>
 {%- endif -%}

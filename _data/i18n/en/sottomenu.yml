@@ -1,1 +1,14 @@
 # English dropdown menus (empty = none). Each key must be IDENTICAL to a title in navigation.yml of this folder.
+
+Services:
+  - title: "Technical support"
+    url: /en/services/technical-support/
+  - title: "In-house lutherie service"
+    url: /en/services/in-house-lutherie/
+  - title: "Repairs for instruments and amplifiers"
+    url: /en/services/instrument-amplifier-repairs/
+  - title: "Musical instruments for sale"
+    url: /en/services/musical-instruments-for-sale/
+  - divider: true
+  - title: "All services"
+    url: /en/services/

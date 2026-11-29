@@ -31,3 +31,16 @@
 # Per levare una tendina: cancella il blocco, la voce torna un link normale.
 # Documentazione del funzionamento: commento in testa a _includes/masthead.html.
 # =====================================================================================
+
+Servizi:
+  - title: "Assistenza tecnica"
+    url: /servizi/assistenza-tecnica/
+  - title: "Servizio di liuteria in sede"
+    url: /servizi/servizio-di-liuteria-in-sede/
+  - title: "Riparazioni di strumenti e amplificatori"
+    url: /servizi/riparazioni-strumenti-amplificatori/
+  - title: "Vendita di strumenti musicali"
+    url: /servizi/vendita-strumenti-musicali/
+  - divider: true
+  - title: "Tutti i servizi"
+    url: /servizi/

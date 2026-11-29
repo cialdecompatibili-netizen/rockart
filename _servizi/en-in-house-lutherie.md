@@ -1,0 +1,22 @@
+---
+layout: single
+title: "In-house lutherie service"
+description: "Lutherie work on your instrument, done right in the shop in Fonte Nuova."
+seo_description: "Lutherie work on your instrument, done right in the shop in Fonte Nuova."
+ref: sv-servizio-di-liuteria-in-sede
+lang: en
+locale: en
+permalink: /en/services/in-house-lutherie/
+ordine: 2
+in_home: false
+categories:
+  - servizi
+author_profile: false
+tr: tradotto
+---
+
+The lutherie service is carried out on site, in the shop itself, with no need to send your instrument elsewhere.
+
+One example of their work: a C40 guitar converted to fretless, meaning without frets.
+
+To find out whether the work you need is possible, drop by the shop or call 06 90024091.
