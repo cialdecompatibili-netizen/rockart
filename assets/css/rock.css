@@ -68,3 +68,14 @@ html body .page__footer-follow ul li a:hover,html body .page__footer-copyright a
 
 /* focus visibile */
 html body a:focus-visible,html body .gc-btn:focus-visible{outline:3px solid var(--rk-amp);outline-offset:3px}
+
+/* pagine interne: card (servizi/blog), bottoni del tema, link leggibili */
+html body .archive__item{border:1px solid var(--rk-line);border-top:5px solid var(--rk-black);border-radius:2px;box-shadow:none;background:#fff}
+html body .archive__item-title,html body .archive__item-title a{font-family:var(--rk-head);font-weight:800;text-transform:uppercase;letter-spacing:.01em;color:var(--rk-ink);font-size:1.5rem;line-height:1.05}
+html body .archive__item-excerpt{color:var(--rk-mut)}
+html body .page__content .btn,html body .page__content a.btn{background:var(--rk-amp);color:var(--rk-black);border:2px solid var(--rk-amp);border-radius:2px;font-family:var(--rk-head);font-weight:700;font-size:1.15rem;letter-spacing:.06em;text-transform:uppercase;box-shadow:none;opacity:1;margin-top:1.2rem}
+html body .page__content .btn:hover,html body .page__content a.btn:hover{background:var(--rk-black);border-color:var(--rk-black);color:var(--rk-amp)}
+html body .page__content p a:not(.btn):not(.gc-btn),html body .page__content li a:not(.btn):not(.gc-btn){color:var(--rk-amp-ink)}
+html body .page__content p a:not(.btn):not(.gc-btn):hover,html body .page__content li a:not(.btn):not(.gc-btn):hover{color:var(--rk-black)}
+html body .page__footer a,html body .page__footer-copyright a{color:#e4e4e9!important;text-shadow:none!important}
+html body .page__footer a:hover{color:var(--rk-amp)!important}
