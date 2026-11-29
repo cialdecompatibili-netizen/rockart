@@ -1,27 +1,25 @@
 ---
 layout: single
 title: "Services"
-description: "Our services."
+description: "Technical support, in-house lutherie and repairs for instruments and amplifiers in Fonte Nuova (Rome)."
 author_profile: false
 ref: servizi
 lang: en
 locale: en
 tr: tradotto
-tr_hash: u3h8wh
+tr_hash: 1pxa4wy
 permalink: /en/services/
 ---
+## Technical support
+Technical support for musical instruments and amplifiers, right in the shop in Fonte Nuova.
 
-One sentence introducing the services. State prices and conditions only if they are real.
+## In-house lutherie service
+Lutherie work on your instrument, done in the shop. One example of their work: a C40 guitar converted to fretless, meaning without frets.
 
-## First service
-Description of the first service: what it includes and who it is for.
+## Repairs for instruments and amplifiers
+If your instrument or amplifier is not working as it should, drop by the shop or call 06 90024091.
 
-## Second service
-Description of the second service.
+## Sales
+Electric, acoustic and classical guitars, basses, drums, percussion and accessories.
 
-## How an engagement works
-1. **First step**: description.
-2. **Second step**: description.
-3. **Third step**: description.
-
-[Contact us]({{ '/en/contact/' | relative_url }}){: .btn .btn--primary}
+[Get in touch]({{ '/en/contact/' | relative_url }}){: .btn .btn--primary}

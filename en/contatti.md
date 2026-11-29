@@ -5,7 +5,7 @@ ref: contatti
 lang: en
 locale: en
 tr: tradotto
-tr_hash: e563ea
+tr_hash: 1c27qcn
 permalink: /en/contact/
 ---
 
@@ -19,6 +19,9 @@ permalink: /en/contact/
   Colore pulsante: var(--t-accent) del tema (admin > Tema). Se il worker rifiuta l'invio, controllare che
   accetti il dominio di questo sito (campo "sito" = location.hostname).
 {%- endcomment -%}
+
+<p><strong>Rock Art Strumenti Musicali</strong><br>Via Nomentana 339, Fonte Nuova (Rome)<br>Phone <a href="tel:+390690024091">06 90024091</a></p>
+
 
 
 

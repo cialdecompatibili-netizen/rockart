@@ -5,20 +5,18 @@ permalink: /servizi/
 ref: servizi
 author_profile: false
 toc: false
-seo_description: "I nostri servizi."
+seo_description: "Assistenza tecnica, liuteria in sede e riparazioni di strumenti e amplificatori a Fonte Nuova (Roma)."
 ---
+## Assistenza tecnica
+Assistenza tecnica per strumenti musicali e amplificatori, direttamente in negozio a Fonte Nuova.
 
-Una frase che presenta i servizi. Il prezzo e le condizioni si indicano solo se sono reali.
+## Servizio di liuteria in sede
+Interventi di liuteria sul tuo strumento, fatti in negozio. Un esempio dal loro lavoro: una chitarra C40 trasformata in fretless, cio&egrave; senza tasti.
 
-## Primo servizio
-Descrizione del primo servizio: cosa include e per chi è.
+## Riparazioni di strumenti e amplificatori
+Se lo strumento o l'amplificatore non funziona come dovrebbe, passa in negozio o chiama il 06 90024091.
 
-## Secondo servizio
-Descrizione del secondo servizio.
-
-## Come si svolge un incarico
-1. **Primo passo**: descrizione.
-2. **Secondo passo**: descrizione.
-3. **Terzo passo**: descrizione.
+## Vendita
+Chitarre elettriche, acustiche e classiche, bassi, batterie, percussioni e accessori.
 
 [Contattaci]({{ '/contatti/' | relative_url }}){: .btn .btn--primary}

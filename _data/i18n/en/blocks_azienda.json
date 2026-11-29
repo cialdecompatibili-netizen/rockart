@@ -1,14 +1,8 @@
 [
   {
     "id": "chi",
-    "nome": "About us",
+    "nome": "Chi siamo",
     "enabled": true,
-    "html": "<div class=\"gc\"><section class=\"gc-sec\" id=\"chi\"><div class=\"gc-wrap\"><p class=\"gc-eyebrow\">About us</p><h2 class=\"gc-h2\">Title of the introduction</h2><p class=\"gc-lead\">Who you are, what you do and for whom.</p><p>One more paragraph about how you work.</p></div></section></div>"
-  },
-  {
-    "id": "principi",
-    "nome": "Principles",
-    "enabled": true,
-    "html": "<div class=\"gc\"><section class=\"gc-sec gc-soft\" id=\"principi\"><div class=\"gc-wrap\"><h2 class=\"gc-h2\">How we behave</h2><div class=\"gc-plat\"><div class=\"gc-pl\"><span class=\"n\">1</span><b>First principle</b><p>Short description.</p></div><div class=\"gc-pl\"><span class=\"n\">2</span><b>Second principle</b><p>Short description.</p></div><div class=\"gc-pl\"><span class=\"n\">3</span><b>Third principle</b><p>Short description.</p></div></div></div></section></div>"
+    "html": "<div class=\"gc\"><section class=\"gc-sec\" id=\"chi\"><div class=\"gc-wrap\"><p class=\"gc-eyebrow\">About us</p><h2 class=\"gc-h2\">Rock Art Strumenti Musicali</h2><p class=\"gc-lead\">A musical instruments shop in Fonte Nuova (Rome).</p><p>Electric, acoustic and classical guitars, basses, drums, percussion and accessories, plus technical support, an in-house lutherie service and repairs for instruments and amplifiers. You can find us at Via Nomentana 339.</p><img src=\"__BASEURL__/assets/images/logo-rockart.png\" alt=\"Rock Art Strumenti Musicali\" style=\"max-width:100%;width:420px;height:auto;border-radius:8px;margin-top:1rem\"></div></section></div>"
   }
 ]
