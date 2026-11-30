@@ -13,7 +13,7 @@ categories:
   - Chitarristi
 ---
 
-<link rel="stylesheet" href="/assets/css/psichedelico.css?v=4">
+<link rel="stylesheet" href="/assets/css/psichedelico.css?v=5">
 <div class="psi-bg" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i></div>
 <script src="/assets/js/psichedelico.js?v=4" defer></script>
 <link rel="stylesheet" href="/assets/css/video-yt.css?v=2">

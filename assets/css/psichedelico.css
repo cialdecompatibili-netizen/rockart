@@ -89,3 +89,20 @@ html body.psi-on, body.psi-on #main, body.psi-on .initial-content, body.psi-on .
 body.psi-on #main > article.page, body.psi-on .layout--single { background: transparent !important; }
 body.psi-on .nv-header, body.psi-on .nv { background-color: var(--t-nav-bg, #fff); }
 body.psi-on .page__footer { background-color: var(--ex-deep, #fff); position: relative; }
+
+/* ---- Viola "Purple Haze" (solo articolo Hendrix, perche' questo file e' caricato solo li') ----
+   Titoli h2, link, grassetti e dettagli dei riquadri video in viola. Niente bordi laterali colorati.
+   Colori: #5b21b6 (testo/titoli, leggibile su sfondo chiaro) e #8b3df0 (filetti). NON usare su altri articoli. */
+article.page h2 { color: #5b21b6; position: relative; padding-bottom: .35em; border-bottom: 0; }
+article.page h2::after { content: ""; position: absolute; left: 0; bottom: 0; width: 3.2rem; height: 3px; border-radius: 3px; background: linear-gradient(90deg, #8b3df0, #e879f9); }
+article.page .page__content a, article.page .page__content a:visited { color: #6d28d9; text-decoration-color: rgba(139, 61, 240, .45); }
+article.page .page__content a:hover { color: #4c1d95; }
+article.page .page__content strong { color: #4c1d95; }
+article.page .page__content em { color: #6d28d9; }
+article.page .yt__cap { color: #5b21b6; }
+article.page .yt__cap a { color: #6d28d9; font-weight: 600; }
+article.page .yt__lbl { background: rgba(76, 29, 149, .88); color: #fff; }
+article.page .yt__box { box-shadow: 0 6px 22px rgba(109, 40, 217, .22); }
+article.page .soc__btn { color: #5b21b6; border-color: #8b3df0; }
+article.page .soc__btn:hover { background: #5b21b6; color: #fff; }
+article.page .page__content li::marker { color: #8b3df0; }
