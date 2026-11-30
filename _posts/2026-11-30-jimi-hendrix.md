@@ -1,4 +1,4 @@
----
+﻿---
 layout: single
 ref: blog-jimi-hendrix
 title: "Jimi Hendrix"
@@ -13,7 +13,7 @@ categories:
   - Chitarristi
 ---
 
-<link rel="stylesheet" href="/assets/css/psichedelico.css?v=2">
+<link rel="stylesheet" href="/assets/css/psichedelico.css?v=3">
 <div class="psi-bg" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i></div>
 <script src="/assets/js/psichedelico.js?v=1" defer></script>
 

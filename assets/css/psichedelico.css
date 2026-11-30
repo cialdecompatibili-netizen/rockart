@@ -66,18 +66,19 @@
 /* pannelli chiari semitrasparenti: il trip si vede dietro, il testo resta leggibile */
 .psi-on .page__content,
 .psi-on .sidebar,
-.psi-on .page__meta,
+.psi-on header .page__meta,
 .psi-on .page__share,
 .psi-on .page__related {
   background: rgba(255, 255, 255, .84);
   -webkit-backdrop-filter: blur(5px); backdrop-filter: blur(5px);
   border-radius: 14px; padding: 1rem 1.4rem;
 }
+.psi-on header .page__meta { display: inline-block; width: fit-content; max-width: 100%; padding: .35rem .9rem; }
 .psi-on .page__title {
   display: inline-block; background: rgba(255, 255, 255, .84);
   -webkit-backdrop-filter: blur(5px); backdrop-filter: blur(5px);
   border-radius: 14px; padding: .15em .6em;
 }
 @media (max-width: 700px) {
-  .psi-on .page__content, .psi-on .page__meta, .psi-on .page__share, .psi-on .page__related { padding: .8rem 1rem; }
+  .psi-on .page__content, .psi-on .page__share, .psi-on .page__related { padding: .8rem 1rem; }
 }
