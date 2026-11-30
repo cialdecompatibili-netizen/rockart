@@ -147,3 +147,5 @@ Tutto da Desktop Commander sul PC di Mirco, con Python. Il connettore GitHub non
 - Sfondo psichedelico a tutta pagina (30/11/2026): .psi-bg va spostato dal JS come primo figlio di body (dentro un pannello con backdrop-filter il fixed si riduce al pannello), wrapper (#main, .page, .page__inner-wrap) trasparenti solo con body.psi-on; menu e footer restano opachi. Backup prima del test: tag git backup-psichedelico-2026-11-30 + cartella ..\rockart_backup_psichedelico.
 - Verifica visiva senza aprire il browser: msedge --headless --screenshot (Edge in C:\Program Files (x86)\Microsoft\Edge\Application) e leggere il PNG in chat.
 - Con PowerShell 5 Set-Content -Encoding UTF8 aggiunge il BOM: usare [IO.File]::WriteAllText con UTF8Encoding($false) sui file md/js.
+
+- Layout articoli sotto 1024px (30/11/2026): sotto 64em la griglia non c'e, il #main e' flex: .sidebar e article.page devono avere flex 100% (post-sidebar.html, media max-width:63.99em), altrimenti il testo si schiaccia a destra.
