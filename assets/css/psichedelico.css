@@ -1,0 +1,59 @@
+/* =====================================================================================
+   psichedelico.css - sfondo psichedelico animato SOLO per l'articolo di Jimi Hendrix (it + en).
+   Come si usa: nell'articolo, subito dopo il front matter, si mette
+     <link rel="stylesheet" href="/assets/css/psichedelico.css?v=1">
+     <div class="psi-bg" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i></div>
+   Come funziona: .psi-bg e' un livello fisso dietro la pagina (z-index:-1), sfondo chiaro con sfumatura pastello;
+   ogni <i> e' un disco di anelli concentrici colorati, sfumato ai bordi, che si sposta lentamente e "pulsa".
+   Gli anelli si allargano grazie alla variabile --o (@property): se il browser non la supporta restano gli anelli
+   fermi che si muovono e si ingrandiscono (nessun errore).
+   NON toccare: pointer-events:none (altrimenti blocca i click) e z-index:-1 (altrimenti copre il testo).
+   Chi ha "riduci movimento" attivo nel sistema vede lo sfondo fermo (prefers-reduced-motion).
+   ===================================================================================== */
+@property --o { syntax: '<length>'; inherits: false; initial-value: 0px; }
+
+.psi-bg {
+  position: fixed; inset: 0; z-index: -1; overflow: hidden; pointer-events: none;
+  background:
+    radial-gradient(circle at 20% 15%, #fff3fb 0, transparent 55%),
+    radial-gradient(circle at 85% 85%, #effaff 0, transparent 55%),
+    linear-gradient(135deg, #fffdf5 0%, #fff6fc 50%, #f3fbff 100%);
+}
+/* velo chiaro: tiene leggibile il testo sopra gli anelli */
+.psi-bg::after { content: ""; position: absolute; inset: 0; background: rgba(255, 255, 255, .38); }
+
+.psi-bg i {
+  --c: #ff5fa2; --o: 0px;
+  position: absolute; display: block; width: 78vmax; height: 78vmax; border-radius: 50%;
+  background: repeating-radial-gradient(circle at 50% 50%,
+      var(--c) calc(0px + var(--o)), var(--c) calc(9px + var(--o)),
+      transparent calc(9px + var(--o)), transparent calc(26px + var(--o)));
+  -webkit-mask-image: radial-gradient(circle, #000 25%, transparent 68%);
+          mask-image: radial-gradient(circle, #000 25%, transparent 68%);
+  mix-blend-mode: multiply; opacity: .5; will-change: transform;
+  animation: psiRipple 7s linear infinite, psiDrift 34s ease-in-out infinite alternate;
+}
+.psi-bg i:nth-child(1) { --c: #ff5fa2; left: -22vmax; top: -24vmax; }
+.psi-bg i:nth-child(2) { --c: #ffb02e; width: 64vmax; height: 64vmax; right: -18vmax; top: -10vmax; animation-duration: 9s, 41s; animation-direction: reverse, alternate-reverse; }
+.psi-bg i:nth-child(3) { --c: #38d6c4; left: 8vmax; bottom: -34vmax; animation-duration: 11s, 47s; }
+.psi-bg i:nth-child(4) { --c: #8a63ff; width: 70vmax; height: 70vmax; right: -26vmax; bottom: -22vmax; animation-duration: 8s, 38s; animation-direction: reverse, alternate; }
+.psi-bg i:nth-child(5) { --c: #5fc8ff; width: 52vmax; height: 52vmax; left: 34vw; top: 18vh; animation-duration: 12s, 52s; opacity: .42; }
+.psi-bg i:nth-child(6) { --c: #ffe14d; width: 46vmax; height: 46vmax; left: -10vmax; top: 46vh; animation-duration: 10s, 44s; animation-direction: reverse, alternate-reverse; opacity: .55; }
+
+/* gli anelli si allargano verso l'esterno: lo scorrimento di --o e' pari a un periodo (26px) = ciclo senza salti */
+@keyframes psiRipple { from { --o: 0px; } to { --o: 26px; } }
+/* il disco si sposta e respira piano */
+@keyframes psiDrift {
+  0%   { transform: translate(0, 0) scale(1); }
+  50%  { transform: translate(6vmax, -4vmax) scale(1.18); }
+  100% { transform: translate(-5vmax, 5vmax) scale(.92); }
+}
+
+/* telefono: meno dischi, meno lavoro per la batteria */
+@media (max-width: 700px) {
+  .psi-bg i:nth-child(5), .psi-bg i:nth-child(6) { display: none; }
+  .psi-bg i { width: 96vmax; height: 96vmax; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .psi-bg i { animation: none; }
+}

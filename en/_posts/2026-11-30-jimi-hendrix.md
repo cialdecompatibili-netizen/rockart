@@ -12,8 +12,11 @@ header:
 categories:
   - Guitarists
 tr: tradotto
-tr_hash: xujhr2
+tr_hash: 1smhoke
 ---
+
+<link rel="stylesheet" href="/assets/css/psichedelico.css?v=1">
+<div class="psi-bg" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i></div>
 
 <figure class="art-foto"><img src="/assets/images/artisti/hendrix.jpg" alt="Jimi Hendrix" loading="lazy"></figure>
 

@@ -13,6 +13,9 @@ categories:
   - Chitarristi
 ---
 
+<link rel="stylesheet" href="/assets/css/psichedelico.css?v=1">
+<div class="psi-bg" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i></div>
+
 <figure class="art-foto"><img src="/assets/images/artisti/hendrix.jpg" alt="Jimi Hendrix" loading="lazy"></figure>
 
 Jimi Hendrix (Seattle, 1942 - Londra, 1970) è il chitarrista che più di ogni altro ha cambiato il suono della chitarra elettrica. Mancino, suonava una Fender Stratocaster per destri girata al contrario, e in meno di quattro anni di carriera ha lasciato dischi che si ascoltano ancora oggi. È anche una delle immagini più forti della controcultura degli anni Sessanta: il chitarrista della stagione hippie, del Summer of Love e di Woodstock. Quanto di questa fama è storia e quanto è leggenda? Qui trovi tutto, compresa la questione dei "viaggi psichedelici".
