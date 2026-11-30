@@ -39,3 +39,5 @@ Gli AC/DC sono entrati nella Rock and Roll Hall of Fame nel 2003.
 Per avvicinarti al suo suono servono uno strumento ben regolato e un buon amplificatore: leggi [che cos'è il setup](/blog/guide/che-cose-il-setup-di-una-chitarra/). In negozio c'è la [vendita di strumenti](/servizi/vendita-strumenti-musicali/) e l'[assistenza tecnica](/servizi/assistenza-tecnica/).
 
 Vedi anche la classifica: [i migliori chitarristi rock](/blog/classifiche/i-migliori-chitarristi-rock-di-sempre/).
+
+{% include artista-social.html key="angus-young" %}

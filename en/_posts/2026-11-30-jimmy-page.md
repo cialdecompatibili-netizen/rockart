@@ -11,7 +11,7 @@ header:
   teaser: /assets/images/artisti/jimmy-page.jpg
 categories:
   - Guitarists
-tr: tradotto
+tr: da_aggiornare
 tr_hash: 14rtpbg
 ---
 
@@ -42,3 +42,5 @@ The band was inducted into the Rock and Roll Hall of Fame in 1995.
 To get closer to his sound you need a good guitar with humbuckers, a tube amp and a correct set-up: read [what a setup is](/en/blog/guides/guitar-setup/). In the store there are [instruments for sale](/en/services/musical-instruments-for-sale/) and [technical support](/en/services/technical-support/).
 
 See also the ranking of the [best rock guitarists](/en/blog/rankings/best-rock-guitarists/) and the article on [John Bonham](/en/blog/drummers/john-bonham/), Led Zeppelin's drummer.
+
+{% include artista-social.html key="jimmy-page" %}

@@ -77,3 +77,5 @@ Questi due riquadri leggono direttamente il [canale YouTube ufficiale di Jimi He
 Una **Stratocaster ben regolata** fa gran parte del lavoro: leggi [che cos'è il setup](/blog/guide/che-cose-il-setup-di-una-chitarra/). Per una chitarra nuova guarda la [vendita di strumenti](/servizi/vendita-strumenti-musicali/); per farla sistemare c'è l'[assistenza tecnica](/servizi/assistenza-tecnica/).
 
 Vedi anche la classifica dei [migliori chitarristi rock](/blog/classifiche/i-migliori-chitarristi-rock-di-sempre/).
+
+{% include artista-social.html key="jimi-hendrix" %}

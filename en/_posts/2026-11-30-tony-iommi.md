@@ -11,7 +11,7 @@ header:
   teaser: /assets/images/artisti/tony-iommi.jpg
 categories:
   - Guitarists
-tr: tradotto
+tr: da_aggiornare
 tr_hash: 1dwuckf
 ---
 
@@ -39,3 +39,5 @@ Black Sabbath were inducted into the Rock and Roll Hall of Fame in 2006.
 To get closer to the sound you need a well set-up instrument and a good amp: read [what a setup is](/en/blog/guides/guitar-setup/). In the store there are [instruments for sale](/en/services/musical-instruments-for-sale/) and [technical support](/en/services/technical-support/).
 
 See also the ranking: [best rock guitarists](/en/blog/rankings/best-rock-guitarists/).
+
+{% include artista-social.html key="tony-iommi" %}

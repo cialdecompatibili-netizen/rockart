@@ -11,7 +11,7 @@ header:
   teaser: /assets/images/artisti/freddie-mercury.jpg
 categories:
   - Singers
-tr: tradotto
+tr: da_aggiornare
 tr_hash: umaokb
 ---
 
@@ -37,3 +37,5 @@ His most remembered show is Live Aid on 13 July 1985 at Wembley, with the crowd 
 To sing or play like him you start from technique and good instruments: piano, keyboards and guitars. In the store you will find [musical instruments for sale](/en/services/musical-instruments-for-sale/) and [technical support](/en/services/technical-support/).
 
 See also the ranking of the [best rock and metal singers](/en/blog/rankings/best-rock-and-metal-singers/).
+
+{% include artista-social.html key="freddie-mercury" %}

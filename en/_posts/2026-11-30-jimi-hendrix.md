@@ -79,3 +79,5 @@ These two players read the [official Jimi Hendrix YouTube channel](https://www.y
 A **well set-up Stratocaster** does most of the work: read [what a setup is](/en/blog/guides/guitar-setup/). For a new guitar see the [instruments for sale](/en/services/musical-instruments-for-sale/); to have yours adjusted there is [technical support](/en/services/technical-support/).
 
 See also the ranking of the [best rock guitarists](/en/blog/rankings/best-rock-guitarists/).
+
+{% include artista-social.html key="jimi-hendrix" %}

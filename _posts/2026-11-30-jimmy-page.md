@@ -40,3 +40,5 @@ Il gruppo è entrato nella Rock and Roll Hall of Fame nel 1995.
 Per avvicinarti al suo suono servono una buona chitarra con humbucker, un amplificatore valvolare e una regolazione corretta: leggi [che cos'è il setup](/blog/guide/che-cose-il-setup-di-una-chitarra/). In negozio c'è la [vendita di strumenti](/servizi/vendita-strumenti-musicali/) e l'[assistenza tecnica](/servizi/assistenza-tecnica/).
 
 Vedi anche la classifica dei [migliori chitarristi rock](/blog/classifiche/i-migliori-chitarristi-rock-di-sempre/) e l'articolo su [John Bonham](/blog/batteristi/john-bonham/), il batterista dei Led Zeppelin.
+
+{% include artista-social.html key="jimmy-page" %}

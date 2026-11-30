@@ -35,3 +35,5 @@ Il suo concerto più ricordato è il Live Aid del 13 luglio 1985 a Wembley, dava
 Per cantare o suonare come lui si parte dalla tecnica e da buoni strumenti: pianoforte, tastiere e chitarre. In negozio trovi la [vendita di strumenti musicali](/servizi/vendita-strumenti-musicali/) e l'[assistenza tecnica](/servizi/assistenza-tecnica/).
 
 Vedi anche la classifica dei [migliori cantanti rock e metal](/blog/classifiche/i-migliori-cantanti-rock-e-metal-di-sempre/).
+
+{% include artista-social.html key="freddie-mercury" %}

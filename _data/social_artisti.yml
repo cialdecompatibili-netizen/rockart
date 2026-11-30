@@ -1,0 +1,63 @@
+# Profili social UFFICIALI degli artisti (trovati sui loro siti ufficiali, 30/11/2026). Chiave = nome file articolo senza data.
+# nome = profilo mostrato (puo' essere la band). fb = pagina Facebook (feed live), tt = utente TikTok (riquadro profilo live), links = bottoni.
+jimi-hendrix:
+  nome: "Jimi Hendrix"
+  fb: "JimiHendrix"
+  links:
+    - { label: "Facebook", url: "https://www.facebook.com/JimiHendrix" }
+slash:
+  nome: "Slash"
+  tt: "slash"
+  links:
+    - { label: "Instagram", url: "https://www.instagram.com/slash/" }
+    - { label: "TikTok", url: "https://www.tiktok.com/@slash" }
+    - { label: "X", url: "https://twitter.com/Slash" }
+eric-clapton:
+  nome: "Eric Clapton"
+  links:
+    - { label: "Instagram", url: "https://www.instagram.com/ericclapton" }
+    - { label: "X", url: "https://twitter.com/ericclapton" }
+    - { label: "YouTube", url: "https://www.youtube.com/user/ericclapton" }
+freddie-mercury:
+  nome: "Queen"
+  fb: "Queen"
+  tt: "queenofficial"
+  links:
+    - { label: "Instagram", url: "https://www.instagram.com/officialqueenmusic" }
+    - { label: "TikTok", url: "https://www.tiktok.com/@queenofficial" }
+    - { label: "Facebook", url: "https://www.facebook.com/Queen" }
+    - { label: "YouTube Queen", url: "https://www.youtube.com/Queen" }
+    - { label: "YouTube Freddie Mercury", url: "https://www.youtube.com/freddiemercurysolo" }
+jimmy-page:
+  nome: "Jimmy Page"
+  fb: "jimmypage"
+  links:
+    - { label: "Instagram", url: "https://instagram.com/jimmypage" }
+    - { label: "Facebook", url: "https://facebook.com/jimmypage" }
+    - { label: "YouTube", url: "https://youtube.com/@jimmypage" }
+david-gilmour:
+  nome: "David Gilmour"
+  tt: "davidgilmour"
+  links:
+    - { label: "TikTok", url: "https://www.tiktok.com/@davidgilmour" }
+stevie-ray-vaughan:
+  nome: "Stevie Ray Vaughan"
+  fb: "stevierayvaughan"
+  links:
+    - { label: "Facebook", url: "https://www.facebook.com/stevierayvaughan" }
+angus-young:
+  nome: "AC/DC"
+  fb: "acdc"
+  tt: "acdc"
+  links:
+    - { label: "Instagram", url: "https://instagram.com/acdc" }
+    - { label: "TikTok", url: "https://tiktok.com/@acdc" }
+    - { label: "Facebook", url: "https://facebook.com/acdc" }
+    - { label: "X", url: "https://twitter.com/acdc" }
+tony-iommi:
+  nome: "Black Sabbath"
+  fb: "BlackSabbath"
+  links:
+    - { label: "Facebook", url: "https://www.facebook.com/BlackSabbath" }
+    - { label: "X", url: "https://twitter.com/blacksabbath" }
+    - { label: "YouTube", url: "https://www.youtube.com/OfficialSabbath" }
