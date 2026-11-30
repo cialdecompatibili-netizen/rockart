@@ -66,8 +66,6 @@ The moment that ties him most closely to the mood of those years is **Woodstock,
 - ***Electric Ladyland*** (1968): the most ambitious.
 - ***Band of Gypsys*** (1970): live, more funk.
 
-<figure class="yt" data-id="TLV4_xaYynY" data-title="All Along the Watchtower"></figure>
-
 ## From the official channel (updates itself)
 These two players read the [official Jimi Hendrix YouTube channel](https://www.youtube.com/@jimihendrix) directly: the most popular videos and the latest uploads change on their own, with no edits to this page.
 

@@ -64,8 +64,6 @@ Il momento che più lo lega al clima di quegli anni è **Woodstock, nell'agosto 
 - ***Electric Ladyland*** (1968): il più ambizioso.
 - ***Band of Gypsys*** (1970): dal vivo, più funk.
 
-<figure class="yt" data-id="TLV4_xaYynY" data-title="All Along the Watchtower"></figure>
-
 ## Dal canale ufficiale (si aggiorna da solo)
 Questi due riquadri leggono direttamente il [canale YouTube ufficiale di Jimi Hendrix](https://www.youtube.com/@jimihendrix): i video più popolari e le ultime uscite cambiano da soli, senza toccare la pagina.
 
