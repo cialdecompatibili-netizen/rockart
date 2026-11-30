@@ -16,6 +16,8 @@ categories:
 <link rel="stylesheet" href="/assets/css/psichedelico.css?v=4">
 <div class="psi-bg" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i></div>
 <script src="/assets/js/psichedelico.js?v=4" defer></script>
+<link rel="stylesheet" href="/assets/css/video-yt.css?v=1">
+<script src="/assets/js/video-yt.js?v=1" defer></script>
 
 <figure class="art-foto"><img src="/assets/images/artisti/hendrix.jpg" alt="Jimi Hendrix" loading="lazy"></figure>
 
@@ -24,10 +26,14 @@ categories:
 ## Dal rhythm and blues a Londra
 Prima di diventare Hendrix, Jimi è un chitarrista di accompagnamento nei circuiti del rhythm and blues americano, dove suona dietro artisti come gli **Isley Brothers**. Nel 1961 presta servizio nell'esercito, nella **101ª divisione aviotrasportata**. Nel **1966 Chas Chandler**, ex bassista degli Animals, lo porta a Londra: lì forma la **Jimi Hendrix Experience** con Noel Redding al basso e Mitch Mitchell alla batteria. Il disco d'esordio, *Are You Experienced* (1967), contiene *Purple Haze* e *Hey Joe*. Seguono *Axis: Bold as Love* (1967) e il doppio *Electric Ladyland* (1968), con *All Along the Watchtower* (un brano di Bob Dylan) e *Voodoo Child (Slight Return)*.
 
+<figure class="yt" data-id="gUPifXX0foU" data-title="Hey Joe"></figure>
+
 ## Un simbolo della controcultura?
 **In gran parte sì, ma con una precisazione.** Nel gennaio 1967 a San Francisco si tiene lo Human Be-In, e in estate oltre centomila giovani arrivano nel quartiere di Haight-Ashbury: è il **Summer of Love**, il momento in cui la cultura hippie (pace, amore libero, rifiuto della guerra, musica psichedelica) diventa un fenomeno di massa. Il **festival di Monterey, il 16-18 giugno 1967**, viene considerato l'apertura informale di quell'estate, ed è lì che Hendrix si presenta al pubblico americano. Lo introduce Brian Jones dei Rolling Stones, lo spettacolo finisce con la **chitarra data alle fiamme** e la sua leggenda comincia da quella sera.
 
 **La precisazione:** Hendrix non nasce dalla scena di San Francisco. Era un musicista nero, cresciuto nel rhythm and blues, arrivato alla fama passando per Londra. L'etichetta "hippie" gli è stata in buona parte data dal pubblico e dalla stampa; la sua musica, tra blues, soul, rock e sperimentazione, è più larga di qualsiasi etichetta.
+
+<figure class="yt" data-id="_PVjcIO4MT4" data-title="Foxy Lady"></figure>
 
 ## I viaggi psichedelici (e cosa dicono i fatti)
 Nella controcultura di quegli anni l'LSD faceva parte della scena, e il **rock psichedelico** cercava di rendere in musica le distorsioni di colori, spazio e tempo che si associavano a quelle esperienze. Hendrix aveva gli strumenti giusti per farlo: **feedback, fuzz, wah wah, effetti di studio** e un uso nuovo dello stereo. Ne escono brani come quelli di *Axis: Bold as Love*, che nel dicembre 1967 arriva con una copertina psichedelica, e le lunghe sperimentazioni di *Electric Ladyland*.
@@ -36,8 +42,12 @@ Il caso più famoso è ***Purple Haze***, per molti l'inno dell'acido. Ma Hendri
 
 **Un'altra cosa va detta con chiarezza:** l'immagine romantica dei "viaggi" ha un lato duro. Hendrix morì il **18 settembre 1970** a Londra, a 27 anni, soffocato dal proprio vomito dopo aver assunto **barbiturici (sonniferi) insieme all'alcol. Non fu l'LSD.** L'inchiesta si chiuse con un **verdetto aperto**, senza prove di suicidio, e i dettagli di quella notte sono ancora discussi. Il sogno hippie era già in crisi: il suo ultimo grande concerto, al festival "Love and Peace" di **Fehmarn**, in Germania, il 6 settembre 1970, fu accolto con fischi.
 
+<figure class="yt" data-id="cJunCsrhJjg" data-title="Purple Haze"></figure>
+
 ## Woodstock e il Vietnam
 Il momento che più lo lega al clima di quegli anni è **Woodstock, nell'agosto 1969**. Hendrix chiude il festival, nella mattina di lunedì, con una **versione dell'inno americano** costruita su feedback, distorsione e rumori che molti ascoltatori hanno sentito come un commento alla **guerra del Vietnam**. Il suo legame con quel tema non era solo musicale: aveva fatto il militare nella 101ª aviotrasportata, e all'inizio del 1970 partecipò a un concerto contro la guerra al Madison Square Garden.
+
+<figure class="yt" data-id="qFfnlYbFEiE" data-title="Voodoo Child (Slight Return)"></figure>
 
 ## Il suono
 - **Il feedback come strumento:** lo controllava avvicinandosi all'amplificatore, in genere un **Marshall a volume alto**.
@@ -46,11 +56,15 @@ Il momento che più lo lega al clima di quegli anni è **Woodstock, nell'agosto 
 - **Band of Gypsys** (1969-1970): con questo gruppo esplora funk e blues.
 - **1992:** entra nella Rock and Roll Hall of Fame.
 
+<figure class="yt" data-id="Wc7B4i89008" data-title="The Wind Cries Mary"></figure>
+
 ## Dischi da ascoltare
 - ***Are You Experienced*** (1967): il punto di partenza.
 - ***Axis: Bold as Love*** (1967): il più psichedelico e delicato.
 - ***Electric Ladyland*** (1968): il più ambizioso.
 - ***Band of Gypsys*** (1970): dal vivo, più funk.
+
+<figure class="yt" data-id="TLV4_xaYynY" data-title="All Along the Watchtower"></figure>
 
 ## Il suo suono sulla tua chitarra
 Una **Stratocaster ben regolata** fa gran parte del lavoro: leggi [che cos'è il setup](/blog/guide/che-cose-il-setup-di-una-chitarra/). Per una chitarra nuova guarda la [vendita di strumenti](/servizi/vendita-strumenti-musicali/); per farla sistemare c'è l'[assistenza tecnica](/servizi/assistenza-tecnica/).

@@ -151,3 +151,5 @@ Tutto da Desktop Commander sul PC di Mirco, con Python. Il connettore GitHub non
 - Layout articoli sotto 1024px (30/11/2026): sotto 64em la griglia non c'e, il #main e' flex: .sidebar e article.page devono avere flex 100% (post-sidebar.html, media max-width:63.99em), altrimenti il testo si schiaccia a destra.
 
 - Formattazione articoli artisti (30/11/2026, provata su Hendrix): grassetto solo su nomi chiave, date, luoghi e fatti da ricordare (circa 40 per articolo), titoli dei dischi in grassetto+corsivo nell'elenco, sezioni con elenco puntato quando sono voci distinte (es. 'Il suono'). Per riscrivere un .md senza toccare il front matter: tenere le righe fino al primo paragrafo, scrivere il corpo con write_file e unire con [IO.File]::WriteAllText UTF8 senza BOM.
+
+- Video YouTube negli articoli (30/11/2026, provato su Hendrix): <figure class="yt" data-id="ID" data-title="Titolo"></figure> tra una sezione e l'altra + in cima <link href=/assets/css/video-yt.css> e <script src=/assets/js/video-yt.js defer>. Responsive 16:9 (aspect-ratio), miniatura + iframe youtube-nocookie solo al clic, link Guarda su YouTube. Gli ID vanno presi da pagine vere (mai inventati).
