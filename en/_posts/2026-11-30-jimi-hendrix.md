@@ -21,36 +21,40 @@ tr_hash: 13m95h8
 
 <figure class="art-foto"><img src="/assets/images/artisti/hendrix.jpg" alt="Jimi Hendrix" loading="lazy"></figure>
 
-Jimi Hendrix (Seattle, 1942 - London, 1970) is the guitarist who changed the sound of the electric guitar more than anyone else. Left-handed, he played a right-handed Fender Stratocaster turned upside down, and in less than four years he left records that are still played today. He is also one of the strongest images of the 1960s counterculture: the guitarist of the hippie era, of the Summer of Love and of Woodstock. How much of that fame is history and how much is legend? Here is the whole story, including the question of the "psychedelic trips".
+**Jimi Hendrix** (Seattle, 1942 - London, 1970) is the guitarist who changed the sound of the electric guitar more than anyone else. Left-handed, he played a **right-handed Fender Stratocaster turned upside down**, and in **less than four years** he left records that are still played today. He is also one of the strongest images of the **1960s counterculture**: the guitarist of the hippie era, of the Summer of Love and of Woodstock. How much of that fame is history and how much is legend? Here is the whole story, including the question of the **"psychedelic trips"**.
 
 ## From rhythm and blues to London
-Before becoming Hendrix, Jimi was a backing guitarist on the American rhythm and blues circuit, playing behind artists such as the Isley Brothers. In 1961 he served in the US Army, in the 101st Airborne Division. In 1966 Chas Chandler, a former bassist of the Animals, brought him to London, where he formed the Jimi Hendrix Experience with Noel Redding on bass and Mitch Mitchell on drums. The debut album, *Are You Experienced* (1967), includes *Purple Haze* and *Hey Joe*. It was followed by *Axis: Bold as Love* (1967) and the double album *Electric Ladyland* (1968), with *All Along the Watchtower* (a Bob Dylan song) and *Voodoo Child (Slight Return)*.
+Before becoming Hendrix, Jimi was a backing guitarist on the American rhythm and blues circuit, playing behind artists such as the **Isley Brothers**. In 1961 he served in the US Army, in the **101st Airborne Division**. In **1966 Chas Chandler**, a former bassist of the Animals, brought him to London, where he formed the **Jimi Hendrix Experience** with Noel Redding on bass and Mitch Mitchell on drums. The debut album, *Are You Experienced* (1967), includes *Purple Haze* and *Hey Joe*. It was followed by *Axis: Bold as Love* (1967) and the double album *Electric Ladyland* (1968), with *All Along the Watchtower* (a Bob Dylan song) and *Voodoo Child (Slight Return)*.
 
 ## A symbol of the counterculture?
-Largely yes, with one caveat. In January 1967 San Francisco held the Human Be-In, and over the summer more than a hundred thousand young people flocked to the Haight-Ashbury district: this was the Summer of Love, when hippie culture (peace, free love, rejection of war, psychedelic music) became a mass phenomenon. The Monterey festival, on 16-18 June 1967, is regarded as the informal opening of that summer, and it is where Hendrix introduced himself to American audiences. He was introduced by Brian Jones of the Rolling Stones, the show ended with his guitar set on fire, and his legend began that night.
+**Largely yes, with one caveat.** In January 1967 San Francisco held the Human Be-In, and over the summer more than a hundred thousand young people flocked to the Haight-Ashbury district: this was the **Summer of Love**, when hippie culture (peace, free love, rejection of war, psychedelic music) became a mass phenomenon. The **Monterey festival, on 16-18 June 1967**, is regarded as the informal opening of that summer, and it is where Hendrix introduced himself to American audiences. He was introduced by Brian Jones of the Rolling Stones, the show ended with his **guitar set on fire**, and his legend began that night.
 
-The caveat: Hendrix did not come out of the San Francisco scene. He was a Black musician raised in rhythm and blues who found fame by way of London. The "hippie" label was largely given to him by audiences and the press; his music, between blues, soul, rock and experimentation, is wider than any label.
+**The caveat:** Hendrix did not come out of the San Francisco scene. He was a Black musician raised in rhythm and blues who found fame by way of London. The "hippie" label was largely given to him by audiences and the press; his music, between blues, soul, rock and experimentation, is wider than any label.
 
 ## The psychedelic trips (and what the facts say)
-In the counterculture of those years LSD was part of the scene, and psychedelic rock tried to render in music the distortions of colour, space and time associated with those experiences. Hendrix had the right tools for it: feedback, fuzz, wah-wah, studio effects and a new use of stereo. The result includes the tracks of *Axis: Bold as Love*, which arrived in December 1967 with a psychedelic sleeve, and the long experiments of *Electric Ladyland*.
+In the counterculture of those years LSD was part of the scene, and **psychedelic rock** tried to render in music the distortions of colour, space and time associated with those experiences. Hendrix had the right tools for it: **feedback, fuzz, wah-wah, studio effects** and a new use of stereo. The result includes the tracks of *Axis: Bold as Love*, which arrived in December 1967 with a psychedelic sleeve, and the long experiments of *Electric Ladyland*.
 
-The most famous case is *Purple Haze*, for many the anthem of acid. But Hendrix explained it differently: he said it came from a dream in which he was walking under the sea, and the title is linked to the science fiction novel *Night of Light* by Philip José Farmer, which he had read. At other times he described it as a love song, and Chandler stated that Hendrix was not under the influence of anything while writing it. The "psychedelic" reading remains legitimate, because the lyrics are ambiguous, but it is not the only one.
+The most famous case is ***Purple Haze***, for many the anthem of acid. But Hendrix explained it differently: he said it came from **a dream in which he was walking under the sea**, and the title is linked to the science fiction novel *Night of Light* by Philip José Farmer, which he had read. At other times he described it as a love song, and Chandler stated that Hendrix was **not under the influence of anything** while writing it. The "psychedelic" reading remains legitimate, because the lyrics are ambiguous, but it is not the only one.
 
-Something else needs saying plainly: the romantic image of the "trips" has a hard side. Hendrix died on 18 September 1970 in London, aged 27, choking on his own vomit after taking barbiturates (sleeping pills) together with alcohol. It was not LSD. The inquest ended with an open verdict, with no evidence of suicide, and the details of that night are still debated. The hippie dream was already in trouble: his last big concert, at the "Love and Peace" festival on Fehmarn, Germany, on 6 September 1970, was met with boos.
+**Something else needs saying plainly:** the romantic image of the "trips" has a hard side. Hendrix died on **18 September 1970** in London, aged 27, choking on his own vomit after taking **barbiturates (sleeping pills) together with alcohol. It was not LSD.** The inquest ended with an **open verdict**, with no evidence of suicide, and the details of that night are still debated. The hippie dream was already in trouble: his last big concert, at the "Love and Peace" festival on **Fehmarn**, Germany, on 6 September 1970, was met with boos.
 
 ## Woodstock and Vietnam
-The moment that ties him most closely to the mood of those years is Woodstock, in August 1969. Hendrix closed the festival, on Monday morning, with a version of the American anthem built on feedback, distortion and noise that many listeners heard as a comment on the Vietnam War. His link with that subject was not only musical: he had served in the Army, and in early 1970 he took part in an anti-war concert at Madison Square Garden.
+The moment that ties him most closely to the mood of those years is **Woodstock, in August 1969**. Hendrix closed the festival, on Monday morning, with a **version of the American anthem** built on feedback, distortion and noise that many listeners heard as a comment on the **Vietnam War**. His link with that subject was not only musical: he had served in the Army, and in early 1970 he took part in an anti-war concert at Madison Square Garden.
 
 ## The sound
-Hendrix used feedback like an instrument, controlling it by moving close to the amplifier, usually a Marshall turned up loud. He combined favourite pedals such as the Fuzz Face and the wah-wah with a very varied touch: chords fretted with the thumb, bends, vibrato and slides. *Little Wing* shows his gentler side, with chords and small phrases played together. With the Band of Gypsys, in 1969 and 1970, he explored funk and blues. He was inducted into the Rock and Roll Hall of Fame in 1992.
+- **Feedback as an instrument:** he controlled it by moving close to the amplifier, usually a **Marshall turned up loud**.
+- **Pedals:** the **Fuzz Face** and the **wah-wah**.
+- **Touch:** very varied, with chords fretted with the thumb, bends, vibrato and slides. *Little Wing* shows his gentler side, with chords and small phrases played together.
+- **Band of Gypsys** (1969-1970): with this group he explored funk and blues.
+- **1992:** inducted into the Rock and Roll Hall of Fame.
 
 ## Records to hear
-- *Are You Experienced* (1967): the starting point.
-- *Axis: Bold as Love* (1967): the most psychedelic and gentle.
-- *Electric Ladyland* (1968): the most ambitious.
-- *Band of Gypsys* (1970): live, more funk.
+- ***Are You Experienced*** (1967): the starting point.
+- ***Axis: Bold as Love*** (1967): the most psychedelic and gentle.
+- ***Electric Ladyland*** (1968): the most ambitious.
+- ***Band of Gypsys*** (1970): live, more funk.
 
 ## His sound on your guitar
-A well set-up Stratocaster does most of the work: read [what a setup is](/en/blog/guides/guitar-setup/). For a new guitar see the [instruments for sale](/en/services/musical-instruments-for-sale/); to have yours adjusted there is [technical support](/en/services/technical-support/).
+A **well set-up Stratocaster** does most of the work: read [what a setup is](/en/blog/guides/guitar-setup/). For a new guitar see the [instruments for sale](/en/services/musical-instruments-for-sale/); to have yours adjusted there is [technical support](/en/services/technical-support/).
 
 See also the ranking of the [best rock guitarists](/en/blog/rankings/best-rock-guitarists/).
