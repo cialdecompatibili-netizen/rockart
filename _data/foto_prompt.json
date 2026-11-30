@@ -1,0 +1,13 @@
+{
+ "template": "Fotografia di prodotto professionale e-commerce: {nome}, {aspetto}. Sfondo neutro chiaro sfumato, luce morbida da studio, alta definizione, nessun testo, nessuna scritta, nessun logo, nessuna persona",
+ "default": "",
+ "aspetti": {
+  "chitarra-elettrica-demo": "an electric guitar with a solid body, two humbucker pickups, generic unbranded headstock, full instrument standing on a plain light background",
+  "chitarra-acustica-demo": "a steel-string acoustic folk guitar, natural wood finish, generic unbranded headstock, full instrument standing on a plain light background",
+  "chitarra-classica-demo": "a full-size classical guitar with nylon strings, light wood, wide neck, generic unbranded headstock, full instrument standing on a plain light background",
+  "basso-elettrico-demo": "a 4-string electric bass guitar, solid body, generic unbranded headstock, full instrument standing on a plain light background",
+  "cajon-demo": "a wooden cajon percussion box, plain light wood, no logos, standing on a plain light background",
+  "amplificatore-chitarra-demo": "a small guitar combo amplifier with black tolex, control knobs on top, no logos, no text, standing on a plain light background",
+  "handpan-demo": "a steel handpan drum, dome shaped with tone fields, no logos, resting on a plain light background"
+ }
+}

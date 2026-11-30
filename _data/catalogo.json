@@ -114,6 +114,139 @@
           "descrizione": "Demo product: electric guitar string set. Price and description are placeholders."
         }
       }
+    },
+    {
+      "tipo": "fisico",
+      "id": "chitarra-elettrica-demo",
+      "nome": "Chitarra elettrica a corpo solido",
+      "categoria": "chitarre-elettriche",
+      "prezzo_centesimi": 24900,
+      "descrizione": "Prodotto demo: chitarra elettrica a corpo solido. Prezzo e descrizione sono segnaposto.",
+      "descrizione_completa": "Prodotto demo: chitarra elettrica a corpo solido, adatta a rock, blues e metal.\nIn negozio ogni strumento viene controllato e regolato prima della consegna. Prezzo e descrizione sono segnaposto da confermare.",
+      "immagine": "assets/images/prodotti/chitarra-elettrica-demo.webp",
+      "icona": "",
+      "visibile": true,
+      "tr": {
+        "en": {
+          "nome": "Solid-body electric guitar",
+          "descrizione": "Demo product: solid-body electric guitar. Price and description are placeholders.",
+          "descrizione_completa": "Demo product: solid-body electric guitar, suited to rock, blues and metal.\nIn the store every instrument is checked and set up before delivery. Price and description are placeholders to be confirmed."
+        }
+      }
+    },
+    {
+      "tipo": "fisico",
+      "id": "chitarra-acustica-demo",
+      "nome": "Chitarra acustica folk",
+      "categoria": "chitarre-acustiche",
+      "prezzo_centesimi": 18900,
+      "descrizione": "Prodotto demo: chitarra acustica folk. Prezzo e descrizione sono segnaposto.",
+      "descrizione_completa": "Prodotto demo: chitarra acustica folk, per accompagnare, cantare e studiare.\nIn negozio ogni strumento viene controllato e regolato prima della consegna. Prezzo e descrizione sono segnaposto da confermare.",
+      "immagine": "assets/images/prodotti/chitarra-acustica-demo.webp",
+      "icona": "",
+      "visibile": true,
+      "tr": {
+        "en": {
+          "nome": "Folk acoustic guitar",
+          "descrizione": "Demo product: folk acoustic guitar. Price and description are placeholders.",
+          "descrizione_completa": "Demo product: folk acoustic guitar, for accompanying, singing and practising.\nIn the store every instrument is checked and set up before delivery. Price and description are placeholders to be confirmed."
+        }
+      }
+    },
+    {
+      "tipo": "fisico",
+      "id": "chitarra-classica-demo",
+      "nome": "Chitarra classica 4/4",
+      "categoria": "chitarre-classiche",
+      "prezzo_centesimi": 12900,
+      "descrizione": "Prodotto demo: chitarra classica 4/4 con corde in nylon. Prezzo e descrizione sono segnaposto.",
+      "descrizione_completa": "Prodotto demo: chitarra classica a misura intera con corde in nylon, adatta a chi comincia e allo studio.\nIn negozio ogni strumento viene controllato e regolato prima della consegna. Prezzo e descrizione sono segnaposto da confermare.",
+      "immagine": "assets/images/prodotti/chitarra-classica-demo.webp",
+      "icona": "",
+      "visibile": true,
+      "tr": {
+        "en": {
+          "nome": "Classical guitar 4/4",
+          "descrizione": "Demo product: full-size classical guitar with nylon strings. Price and description are placeholders.",
+          "descrizione_completa": "Demo product: full-size classical guitar with nylon strings, suited to beginners and study.\nIn the store every instrument is checked and set up before delivery. Price and description are placeholders to be confirmed."
+        }
+      }
+    },
+    {
+      "tipo": "fisico",
+      "id": "basso-elettrico-demo",
+      "nome": "Basso elettrico a 4 corde",
+      "categoria": "bassi",
+      "prezzo_centesimi": 26900,
+      "descrizione": "Prodotto demo: basso elettrico a 4 corde. Prezzo e descrizione sono segnaposto.",
+      "descrizione_completa": "Prodotto demo: basso elettrico a 4 corde per band, studio e live.\nIn negozio ogni strumento viene controllato e regolato prima della consegna. Prezzo e descrizione sono segnaposto da confermare.",
+      "immagine": "assets/images/prodotti/basso-elettrico-demo.webp",
+      "icona": "",
+      "visibile": true,
+      "tr": {
+        "en": {
+          "nome": "4-string electric bass",
+          "descrizione": "Demo product: 4-string electric bass. Price and description are placeholders.",
+          "descrizione_completa": "Demo product: 4-string electric bass for bands, studio and live.\nIn the store every instrument is checked and set up before delivery. Price and description are placeholders to be confirmed."
+        }
+      }
+    },
+    {
+      "tipo": "fisico",
+      "id": "cajon-demo",
+      "nome": "Cajón in legno",
+      "categoria": "batterie-percussioni",
+      "prezzo_centesimi": 8900,
+      "descrizione": "Prodotto demo: cajón in legno, percussione da suonare seduti. Prezzo e descrizione sono segnaposto.",
+      "descrizione_completa": "Prodotto demo: cajón in legno, percussione da suonare seduti, adatta ad accompagnare chitarra e voce.\nPrezzo e descrizione sono segnaposto da confermare.",
+      "immagine": "assets/images/prodotti/cajon-demo.webp",
+      "icona": "",
+      "visibile": true,
+      "tr": {
+        "en": {
+          "nome": "Wooden cajon",
+          "descrizione": "Demo product: wooden cajon, a percussion box played while seated. Price and description are placeholders.",
+          "descrizione_completa": "Demo product: wooden cajon, a percussion box played while seated, suited to accompanying guitar and voice.\nPrice and description are placeholders to be confirmed."
+        }
+      }
+    },
+    {
+      "tipo": "fisico",
+      "id": "amplificatore-chitarra-demo",
+      "nome": "Amplificatore combo per chitarra",
+      "categoria": "amplificatori",
+      "prezzo_centesimi": 17900,
+      "descrizione": "Prodotto demo: amplificatore combo per chitarra elettrica. Prezzo e descrizione sono segnaposto.",
+      "descrizione_completa": "Prodotto demo: amplificatore combo per chitarra elettrica, per studiare e suonare in sala prove.\nIn negozio c'è anche l'assistenza tecnica per amplificatori. Prezzo e descrizione sono segnaposto da confermare.",
+      "immagine": "assets/images/prodotti/amplificatore-chitarra-demo.webp",
+      "icona": "",
+      "visibile": true,
+      "tr": {
+        "en": {
+          "nome": "Guitar combo amplifier",
+          "descrizione": "Demo product: electric guitar combo amplifier. Price and description are placeholders.",
+          "descrizione_completa": "Demo product: electric guitar combo amplifier, for practising and playing in the rehearsal room.\nThe store also offers technical support for amplifiers. Price and description are placeholders to be confirmed."
+        }
+      }
+    },
+    {
+      "tipo": "fisico",
+      "id": "handpan-demo",
+      "nome": "Handpan in acciaio",
+      "categoria": "handpan",
+      "prezzo_centesimi": 129000,
+      "descrizione": "Prodotto demo: handpan in acciaio, strumento a percussione dal suono armonico. Prezzo e descrizione sono segnaposto.",
+      "descrizione_completa": "Prodotto demo: handpan in acciaio, strumento a percussione che si suona con le mani.\nPer sapere come sceglierlo leggi la guida nel blog. Prezzo e descrizione sono segnaposto da confermare.",
+      "immagine": "assets/images/prodotti/handpan-demo.webp",
+      "icona": "",
+      "visibile": true,
+      "tr": {
+        "en": {
+          "nome": "Steel handpan",
+          "descrizione": "Demo product: steel handpan, a percussion instrument with a harmonic sound. Price and description are placeholders.",
+          "descrizione_completa": "Demo product: steel handpan, a percussion instrument played with the hands.\nRead the guide on the blog to learn how to choose one. Price and description are placeholders to be confirmed."
+        }
+      }
     }
   ]
 }
