@@ -8,7 +8,7 @@ author_profile: false
 classes: wide
 lang: en
 locale: en
-seo_title: "The best rock bassists"
+seo_title: "Bassists"
 seo_description: "The bass players who changed how bands sound: style, key records and why they are worth hearing."
 tr: tradotto
 tr_hash: 33ywvq

@@ -8,8 +8,8 @@ author_profile: false
 classes: wide
 lang: en
 locale: en
-seo_title: "The best rock drummers"
-seo_description: "The greatest drummers in rock history: technique, groove and the records to hear to understand them."
+seo_title: "Drummers"
+seo_description: "The greatest drummers in music history: technique, groove and the records to hear to understand them."
 tr: tradotto
 tr_hash: 33ywvq
 ---

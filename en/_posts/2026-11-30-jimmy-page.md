@@ -11,8 +11,8 @@ header:
   teaser: /assets/images/artisti/jimmy-page.jpg
 categories:
   - Guitarists
-tr: da_aggiornare
-tr_hash: 14rtpbg
+tr: tradotto
+tr_hash: 1wbrrhf
 ---
 
 <figure class="art-foto"><img src="/assets/images/artisti/jimmy-page.jpg" alt="Jimmy Page with his guitar" loading="lazy"></figure>

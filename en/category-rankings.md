@@ -8,8 +8,8 @@ author_profile: false
 classes: wide
 lang: en
 locale: en
-seo_title: "Rankings: the best of rock and metal"
-seo_description: "Rock Art rankings: the best rock and metal guitarists, bassists, drummers and singers, with records to start from."
+seo_title: "Rankings: the best musicians"
+seo_description: "Rock Art rankings: the best guitarists, bassists, drummers and singers, with records to start from."
 tr: tradotto
 tr_hash: 33ywvq
 ---
