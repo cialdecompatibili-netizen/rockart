@@ -140,3 +140,6 @@ Tutto da Desktop Commander sul PC di Mirco, con Python. Il connettore GitHub non
 - Dopo ogni articolo: `python automation/permalink_articoli.py --apply`, `python automation/allinea_hash.py en`, `..\pubblica.ps1 -Tutto`, verifica online. Script di esempio: claudetemp\artisti5.py e artisti6_page.py.
 - Le categorie senza articoli restano `noindex: true`; si toglie col primo articolo.
 - Classifiche: ogni voce `## N. Nome` ha sotto il titolo una foto piccola `<figure class="art-mini">` (file assets/images/artisti/<nome-slug>.jpg, da Commons, senza didascalia) e ogni classifica ha `header: teaser`. Se l'artista non ha foto libera adatta, nessuna foto (es. James Jamerson).
+
+- Menu mobile (grid): un figlio con margin-left:auto dentro la griglia si restringe e va a destra; sul pannello .nv__panel mettere margin-left:0;width:100%;justify-self:stretch (30/11/2026).
+- Pannelli psichedelico.css: applicare il fondo bianco solo a 'header .page__meta', non a .page__meta (finisce anche nelle card correlate e diventa una pillola troppo larga).
