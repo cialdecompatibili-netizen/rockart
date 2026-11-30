@@ -1,38 +1,38 @@
 [
   {
-    "nome": "blog",
-    "descrizione": "News, insights and behind the scenes"
-  },
-  {
-    "nome": "Guides",
-    "descrizione": "Step-by-step instructions, explained simply."
-  },
-  {
-    "nome": "News",
-    "descrizione": "Updates and news from the site."
-  },
-  {
-    "nome": "Guitarists",
-    "descrizione": "The most influential rock, blues and metal guitarists: who they are, what sets them apart and which records to start with."
-  },
-  {
     "nome": "Bassists",
     "descrizione": "The bass players who changed how bands sound: style, key records and why they matter."
+  },
+  {
+    "nome": "blog",
+    "descrizione": "News, insights and behind the scenes"
   },
   {
     "nome": "Drummers",
     "descrizione": "The greatest drummers in rock history: technique, groove and records to hear."
   },
   {
-    "nome": "Singers",
-    "descrizione": "The voices and frontmen who shaped rock and metal: style, bands and key records."
+    "nome": "Guides",
+    "descrizione": "Step-by-step instructions, explained simply."
+  },
+  {
+    "nome": "Guitarists",
+    "descrizione": "The most influential rock, blues and metal guitarists: who they are, what sets them apart and which records to start with."
+  },
+  {
+    "nome": "Handpan",
+    "descrizione": "The handpan: how it sounds, how to choose one and how to look after it."
+  },
+  {
+    "nome": "News",
+    "descrizione": "Updates and news from the site."
   },
   {
     "nome": "Rankings",
     "descrizione": "Lists of the best rock and metal guitarists, bassists, drummers and singers."
   },
   {
-    "nome": "Handpan",
-    "descrizione": "The handpan: how it sounds, how to choose one and how to look after it."
+    "nome": "Singers",
+    "descrizione": "The voices and frontmen who shaped rock and metal: style, bands and key records."
   }
 ]

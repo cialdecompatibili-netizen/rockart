@@ -1,21 +1,5 @@
 [
   {
-    "nome": "blog",
-    "descrizione": "Novita', approfondimenti e dietro le quinte"
-  },
-  {
-    "nome": "Guide",
-    "descrizione": "Istruzioni passo passo, spiegate semplici."
-  },
-  {
-    "nome": "Novità",
-    "descrizione": "Aggiornamenti e notizie dal sito."
-  },
-  {
-    "nome": "Chitarristi",
-    "descrizione": "I chitarristi più influenti di rock, blues e metal: chi sono, cosa li rende unici e da quali dischi partire."
-  },
-  {
     "nome": "Bassisti",
     "descrizione": "I bassisti che hanno cambiato il suono delle band: stile, dischi chiave e perché ascoltarli."
   },
@@ -24,15 +8,31 @@
     "descrizione": "I batteristi più grandi della storia del rock: tecnica, groove e dischi da ascoltare."
   },
   {
+    "nome": "blog",
+    "descrizione": "Novita', approfondimenti e dietro le quinte"
+  },
+  {
     "nome": "Cantanti",
     "descrizione": "Le voci e i frontman che hanno fatto la storia di rock e metal: stile, band e dischi chiave."
+  },
+  {
+    "nome": "Chitarristi",
+    "descrizione": "I chitarristi più influenti di rock, blues e metal: chi sono, cosa li rende unici e da quali dischi partire."
   },
   {
     "nome": "Classifiche",
     "descrizione": "Le liste dei migliori chitarristi, bassisti, batteristi e cantanti del rock e del metal."
   },
   {
+    "nome": "Guide",
+    "descrizione": "Istruzioni passo passo, spiegate semplici."
+  },
+  {
     "nome": "Handpan",
     "descrizione": "Lo strumento handpan: come suona, come si sceglie e come si cura."
+  },
+  {
+    "nome": "Novità",
+    "descrizione": "Aggiornamenti e notizie dal sito."
   }
 ]
