@@ -17,6 +17,12 @@ faq:
     a: "Passa in negozio in Via Nomentana 339 a Fonte Nuova (Roma) o chiama il 06 90024091 per disponibilità, orari e costi."
   - q: "A chi è rivolto il corso?"
     a: "A chi parte da zero e a chi già suona e vuole migliorare."
+  - q: "Serve un computer mio?"
+    a: "Per lavorare a casa si: chiedi in negozio cosa serve per partire."
+  - q: "Dove si trova Rock Art?"
+    a: "In Via Nomentana 339 a Fonte Nuova, vicino a Roma. Per informazioni chiama il 06 90024091."
+  - q: "Posso chiedere prima informazioni?"
+    a: "Certo: chiama il 06 90024091 o passa in negozio, senza impegno."
 ---
 
 Registrare e produrre musica da casa: dal primo suono su una scheda audio al brano finito.
@@ -32,3 +38,14 @@ Per programma e disponibilità scrivici dalla pagina [contatti](/contatti/).
 
 ## Come informarsi
 Per disponibilità, orari e costi passa in negozio in Via Nomentana 339 a Fonte Nuova (Roma) o chiama il 06 90024091. Vedi anche [tutti i corsi](/corsi/) e i [contatti](/contatti/).
+
+## Per chi è
+Questo corso è pensato per: A chi vuole creare le proprie basi e canzoni al computer e capire come nasce un brano registrato.
+
+## Errori comuni da evitare
+- Aggiungere troppe tracce prima di avere un'idea chiara
+- Mixare con volume troppo alto e perdere il giudizio
+- Non salvare versioni del progetto
+
+## Prenota o chiedi informazioni
+Per disponibilità, orari e costi chiama il [06 90024091](tel:+390690024091) o passa in negozio in Via Nomentana 339 a Fonte Nuova (Roma): ti diciamo cosa serve per iniziare e da quale livello partire. Se preferisci, [scrivici dalla pagina contatti](/contatti/).

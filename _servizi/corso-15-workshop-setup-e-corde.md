@@ -17,6 +17,12 @@ faq:
     a: "Passa in negozio in Via Nomentana 339 a Fonte Nuova (Roma) o chiama il 06 90024091 per disponibilità, orari e costi."
   - q: "A chi è rivolto il corso?"
     a: "A chi parte da zero e a chi già suona e vuole migliorare."
+  - q: "Posso portare la mia chitarra?"
+    a: "Chiedi in negozio come organizzare il workshop; per interventi più complessi vedi l'assistenza tecnica."
+  - q: "Dove si trova Rock Art?"
+    a: "In Via Nomentana 339 a Fonte Nuova, vicino a Roma. Per informazioni chiama il 06 90024091."
+  - q: "Posso chiedere prima informazioni?"
+    a: "Certo: chiama il 06 90024091 o passa in negozio, senza impegno."
 ---
 
 Workshop pratico per imparare a cambiare le corde e capire il setup della tua chitarra, con lo strumento in mano.
@@ -32,3 +38,14 @@ Leggi prima la guida per [cambiare le corde](/blog/guide/come-cambiare-le-corde-
 
 ## Come informarsi
 Per disponibilità, orari e costi passa in negozio in Via Nomentana 339 a Fonte Nuova (Roma) o chiama il 06 90024091. Vedi anche [tutti i corsi](/corsi/) e i [contatti](/contatti/).
+
+## Per chi è
+Questo corso è pensato per: A chi vuole imparare a regolare e mantenere la propria chitarra: cambio corde, altezza delle corde e cura dello strumento.
+
+## Errori comuni da evitare
+- Cambiare tutte le corde senza una procedura e perdere l'accordatura
+- Lasciare lo strumento in ambienti troppo umidi o caldi
+- Regolare il truss rod senza sapere cosa si fa
+
+## Prenota o chiedi informazioni
+Per disponibilità, orari e costi chiama il [06 90024091](tel:+390690024091) o passa in negozio in Via Nomentana 339 a Fonte Nuova (Roma): ti diciamo cosa serve per iniziare e da quale livello partire. Se preferisci, [scrivici dalla pagina contatti](/contatti/).

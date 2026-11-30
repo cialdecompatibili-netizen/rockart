@@ -20,6 +20,12 @@ faq:
     a: "Come to the store at Via Nomentana 339 in Fonte Nuova (Rome) or call 06 90024091 for availability, times and costs."
   - q: "Who is the course for?"
     a: "For people starting from zero and for those who already play and want to improve."
+  - q: "Keyboard or piano?"
+    a: "A suitable keyboard is fine to begin; in the store you can get advice on the right instrument."
+  - q: "Where is Rock Art?"
+    a: "At Via Nomentana 339 in Fonte Nuova, near Rome. Call 06 90024091 for information."
+  - q: "Can I ask for information first?"
+    a: "Of course: call 06 90024091 or come to the store, no commitment."
 ---
 
 Piano and modern keyboard lessons: reading, chords and accompaniment.
@@ -35,3 +41,14 @@ For details on the course use the [contact](/en/contact/) page.
 
 ## How to find out more
 For availability, times and costs come to the store at Via Nomentana 339 in Fonte Nuova (Rome) or call 06 90024091. See also [all courses](/en/courses/) and [contact](/en/contact/).
+
+## Who it is for
+This course is designed for: Those who want to play chords, melodies and accompaniments, or approach music with a visual, intuitive instrument.
+
+## Common mistakes to avoid
+- Always watching the hands instead of the score
+- Playing with the right hand only
+- Not practising regularly
+
+## Book or ask for information
+For availability, times and costs call [06 90024091](tel:+390690024091) or come to the store at Via Nomentana 339 in Fonte Nuova (Rome): we will tell you what you need to start and which level to begin from. If you prefer, [write to us from the contact page](/en/contact/).

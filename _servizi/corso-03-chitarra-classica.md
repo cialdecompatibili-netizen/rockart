@@ -17,6 +17,12 @@ faq:
     a: "Passa in negozio in Via Nomentana 339 a Fonte Nuova (Roma) o chiama il 06 90024091 per disponibilità, orari e costi."
   - q: "A chi è rivolto il corso?"
     a: "A chi parte da zero e a chi già suona e vuole migliorare."
+  - q: "Si legge la musica?"
+    a: "La chitarra classica si presta bene alla lettura dello spartito; per approfondire vedi anche il corso di teoria e lettura musicale."
+  - q: "Dove si trova Rock Art?"
+    a: "In Via Nomentana 339 a Fonte Nuova, vicino a Roma. Per informazioni chiama il 06 90024091."
+  - q: "Posso chiedere prima informazioni?"
+    a: "Certo: chiama il 06 90024091 o passa in negozio, senza impegno."
 ---
 
 Lezioni di chitarra classica, con corde di nylon: tecnica, lettura e repertorio.
@@ -32,3 +38,14 @@ Guarda le [chitarre classiche](/negozio/categoria/chitarre-classiche/) e leggi [
 
 ## Come informarsi
 Per disponibilità, orari e costi passa in negozio in Via Nomentana 339 a Fonte Nuova (Roma) o chiama il 06 90024091. Vedi anche [tutti i corsi](/corsi/) e i [contatti](/contatti/).
+
+## Per chi è
+Questo corso è pensato per: A chi vuole una base tecnica solida, il repertorio classico è uno studio ordinato della chitarra.
+
+## Errori comuni da evitare
+- Postura sbagliata, che causa tensioni a spalla e polso
+- Unghie della mano destra trascurate
+- Leggere lo spartito troppo tardi
+
+## Prenota o chiedi informazioni
+Per disponibilità, orari e costi chiama il [06 90024091](tel:+390690024091) o passa in negozio in Via Nomentana 339 a Fonte Nuova (Roma): ti diciamo cosa serve per iniziare e da quale livello partire. Se preferisci, [scrivici dalla pagina contatti](/contatti/).

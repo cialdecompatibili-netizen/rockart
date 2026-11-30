@@ -17,6 +17,12 @@ faq:
     a: "Passa in negozio in Via Nomentana 339 a Fonte Nuova (Roma) o chiama il 06 90024091 per disponibilità, orari e costi."
   - q: "A chi è rivolto il corso?"
     a: "A chi parte da zero e a chi già suona e vuole migliorare."
+  - q: "È adatto a chi non ha un ampli?"
+    a: "Sì: puoi capire come scegliere. Guarda anche la vendita strumenti."
+  - q: "Dove si trova Rock Art?"
+    a: "In Via Nomentana 339 a Fonte Nuova, vicino a Roma. Per informazioni chiama il 06 90024091."
+  - q: "Posso chiedere prima informazioni?"
+    a: "Certo: chiama il 06 90024091 o passa in negozio, senza impegno."
 ---
 
 Workshop per capire amplificatori e pedali: come costruire il tuo suono e collegare tutto nel modo giusto.
@@ -32,3 +38,14 @@ Leggi la guida sugli [amplificatori a valvole](/blog/guide/amplificatori-a-valvo
 
 ## Come informarsi
 Per disponibilità, orari e costi passa in negozio in Via Nomentana 339 a Fonte Nuova (Roma) o chiama il 06 90024091. Vedi anche [tutti i corsi](/corsi/) e i [contatti](/contatti/).
+
+## Per chi è
+Questo corso è pensato per: A chi suona chitarra o basso e vuole capire il proprio amplificatore: volumi, equalizzazione ed effetti.
+
+## Errori comuni da evitare
+- Partire sempre da tutte le manopole al massimo
+- Usare il suono da solista anche in gruppo
+- Collegare pedali nell'ordine sbagliato senza ascoltare
+
+## Prenota o chiedi informazioni
+Per disponibilità, orari e costi chiama il [06 90024091](tel:+390690024091) o passa in negozio in Via Nomentana 339 a Fonte Nuova (Roma): ti diciamo cosa serve per iniziare e da quale livello partire. Se preferisci, [scrivici dalla pagina contatti](/contatti/).

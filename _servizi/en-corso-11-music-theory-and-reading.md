@@ -20,6 +20,12 @@ faq:
     a: "Come to the store at Via Nomentana 339 in Fonte Nuova (Rome) or call 06 90024091 for availability, times and costs."
   - q: "Who is the course for?"
     a: "For people starting from zero and for those who already play and want to improve."
+  - q: "Does it help me play better?"
+    a: "Yes: understanding scales, chords and rhythm makes any instrument faster to learn."
+  - q: "Where is Rock Art?"
+    a: "At Via Nomentana 339 in Fonte Nuova, near Rome. Call 06 90024091 for information."
+  - q: "Can I ask for information first?"
+    a: "Of course: call 06 90024091 or come to the store, no commitment."
 ---
 
 Music theory and reading to understand what you play: notes, rhythm, scales and chords.
@@ -35,3 +41,14 @@ It goes well with any instrument course. Write to us from the [contact](/en/cont
 
 ## How to find out more
 For availability, times and costs come to the store at Via Nomentana 339 in Fonte Nuova (Rome) or call 06 90024091. See also [all courses](/en/courses/) and [contact](/en/contact/).
+
+## Who it is for
+This course is designed for: Those who play by ear and want to understand what they do, and those who need to read scores to study their instrument better.
+
+## Common mistakes to avoid
+- Learning theory without applying it right away
+- Reading notes one by one instead of recognising groups
+- Not training written rhythm
+
+## Book or ask for information
+For availability, times and costs call [06 90024091](tel:+390690024091) or come to the store at Via Nomentana 339 in Fonte Nuova (Rome): we will tell you what you need to start and which level to begin from. If you prefer, [write to us from the contact page](/en/contact/).
