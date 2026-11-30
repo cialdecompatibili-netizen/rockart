@@ -149,3 +149,5 @@ Tutto da Desktop Commander sul PC di Mirco, con Python. Il connettore GitHub non
 - Con PowerShell 5 Set-Content -Encoding UTF8 aggiunge il BOM: usare [IO.File]::WriteAllText con UTF8Encoding($false) sui file md/js.
 
 - Layout articoli sotto 1024px (30/11/2026): sotto 64em la griglia non c'e, il #main e' flex: .sidebar e article.page devono avere flex 100% (post-sidebar.html, media max-width:63.99em), altrimenti il testo si schiaccia a destra.
+
+- Formattazione articoli artisti (30/11/2026, provata su Hendrix): grassetto solo su nomi chiave, date, luoghi e fatti da ricordare (circa 40 per articolo), titoli dei dischi in grassetto+corsivo nell'elenco, sezioni con elenco puntato quando sono voci distinte (es. 'Il suono'). Per riscrivere un .md senza toccare il front matter: tenere le righe fino al primo paragrafo, scrivere il corpo con write_file e unire con [IO.File]::WriteAllText UTF8 senza BOM.
