@@ -1,4 +1,4 @@
-﻿---
+---
 layout: single
 ref: blog-jimi-hendrix
 title: "Jimi Hendrix"

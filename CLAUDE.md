@@ -1,4 +1,4 @@
-﻿# mistraltemplate1 - guida per Claude (template Jekyll adattivo)
+# mistraltemplate1 - guida per Claude (template Jekyll adattivo)
 
 Template Jekyll per GitHub Pages: si clona, si cambia quasi solo `_config.yml` e il sito si adatta (lingua, URL, brand, menu, shop). Obiettivo e stato del lavoro: `PROGETTO_TEMPLATE.md`.
 

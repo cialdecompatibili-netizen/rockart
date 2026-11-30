@@ -1,4 +1,4 @@
-﻿/* =====================================================================================
+/* =====================================================================================
    psichedelico.js - sfondo "trip" animato (plasma + onde concentriche) per l'articolo di Hendrix.
    COSA FA: dentro .psi-bg crea un <canvas> a bassa risoluzione (~176 px di larghezza) e ci disegna, pixel per pixel,
    una somma di onde (seni) intorno a 3 centri che girano piano, con una leggera deformazione e i colori che scorrono

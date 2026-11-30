@@ -1,4 +1,4 @@
-﻿---
+---
 layout: single
 ref: blog-jimi-hendrix
 title: "Jimi Hendrix"
@@ -11,7 +11,7 @@ header:
   teaser: /assets/images/artisti/hendrix.jpg
 categories:
   - Guitarists
-tr: tradotto
+tr: da_aggiornare
 tr_hash: 13m95h8
 ---
 
