@@ -15,9 +15,9 @@ tr: tradotto
 tr_hash: 13m95h8
 ---
 
-<link rel="stylesheet" href="/assets/css/psichedelico.css?v=3">
+<link rel="stylesheet" href="/assets/css/psichedelico.css?v=4">
 <div class="psi-bg" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i></div>
-<script src="/assets/js/psichedelico.js?v=1" defer></script>
+<script src="/assets/js/psichedelico.js?v=4" defer></script>
 
 <figure class="art-foto"><img src="/assets/images/artisti/hendrix.jpg" alt="Jimi Hendrix" loading="lazy"></figure>
 

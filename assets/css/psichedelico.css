@@ -82,3 +82,10 @@
 @media (max-width: 700px) {
   .psi-on .page__content, .psi-on .page__share, .psi-on .page__related { padding: .8rem 1rem; }
 }
+
+/* ---- ESPANSIONE: il trip riempie tutta la pagina tranne menu e footer (test 30/11/2026; backup: tag git backup-psichedelico-2026-11-30) ---- */
+/* sfondi di pagina trasparenti: il livello fisso .psi-bg (figlio di body, z-index -1) si vede ovunque; menu (.nv-header) e footer (.page__footer) hanno il loro sfondo e lo coprono */
+html body.psi-on, body.psi-on #main, body.psi-on .initial-content, body.psi-on .page, body.psi-on .page__inner-wrap,
+body.psi-on #main > article.page, body.psi-on .layout--single { background: transparent !important; }
+body.psi-on .nv-header, body.psi-on .nv { background-color: var(--t-nav-bg, #fff); }
+body.psi-on .page__footer { background-color: var(--ex-deep, #fff); position: relative; }
