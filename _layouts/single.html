@@ -114,6 +114,6 @@ PER CAMBIARE COSA COMPARE usa il front matter della pagina (header, share, relat
 
   {%- comment -%} Pagine servizio: in fondo le card degli altri servizi (stessa grafica delle card del blog) {%- endcomment -%}
   {% if page.collection == "servizi" %}
-    {% include servizi-correlati.html %}
+    {% if page.tipo == "corso" %}{% include servizi-correlati.html corsi=true %}{% else %}{% include servizi-correlati.html %}{% endif %}
   {% endif %}
 </div>

@@ -8,6 +8,7 @@ GUIDA-SVILUPPO: ALTRI SERVIZI in fondo alla pagina servizio. Il numero di card s
   esclusa la pagina corrente, massimo 4 card (pari, così la griglia a 2 colonne resta piena).
   Immagine card: header.teaser, altrimenti header.image; se mancano, card solo testo.
   Per cambiare il numero di card: variabile `max_card` qui sotto.
+  Corsi: le pagine con `tipo: corso` (stessa collection servizi) compaiono SOLO con include corsi=true e MAI nelle liste dei servizi (ne' qui ne' in home-servizi, che usa in_home:false).
 {%- endcomment -%}
 {%- assign max_card = include.max | default: 4 -%}
 {%- assign pl = page.lang | default: "it" -%}
@@ -20,6 +21,9 @@ GUIDA-SVILUPPO: ALTRI SERVIZI in fondo alla pagina servizio. Il numero di card s
   {%- for item in elenco -%}
     {%- assign chiave = "|" | append: item.url | append: "|" -%}
     {%- assign il = item.lang | default: "it" -%}
+    {%- assign it_corso = item.tipo | default: "" -%}
+    {%- if include.corsi and it_corso != "corso" -%}{%- continue -%}{%- endif -%}
+    {%- unless include.corsi -%}{%- if it_corso == "corso" -%}{%- continue -%}{%- endif -%}{%- endunless -%}
     {%- if il != pl or item.url == page.url or n >= max_card -%}{%- continue -%}{%- endif -%}
     {%- if visti contains chiave -%}{%- continue -%}{%- endif -%}
       {%- assign visti = visti | append: item.url | append: "|" -%}
@@ -41,7 +45,7 @@ GUIDA-SVILUPPO: ALTRI SERVIZI in fondo alla pagina servizio. Il numero di card s
     /* 4 card = griglia 2x2 (il tema di default ne mette 3 per riga e ne lascerebbe 1 sola) */
     @media (min-width:768px){.servizi-correlati .grid__item{width:calc(50% - 1em);margin-left:0;margin-right:1em;float:left}.servizi-correlati .grid__item:nth-child(even){margin-right:0;margin-left:1em}}
   </style>
-  {% unless include.nohead %}<h2 class="page__related-title">{% if pl == "en" %}Other services{% else %}Altri servizi{% endif %}</h2>{% endunless %}
+  {% unless include.nohead %}<h2 class="page__related-title">{% if include.corsi %}{% if pl == "en" %}Other courses{% else %}Altri corsi{% endif %}{% elsif pl == "en" %}Other services{% else %}Altri servizi{% endif %}</h2>{% endunless %}
   <div class="grid__wrapper">
     {{ cards }}
   </div>

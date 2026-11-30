@@ -3,6 +3,8 @@ main:
     url: /en/
   - title: "Services"
     url: /en/services/
+  - title: "Courses"
+    url: /en/courses/
   - title: "Blog"
     url: /en/blog/
   - title: "Shop"

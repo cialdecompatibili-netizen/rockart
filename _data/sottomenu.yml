@@ -44,3 +44,42 @@ Servizi:
   - divider: true
   - title: "Tutti i servizi"
     url: /servizi/
+
+Corsi:
+  - title: "Corso di chitarra elettrica"
+    url: /corsi/chitarra-elettrica/
+  - title: "Corso di chitarra acustica"
+    url: /corsi/chitarra-acustica/
+  - title: "Corso di chitarra classica"
+    url: /corsi/chitarra-classica/
+  - title: "Corso di basso elettrico"
+    url: /corsi/basso-elettrico/
+  - title: "Corso di batteria"
+    url: /corsi/batteria/
+  - title: "Corso di cajón e percussioni"
+    url: /corsi/cajon-e-percussioni/
+  - title: "Corso di handpan"
+    url: /corsi/handpan/
+  - title: "Corso di canto moderno"
+    url: /corsi/canto-moderno/
+  - divider: true
+  - title: "Corso di pianoforte e tastiera"
+    url: /corsi/pianoforte-e-tastiera/
+  - title: "Corso di ukulele"
+    url: /corsi/ukulele/
+  - title: "Teoria e lettura musicale"
+    url: /corsi/teoria-e-lettura-musicale/
+  - title: "Musica d'insieme e laboratorio band"
+    url: /corsi/musica-d-insieme/
+  - title: "Musica per bambini"
+    url: /corsi/musica-per-bambini/
+  - title: "Produzione musicale e home recording"
+    url: /corsi/produzione-musicale/
+  - divider: true
+  - title: "Workshop: setup e cambio corde"
+    url: /corsi/workshop-setup-e-corde/
+  - title: "Workshop: amplificatori e pedali"
+    url: /corsi/workshop-amplificatori/
+  - divider: true
+  - title: "Tutti i corsi"
+    url: /corsi/

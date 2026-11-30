@@ -12,3 +12,42 @@ Services:
   - divider: true
   - title: "All services"
     url: /en/services/
+
+Courses:
+  - title: "Electric guitar course"
+    url: /en/courses/electric-guitar/
+  - title: "Acoustic guitar course"
+    url: /en/courses/acoustic-guitar/
+  - title: "Classical guitar course"
+    url: /en/courses/classical-guitar/
+  - title: "Electric bass course"
+    url: /en/courses/electric-bass/
+  - title: "Drum course"
+    url: /en/courses/drums/
+  - title: "Cajón and percussion course"
+    url: /en/courses/cajon-and-percussion/
+  - title: "Handpan course"
+    url: /en/courses/handpan/
+  - title: "Modern singing course"
+    url: /en/courses/modern-singing/
+  - divider: true
+  - title: "Piano and keyboard course"
+    url: /en/courses/piano-and-keyboard/
+  - title: "Ukulele course"
+    url: /en/courses/ukulele/
+  - title: "Music theory and reading"
+    url: /en/courses/music-theory-and-reading/
+  - title: "Ensemble playing and band workshop"
+    url: /en/courses/ensemble-playing/
+  - title: "Music for kids"
+    url: /en/courses/music-for-kids/
+  - title: "Music production and home recording"
+    url: /en/courses/music-production/
+  - divider: true
+  - title: "Workshop: setup and string change"
+    url: /en/courses/setup-and-strings-workshop/
+  - title: "Workshop: amps and pedals"
+    url: /en/courses/amps-workshop/
+  - divider: true
+  - title: "All courses"
+    url: /en/courses/
