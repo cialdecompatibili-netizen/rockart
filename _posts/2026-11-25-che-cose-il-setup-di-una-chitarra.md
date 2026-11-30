@@ -9,7 +9,11 @@ categories:
   - Guide
 seo_title: "Che cos'è il setup di una chitarra"
 seo_description: "Il setup spiegato semplice: i 4 punti da regolare (manico, capotasto, altezza corde, intonazione), l'ordine giusto e quando portare la chitarra in negozio."
+header:
+  teaser: /assets/images/guide/setup-chitarra.webp
 ---
+
+<figure class="art-foto"><img src="/assets/images/guide/setup-chitarra.webp" alt="Banco da liutaio con il manico di una chitarra in regolazione" loading="lazy"></figure>
 
 Il setup è la regolazione dello strumento. Due chitarre identiche possono suonare e "sentirsi" molto diverse, e la differenza sta spesso qui. Un buon setup rende la chitarra comoda, pulita e intonata.
 

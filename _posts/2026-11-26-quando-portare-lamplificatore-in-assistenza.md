@@ -9,7 +9,11 @@ categories:
   - Guide
 seo_title: "Quando portare l'amplificatore in assistenza"
 seo_description: "I segnali che indicano un problema all'amplificatore, cosa controllare prima di portarlo in assistenza e la regola di sicurezza da non dimenticare."
+header:
+  teaser: /assets/images/guide/amplificatore-assistenza.jpg
 ---
+
+<figure class="art-foto"><img src="/assets/images/guide/amplificatore-assistenza.jpg" alt="Telaio di un amplificatore a valvole" loading="lazy"></figure>
 
 Un amplificatore che dà problemi spesso si può sistemare, ma solo se lo si porta prima che il guasto peggiori. Ecco come riconoscere i segnali e cosa puoi controllare da solo.
 

@@ -8,10 +8,14 @@ excerpt: "The differences between the three types, what to look for, what access
 categories:
   - Guides
 tr: tradotto
-tr_hash: vam3mk
+tr_hash: 1sjr0dq
 seo_title: "How to choose your first guitar"
 seo_description: "Classical, acoustic or electric? The differences, what to look for before you buy, the accessories you need and why setup matters more than price."
+header:
+  teaser: /assets/images/guide/prima-chitarra.webp
 ---
+
+<figure class="art-foto"><img src="/assets/images/guide/prima-chitarra.webp" alt="Acoustic, classical and electric guitar" loading="lazy"></figure>
 
 The right first guitar is the one that makes you want to play every day. Here are the differences between the three main types and what to look at before you buy.
 

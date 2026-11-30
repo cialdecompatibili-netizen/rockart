@@ -8,10 +8,14 @@ excerpt: "What the numbers mean, how tension and feel change, and how to choose 
 categories:
   - Guides
 tr: tradotto
-tr_hash: 1chsmw2
+tr_hash: 2hiwd9
 seo_title: "Electric guitar string gauge: 9, 10 or 11"
 seo_description: "What gauge numbers mean, how tension and feel change with scale length and tuning, and how to choose between nickel and steel."
+header:
+  teaser: /assets/images/guide/calibro-corde.webp
 ---
+
+<figure class="art-foto"><img src="/assets/images/guide/calibro-corde.webp" alt="Electric guitar string sets and a gauge tool" loading="lazy"></figure>
 
 On a string pack you find numbers like 9-42, 10-46, 11-49. Knowing what they mean stops you choosing at random.
 

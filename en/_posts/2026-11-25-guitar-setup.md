@@ -8,10 +8,14 @@ excerpt: "Neck relief, string height, nut, intonation: the right order and the s
 categories:
   - Guides
 tr: tradotto
-tr_hash: 1gw5odl
+tr_hash: 8xhqpv
 seo_title: "What is a guitar setup?"
 seo_description: "Guitar setup explained simply: the four things to adjust (neck, nut, string height, intonation), the right order and when to bring it to the store."
+header:
+  teaser: /assets/images/guide/setup-chitarra.webp
 ---
+
+<figure class="art-foto"><img src="/assets/images/guide/setup-chitarra.webp" alt="Luthier bench with a guitar neck being set up" loading="lazy"></figure>
 
 A setup is the adjustment of the instrument. Two identical guitars can sound and feel very different, and the difference often lies here. A good setup makes the guitar comfortable, clean and in tune.
 

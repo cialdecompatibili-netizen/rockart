@@ -9,7 +9,11 @@ categories:
   - Guide
 seo_title: "Come scegliere la prima chitarra"
 seo_description: "Classica, acustica o elettrica? Le differenze, cosa guardare prima di comprare, gli accessori che servono e perché la regolazione conta più del prezzo."
+header:
+  teaser: /assets/images/guide/prima-chitarra.webp
 ---
+
+<figure class="art-foto"><img src="/assets/images/guide/prima-chitarra.webp" alt="Chitarra acustica, classica ed elettrica" loading="lazy"></figure>
 
 La prima chitarra giusta è quella che ti fa venire voglia di suonare ogni giorno. Qui trovi le differenze tra i tre tipi principali e le cose da guardare prima di comprare.
 

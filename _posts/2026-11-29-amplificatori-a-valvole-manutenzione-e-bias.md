@@ -9,7 +9,11 @@ categories:
   - Guide
 seo_title: "Amplificatori a valvole: manutenzione e bias"
 seo_description: "Quando cambiare le valvole, cos'è il bias, cosa puoi fare da solo e cosa lasciare al tecnico per far durare più a lungo il tuo amplificatore."
+header:
+  teaser: /assets/images/guide/amplificatori-valvole.jpg
 ---
+
+<figure class="art-foto"><img src="/assets/images/guide/amplificatori-valvole.jpg" alt="Amplificatore a valvole per chitarra" loading="lazy"></figure>
 
 Un amplificatore a valvole suona in un modo che molti non vogliono cambiare, ma chiede un po' di cure. Ecco le basi, e soprattutto cosa non fare da soli.
 

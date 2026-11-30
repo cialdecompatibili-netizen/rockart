@@ -8,10 +8,14 @@ excerpt: "When to change them, how to fit them and how to make them settle: the 
 categories:
   - Guides
 tr: tradotto
-tr_hash: q1gr1q
+tr_hash: 1jt41u6
 seo_title: "How to change guitar strings"
 seo_description: "Step-by-step guide: when to change them, one string at a time, how to wind and stretch them, and graphite in the nut for stable tuning."
+header:
+  teaser: /assets/images/guide/cambiare-corde.jpg
 ---
+
+<figure class="art-foto"><img src="/assets/images/guide/cambiare-corde.jpg" alt="Guitar string wound around the tuning post" loading="lazy"></figure>
 
 Changing strings is the simplest and most useful maintenance you can do yourself. With fresh strings the instrument sounds brighter, responds better to your touch and holds its tuning. Here is how to do it well.
 
