@@ -11,8 +11,8 @@ header:
   teaser: /assets/images/artisti/hendrix.jpg
 categories:
   - Guitarists
-tr: da_aggiornare
-tr_hash: 13m95h8
+tr: tradotto
+tr_hash: w3aqi
 ---
 
 <link rel="stylesheet" href="/assets/css/psichedelico.css?v=8">
