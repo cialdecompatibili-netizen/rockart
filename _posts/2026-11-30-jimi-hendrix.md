@@ -13,8 +13,9 @@ categories:
   - Chitarristi
 ---
 
-<link rel="stylesheet" href="/assets/css/psichedelico.css?v=1">
+<link rel="stylesheet" href="/assets/css/psichedelico.css?v=2">
 <div class="psi-bg" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i></div>
+<script src="/assets/js/psichedelico.js?v=1" defer></script>
 
 <figure class="art-foto"><img src="/assets/images/artisti/hendrix.jpg" alt="Jimi Hendrix" loading="lazy"></figure>
 

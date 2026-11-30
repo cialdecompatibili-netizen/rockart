@@ -57,3 +57,27 @@
 @media (prefers-reduced-motion: reduce) {
   .psi-bg i { animation: none; }
 }
+
+/* ---- versione "trip" (con psichedelico.js): canvas a tutto schermo + pannelli chiari dietro il testo ---- */
+.psi-canvas { position: absolute; inset: 0; width: 100%; height: 100%; display: block; }
+/* con il canvas attivo gli anelli CSS non servono (restano come ripiego se il JS non parte) e il velo e' piu' leggero */
+.psi-on .psi-bg i { display: none; }
+.psi-on .psi-bg::after { background: rgba(255, 255, 255, .10); }
+/* pannelli chiari semitrasparenti: il trip si vede dietro, il testo resta leggibile */
+.psi-on .page__content,
+.psi-on .sidebar,
+.psi-on .page__meta,
+.psi-on .page__share,
+.psi-on .page__related {
+  background: rgba(255, 255, 255, .84);
+  -webkit-backdrop-filter: blur(5px); backdrop-filter: blur(5px);
+  border-radius: 14px; padding: 1rem 1.4rem;
+}
+.psi-on .page__title {
+  display: inline-block; background: rgba(255, 255, 255, .84);
+  -webkit-backdrop-filter: blur(5px); backdrop-filter: blur(5px);
+  border-radius: 14px; padding: .15em .6em;
+}
+@media (max-width: 700px) {
+  .psi-on .page__content, .psi-on .page__meta, .psi-on .page__share, .psi-on .page__related { padding: .8rem 1rem; }
+}
