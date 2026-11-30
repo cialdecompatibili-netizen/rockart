@@ -9,7 +9,11 @@ seo_title: "Home recording: cosa serve per registrare a casa"
 seo_description: "Cosa serve per registrare musica a casa: scheda audio, microfono, cuffie e software. Come iniziare."
 categories:
   - Lezioni
+header:
+  teaser: /assets/images/guide/home-recording-studio.webp
 ---
+
+<figure class="art-foto"><img src="/assets/images/guide/home-recording-studio.webp" alt="Home recording: cosa serve per registrare a casa" loading="lazy"></figure>
 
 Registrare a casa oggi è alla portata di tutti, ma conviene partire con le cose giuste.
 

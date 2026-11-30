@@ -9,7 +9,11 @@ seo_title: "Ukulele: il primo strumento facile per adulti e ragazzi"
 seo_description: "Perché l'ukulele è uno strumento ideale per iniziare: quattro corde, piccolo, economico. Come impararlo."
 categories:
   - Lezioni
+header:
+  teaser: /assets/images/guide/ukulele-primo-strumento.webp
 ---
+
+<figure class="art-foto"><img src="/assets/images/guide/ukulele-primo-strumento.webp" alt="Ukulele: il primo strumento facile per adulti e ragazzi" loading="lazy"></figure>
 
 Piccolo, leggero e allegro: con quattro accordi si suonano decine di canzoni.
 

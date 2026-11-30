@@ -9,7 +9,11 @@ seo_title: "Imparare il basso elettrico da zero: cosa serve e come iniziare"
 seo_description: "Guida per chi vuole iniziare col basso elettrico: strumento, amplificatore, primi esercizi e quando serve un corso."
 categories:
   - Lezioni
+header:
+  teaser: /assets/images/guide/basso-elettrico-principiante.webp
 ---
+
+<figure class="art-foto"><img src="/assets/images/guide/basso-elettrico-principiante.webp" alt="Imparare il basso elettrico da zero: cosa serve e come iniziare" loading="lazy"></figure>
 
 Il basso è il collante della band: tiene insieme ritmo e armonia. Ed è uno degli strumenti più richiesti nei gruppi.
 

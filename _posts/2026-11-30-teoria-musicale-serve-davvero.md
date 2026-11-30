@@ -9,7 +9,11 @@ seo_title: "Teoria musicale: serve davvero per suonare?"
 seo_description: "Serve studiare teoria musicale e solfeggio? Cosa si guadagna a leggere la musica e da dove partire."
 categories:
   - Lezioni
+header:
+  teaser: /assets/images/guide/teoria-musicale-spartito.webp
 ---
+
+<figure class="art-foto"><img src="/assets/images/guide/teoria-musicale-spartito.webp" alt="Teoria musicale: serve davvero per suonare?" loading="lazy"></figure>
 
 Molti musicisti suonano a orecchio. Ma un po' di teoria cambia il modo di imparare.
 

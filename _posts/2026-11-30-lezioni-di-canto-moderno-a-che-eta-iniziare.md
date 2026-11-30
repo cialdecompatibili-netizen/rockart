@@ -9,7 +9,11 @@ seo_title: "Lezioni di canto moderno: a che età iniziare e cosa si impara"
 seo_description: "Canto moderno: respirazione, intonazione, estensione e interpretazione. A che età iniziare e come funzionano le lezioni."
 categories:
   - Lezioni
+header:
+  teaser: /assets/images/guide/canto-moderno-microfono.webp
 ---
+
+<figure class="art-foto"><img src="/assets/images/guide/canto-moderno-microfono.webp" alt="Lezioni di canto moderno: a che età iniziare e cosa si impara" loading="lazy"></figure>
 
 Non esiste un'età sbagliata per cantare: si può iniziare a qualsiasi età, con obiettivi diversi.
 

@@ -9,7 +9,11 @@ seo_title: "Imparare a suonare la batteria: cosa serve e dove studiare"
 seo_description: "Vuoi suonare la batteria? Cosa serve per iniziare, studio a casa con il pad e come scegliere un corso."
 categories:
   - Lezioni
+header:
+  teaser: /assets/images/guide/batteria-principiante.webp
 ---
+
+<figure class="art-foto"><img src="/assets/images/guide/batteria-principiante.webp" alt="Imparare a suonare la batteria: cosa serve e dove studiare" loading="lazy"></figure>
 
 La batteria fa paura per rumore e ingombro, ma si può iniziare senza stravolgere casa.
 

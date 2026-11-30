@@ -9,7 +9,11 @@ seo_title: "Amplificatori e pedali: workshop per capire e scegliere il tuo suono
 seo_description: "Capire amplificatori e pedali: valvole o transistor, ordine dei pedali e come costruire il proprio suono."
 categories:
   - Lezioni
+header:
+  teaser: /assets/images/guide/workshop-amplificatori-pedali.webp
 ---
+
+<figure class="art-foto"><img src="/assets/images/guide/workshop-amplificatori-pedali.webp" alt="Amplificatori e pedali: workshop per capire e scegliere il tuo suono" loading="lazy"></figure>
 
 Ampli e pedali fanno metà del tuo suono. Ma tra valvole, gain e catene di effetti è facile perdersi.
 

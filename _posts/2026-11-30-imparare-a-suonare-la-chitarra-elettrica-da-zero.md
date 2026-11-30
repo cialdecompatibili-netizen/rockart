@@ -9,7 +9,11 @@ seo_title: "Imparare a suonare la chitarra elettrica da zero: da dove iniziare"
 seo_description: "Come iniziare con la chitarra elettrica: cosa serve, quanto studiare, gli errori da evitare e come scegliere un corso a Fonte Nuova."
 categories:
   - Lezioni
+header:
+  teaser: /assets/images/guide/chitarra-elettrica-principiante.webp
 ---
+
+<figure class="art-foto"><img src="/assets/images/guide/chitarra-elettrica-principiante.webp" alt="Imparare a suonare la chitarra elettrica da zero: da dove iniziare" loading="lazy"></figure>
 
 Vuoi suonare la chitarra elettrica ma non sai da dove cominciare? Ecco il percorso che consigliamo a chi parte da zero.
 

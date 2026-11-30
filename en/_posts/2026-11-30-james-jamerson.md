@@ -9,9 +9,13 @@ seo_title: "James Jamerson"
 seo_description: "James Jamerson: who he is, the bassist of the Funk Brothers and Motown, My Girl, What's Going On and the songs to hear."
 categories:
   - Bassists
-tr: tradotto
+tr: da_aggiornare
 tr_hash: ls06a3
+header:
+  teaser: /assets/images/guide/jamerson-basso-vintage.webp
 ---
+
+<figure class="art-foto"><img src="/assets/images/guide/jamerson-basso-vintage.webp" alt="James Jamerson" loading="lazy"></figure>
 **James Jamerson** (Charleston, South Carolina, **1936** - Los Angeles, **1983**) is the bassist who played on a great many **Motown** records. For years his name did not appear on the sleeves, yet his lines influenced generations of bassists.
 
 ## The Funk Brothers

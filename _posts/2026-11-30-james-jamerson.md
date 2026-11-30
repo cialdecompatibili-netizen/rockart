@@ -9,7 +9,11 @@ seo_title: "James Jamerson"
 seo_description: "James Jamerson: chi è, il bassista dei Funk Brothers e della Motown, My Girl, What's Going On e i brani da ascoltare."
 categories:
   - Bassisti
+header:
+  teaser: /assets/images/guide/jamerson-basso-vintage.webp
 ---
+
+<figure class="art-foto"><img src="/assets/images/guide/jamerson-basso-vintage.webp" alt="James Jamerson" loading="lazy"></figure>
 **James Jamerson** (Charleston, South Carolina, **1936** - Los Angeles, **1983**) è il bassista che ha suonato in moltissimi dischi della **Motown**. Per anni il suo nome non compariva sulle copertine, eppure le sue linee hanno influenzato generazioni di bassisti.
 
 ## I Funk Brothers

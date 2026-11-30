@@ -9,7 +9,11 @@ seo_title: "Workshop su cambio corde e setup: impara a curare la tua chitarra"
 seo_description: "Impara a cambiare le corde e a regolare la tua chitarra: cosa si fa in un workshop di setup."
 categories:
   - Lezioni
+header:
+  teaser: /assets/images/guide/workshop-cambio-corde.webp
 ---
+
+<figure class="art-foto"><img src="/assets/images/guide/workshop-cambio-corde.webp" alt="Workshop su cambio corde e setup: impara a curare la tua chitarra" loading="lazy"></figure>
 
 Cambiare le corde bene è la manutenzione più importante per qualsiasi chitarrista.
 

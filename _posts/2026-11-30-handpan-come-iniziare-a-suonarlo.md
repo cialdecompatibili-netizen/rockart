@@ -9,7 +9,11 @@ seo_title: "Handpan: come iniziare a suonarlo (anche senza saper leggere la musi
 seo_description: "L'handpan è uno strumento a percussione melodico: come si suona, cosa sapere prima di comprarlo e come imparare."
 categories:
   - Lezioni
+header:
+  teaser: /assets/images/guide/handpan-strumento.webp
 ---
+
+<figure class="art-foto"><img src="/assets/images/guide/handpan-strumento.webp" alt="Handpan: come iniziare a suonarlo (anche senza saper leggere la musica)" loading="lazy"></figure>
 
 Il suono dell'handpan è rilassante e immediato: ogni nota è già intonata in una scala, quindi non esistono note sbagliate.
 

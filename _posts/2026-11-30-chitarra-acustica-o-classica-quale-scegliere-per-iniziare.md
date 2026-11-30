@@ -9,7 +9,11 @@ seo_title: "Chitarra acustica o classica: quale scegliere per iniziare"
 seo_description: "Differenze tra chitarra acustica e classica: corde, suono, comodità e repertorio. Come scegliere la prima chitarra."
 categories:
   - Lezioni
+header:
+  teaser: /assets/images/guide/chitarra-acustica-classica.webp
 ---
+
+<figure class="art-foto"><img src="/assets/images/guide/chitarra-acustica-classica.webp" alt="Chitarra acustica o classica: quale scegliere per iniziare" loading="lazy"></figure>
 
 È la domanda che sentiamo più spesso in negozio. La risposta dipende da cosa vuoi suonare.
 

@@ -9,7 +9,11 @@ seo_title: "Cajón: cos'è, come si suona e perché è ottimo per iniziare"
 seo_description: "Il cajón è una cassa di legno su cui ci si siede per suonare: come funziona, quali suoni produce e come imparare."
 categories:
   - Lezioni
+header:
+  teaser: /assets/images/guide/cajon-percussione.webp
 ---
+
+<figure class="art-foto"><img src="/assets/images/guide/cajon-percussione.webp" alt="Cajón: cos'è, come si suona e perché è ottimo per iniziare" loading="lazy"></figure>
 
 Si siede sopra e si suona con le mani: il cajón è la percussione più semplice da portare ovunque.
 

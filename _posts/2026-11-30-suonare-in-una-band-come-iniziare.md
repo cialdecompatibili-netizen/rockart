@@ -9,7 +9,11 @@ seo_title: "Suonare in una band: come iniziare e dove fare le prime prove"
 seo_description: "Vuoi suonare in una band? Come trovare i musicisti, scegliere i brani e fare le prime prove."
 categories:
   - Lezioni
+header:
+  teaser: /assets/images/guide/band-sala-prove.webp
 ---
+
+<figure class="art-foto"><img src="/assets/images/guide/band-sala-prove.webp" alt="Suonare in una band: come iniziare e dove fare le prime prove" loading="lazy"></figure>
 
 Suonare insieme è la parte più bella: ma da dove si comincia?
 

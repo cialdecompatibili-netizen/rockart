@@ -9,7 +9,11 @@ seo_title: "Pianoforte o tastiera: cosa scegliere per iniziare"
 seo_description: "Pianoforte o tastiera? Tasti pesati, spazio, costo e cuffie: come scegliere lo strumento per iniziare."
 categories:
   - Lezioni
+header:
+  teaser: /assets/images/guide/pianoforte-tastiera.webp
 ---
+
+<figure class="art-foto"><img src="/assets/images/guide/pianoforte-tastiera.webp" alt="Pianoforte o tastiera: cosa scegliere per iniziare" loading="lazy"></figure>
 
 Chi inizia con il piano si trova subito davanti a questa scelta. Ecco come ragionare.
 
