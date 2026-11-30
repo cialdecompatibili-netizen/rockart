@@ -247,6 +247,158 @@
           "descrizione_completa": "Demo product: steel handpan, a percussion instrument played with the hands.\nRead the guide on the blog to learn how to choose one. Price and description are placeholders to be confirmed."
         }
       }
+    },
+    {
+      "tipo": "fisico",
+      "id": "handpan-d-kurd-9",
+      "nome": "Handpan D Kurd 9 note in acciaio inox",
+      "categoria": "handpan",
+      "prezzo_centesimi": 109900,
+      "descrizione": "Prodotto demo: handpan a 9 note in scala D Kurd, la più diffusa per chi comincia.",
+      "descrizione_completa": "Handpan a 9 note (nota centrale D3 più otto note intorno) in scala D Kurd, minore e facile da suonare: tutte le note stanno bene insieme, anche senza esperienza. Guscio in acciaio inossidabile. Prodotto demo: prezzo e descrizione sono segnaposto da confermare.",
+      "immagine": "assets/images/prodotti/handpan-d-kurd-9.webp",
+      "icona": "",
+      "visibile": true,
+      "tr": {
+        "en": {
+          "nome": "Handpan D Kurd 9 notes, stainless steel",
+          "descrizione": "Demo product: 9-note handpan in the D Kurd scale, the most popular for beginners.",
+          "descrizione_completa": "9-note handpan (D3 centre note plus eight notes around it) in the D Kurd scale, a minor scale that is easy to play: all the notes sound good together, even without experience. Stainless steel shell. Demo product: price and description are placeholders to be confirmed."
+        }
+      }
+    },
+    {
+      "tipo": "fisico",
+      "id": "handpan-d-kurd-10",
+      "nome": "Handpan D Kurd 10 note in acciaio inox",
+      "categoria": "handpan",
+      "prezzo_centesimi": 124900,
+      "descrizione": "Prodotto demo: handpan a 10 note in scala D Kurd, una nota in più per melodie più ampie.",
+      "descrizione_completa": "Come la versione a 9 note, con una nota in più sul guscio per avere più spazio nelle melodie. Scala D Kurd, guscio in acciaio inossidabile. Prodotto demo: prezzo e descrizione sono segnaposto da confermare.",
+      "immagine": "assets/images/prodotti/handpan-d-kurd-10.webp",
+      "icona": "",
+      "visibile": true,
+      "tr": {
+        "en": {
+          "nome": "Handpan D Kurd 10 notes, stainless steel",
+          "descrizione": "Demo product: 10-note handpan in the D Kurd scale, one more note for wider melodies.",
+          "descrizione_completa": "Like the 9-note version, with one extra note on the shell for more room in the melodies. D Kurd scale, stainless steel shell. Demo product: price and description are placeholders to be confirmed."
+        }
+      }
+    },
+    {
+      "tipo": "fisico",
+      "id": "handpan-d-kurd-9-3",
+      "nome": "Handpan D Kurd 9+3 con note basse",
+      "categoria": "handpan",
+      "prezzo_centesimi": 159000,
+      "descrizione": "Prodotto demo: handpan D Kurd a 9 note più 3 note basse sul retro, gamma più estesa.",
+      "descrizione_completa": "Handpan in scala D Kurd con 9 note sul lato superiore e 3 note basse sul lato inferiore, per una gamma più estesa e un suono più profondo. In acciaio inossidabile. Prodotto demo: prezzo e descrizione sono segnaposto da confermare.",
+      "immagine": "assets/images/prodotti/handpan-d-kurd-9-3.webp",
+      "icona": "",
+      "visibile": true,
+      "tr": {
+        "en": {
+          "nome": "Handpan D Kurd 9+3 with bottom notes",
+          "descrizione": "Demo product: D Kurd handpan with 9 notes plus 3 bottom notes on the back, wider range.",
+          "descrizione_completa": "D Kurd handpan with 9 notes on the top side and 3 bottom notes on the underside, for a wider range and a deeper sound. Stainless steel. Demo product: price and description are placeholders to be confirmed."
+        }
+      }
+    },
+    {
+      "tipo": "fisico",
+      "id": "handpan-amara-9",
+      "nome": "Handpan Amara 9 note in acciaio inox",
+      "categoria": "handpan",
+      "prezzo_centesimi": 114900,
+      "descrizione": "Prodotto demo: handpan a 9 note in scala minore Amara, dal suono morbido e raccolto.",
+      "descrizione_completa": "Handpan a 9 note in scala minore Amara, dal carattere dolce e meditativo. Guscio in acciaio inossidabile. Prodotto demo: prezzo e descrizione sono segnaposto da confermare.",
+      "immagine": "assets/images/prodotti/handpan-amara-9.webp",
+      "icona": "",
+      "visibile": true,
+      "tr": {
+        "en": {
+          "nome": "Handpan Amara 9 notes, stainless steel",
+          "descrizione": "Demo product: 9-note handpan in the Amara minor scale, with a soft and intimate sound.",
+          "descrizione_completa": "9-note handpan in the Amara minor scale, with a gentle and meditative character. Stainless steel shell. Demo product: price and description are placeholders to be confirmed."
+        }
+      }
+    },
+    {
+      "tipo": "fisico",
+      "id": "handpan-nitrurato-9",
+      "nome": "Handpan 9 note in acciaio nitrurato",
+      "categoria": "handpan",
+      "prezzo_centesimi": 74900,
+      "descrizione": "Prodotto demo: handpan a 9 note in acciaio nitrurato, una proposta d'ingresso.",
+      "descrizione_completa": "Handpan a 9 note in acciaio nitrurato, pensato per chi vuole provare lo strumento. L'acciaio nitrurato richiede un po' più di cura contro l'umidità: asciugalo sempre dopo l'uso. Prodotto demo: prezzo e descrizione sono segnaposto da confermare.",
+      "immagine": "assets/images/prodotti/handpan-nitrurato-9.webp",
+      "icona": "",
+      "visibile": true,
+      "tr": {
+        "en": {
+          "nome": "Handpan 9 notes, nitrided steel",
+          "descrizione": "Demo product: 9-note nitrided steel handpan, an entry-level option.",
+          "descrizione_completa": "9-note handpan in nitrided steel, designed for those who want to try the instrument. Nitrided steel needs a little more care against moisture: always dry it after use. Demo product: price and description are placeholders to be confirmed."
+        }
+      }
+    },
+    {
+      "tipo": "fisico",
+      "id": "borsa-imbottita-handpan",
+      "nome": "Borsa imbottita per handpan",
+      "categoria": "handpan",
+      "prezzo_centesimi": 8900,
+      "descrizione": "Prodotto demo: borsa imbottita con spallacci per trasportare l'handpan.",
+      "descrizione_completa": "Borsa imbottita con spallacci per proteggere l'handpan negli spostamenti. Prodotto demo: prezzo e descrizione sono segnaposto da confermare.",
+      "immagine": "assets/images/prodotti/borsa-imbottita-handpan.webp",
+      "icona": "",
+      "visibile": true,
+      "tr": {
+        "en": {
+          "nome": "Padded handpan bag",
+          "descrizione": "Demo product: padded bag with shoulder straps to carry the handpan.",
+          "descrizione_completa": "Padded bag with shoulder straps to protect the handpan while travelling. Demo product: price and description are placeholders to be confirmed."
+        }
+      }
+    },
+    {
+      "tipo": "fisico",
+      "id": "supporto-handpan",
+      "nome": "Supporto per handpan",
+      "categoria": "handpan",
+      "prezzo_centesimi": 7900,
+      "descrizione": "Prodotto demo: supporto per tenere l'handpan alla giusta altezza mentre suoni.",
+      "descrizione_completa": "Supporto pieghevole per appoggiare l'handpan alla giusta altezza e suonare in piedi o da seduti. Prodotto demo: prezzo e descrizione sono segnaposto da confermare.",
+      "immagine": "assets/images/prodotti/supporto-handpan.webp",
+      "icona": "",
+      "visibile": true,
+      "tr": {
+        "en": {
+          "nome": "Handpan stand",
+          "descrizione": "Demo product: stand to hold the handpan at the right height while you play.",
+          "descrizione_completa": "Folding stand to rest the handpan at the right height, to play standing or seated. Demo product: price and description are placeholders to be confirmed."
+        }
+      }
+    },
+    {
+      "tipo": "fisico",
+      "id": "kit-cura-handpan",
+      "nome": "Kit panno e cura per handpan",
+      "categoria": "handpan",
+      "prezzo_centesimi": 1900,
+      "descrizione": "Prodotto demo: panno in microfibra per pulire e asciugare l'handpan dopo l'uso.",
+      "descrizione_completa": "Panno in microfibra per togliere le impronte e l'umidità dal guscio dopo ogni sessione. Prodotto demo: prezzo e descrizione sono segnaposto da confermare.",
+      "immagine": "assets/images/prodotti/kit-cura-handpan.webp",
+      "icona": "",
+      "visibile": true,
+      "tr": {
+        "en": {
+          "nome": "Handpan care cloth kit",
+          "descrizione": "Demo product: microfibre cloth to clean and dry the handpan after use.",
+          "descrizione_completa": "Microfibre cloth to remove fingerprints and moisture from the shell after each session. Demo product: price and description are placeholders to be confirmed."
+        }
+      }
     }
   ]
 }
