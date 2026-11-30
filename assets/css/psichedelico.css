@@ -90,30 +90,22 @@ body.psi-on #main > article.page, body.psi-on .layout--single { background: tran
 body.psi-on .nv-header, body.psi-on .nv { background-color: var(--t-nav-bg, #fff); }
 body.psi-on .page__footer { background-color: var(--ex-deep, #fff); position: relative; }
 
-/* ---- Viola "Purple Haze" (solo articolo Hendrix, perche' questo file e' caricato solo li') ----
-   Titoli h2, link, grassetti e dettagli dei riquadri video in viola. Niente bordi laterali colorati.
-   Colori: #5b21b6 (testo/titoli, leggibile su sfondo chiaro) e #8b3df0 (filetti). NON usare su altri articoli. */
-html body article.page h2 { color: #5b21b6 !important; position: relative; padding-bottom: .35em; border-bottom: 0; }
-html body article.page h2::after { content: ""; position: absolute; left: 0; bottom: 0; width: 3.2rem; height: 3px; border-radius: 3px; background: linear-gradient(90deg, #8b3df0, #e879f9) !important; }
-html body article.page .page__content a, html body article.page .page__content a:visited { color: #6d28d9 !important; text-decoration-color: rgba(139, 61, 240, .45); }
-html body article.page .page__content a:hover { color: #4c1d95 !important; }
-html body article.page .page__content strong { color: #4c1d95 !important; }
-html body article.page .page__content em { color: #6d28d9 !important; }
-html body article.page .yt__cap { color: #5b21b6 !important; }
-html body article.page .yt__cap a { color: #6d28d9 !important; font-weight: 600; }
-html body article.page .yt__lbl { background: rgba(76, 29, 149, .88) !important; color: #fff !important; }
-html body article.page .yt__box { box-shadow: 0 6px 22px rgba(109, 40, 217, .22) !important; }
-html body article.page .soc__btn { color: #5b21b6 !important; border-color: #8b3df0; }
-html body article.page .soc__btn:hover { background: #5b21b6 !important; color: #fff !important; }
-html body article.page .page__content li::marker { color: #8b3df0 !important; }
-
-/* ---- Purple psichedelico (v6): sovrascrive il viola sopra con gradienti animati. Solo articolo Hendrix. ---- */
+/* ---- Colori psichedelici accesi (v7, solo articolo Hendrix: questo file e' caricato solo li') ----
+   Palette vivace: rosa fluo #ff2d95, arancio #ff7a00, verde #19c37d, azzurro #00b4ff, viola acceso #9b30ff, magenta #e0149b.
+   Specificita' alta + !important perche' rock.css forza il colore dei titoli. NON usare su altri articoli. */
 @keyframes psi-h2 { to { background-position: 300% 0; } }
-html body article.page h2 { color: #6d28d9 !important; background: linear-gradient(90deg, #5b21b6, #c026d3, #7c3aed, #0891b2, #5b21b6) !important; background-size: 300% 100%; -webkit-background-clip: text; background-clip: text; -webkit-text-fill-color: transparent !important; animation: psi-h2 9s linear infinite; }
-html body article.page h2::after { width: 5.5rem; height: 4px; background: linear-gradient(90deg, #7c3aed, #e879f9, #22d3ee, #7c3aed) !important; background-size: 300% 100%; box-shadow: 0 0 12px rgba(192, 38, 211, .65) !important; animation: psi-h2 6s linear infinite; }
-html body article.page .page__content strong { color: #5b21b6 !important; text-shadow: 0 0 14px rgba(192, 38, 211, .35) !important; }
-html body article.page .page__content a:hover { color: #c026d3 !important; text-shadow: 0 0 12px rgba(192, 38, 211, .45) !important; }
-html body article.page .yt__box { box-shadow: 0 0 0 2px rgba(192, 38, 211, .4), 0 8px 30px rgba(124, 58, 237, .4), 0 0 46px rgba(34, 211, 238, .25) !important; }
-html body article.page .yt__lbl { background: linear-gradient(90deg, #5b21b6, #c026d3) !important; }
-html body article.page .art-foto img { box-shadow: 0 0 0 2px rgba(192, 38, 211, .4), 0 10px 34px rgba(124, 58, 237, .4), 0 0 50px rgba(34, 211, 238, .22) !important; }
-@media (prefers-reduced-motion: reduce) { article.page h2, html body article.page h2::after { animation: none; } }
+html body article.page .page__content h2 { color: #e0149b !important; background: linear-gradient(90deg, #ff2d95, #ff7a00, #19c37d, #00b4ff, #9b30ff, #ff2d95) !important; background-size: 300% 100% !important; -webkit-background-clip: text !important; background-clip: text !important; -webkit-text-fill-color: transparent !important; position: relative; padding-bottom: .35em; border-bottom: 0; animation: psi-h2 7s linear infinite; }
+html body article.page .page__content h2::after { content: ""; position: absolute; left: 0; bottom: 0; width: 6rem; height: 5px; border-radius: 5px; background: linear-gradient(90deg, #ff2d95, #ff7a00, #ffe600, #19c37d, #00b4ff, #9b30ff, #ff2d95) !important; background-size: 300% 100% !important; box-shadow: 0 0 14px rgba(255, 45, 149, .7) !important; animation: psi-h2 5s linear infinite; }
+html body article.page .page__content a, html body article.page .page__content a:visited { color: #e0149b !important; text-decoration-color: rgba(255, 45, 149, .55) !important; }
+html body article.page .page__content a:hover { color: #00a6e8 !important; text-shadow: 0 0 12px rgba(0, 180, 255, .55) !important; }
+html body article.page .page__content strong { color: #d4128f !important; text-shadow: 0 0 14px rgba(255, 45, 149, .35) !important; }
+html body article.page .page__content em { color: #8a2be2 !important; }
+html body article.page .page__content li::marker { color: #ff7a00 !important; }
+html body article.page .yt__cap { color: #b100e8 !important; }
+html body article.page .yt__cap a { color: #e0149b !important; font-weight: 600; }
+html body article.page .yt__lbl { background: linear-gradient(90deg, #ff2d95, #ff7a00) !important; color: #fff !important; }
+html body article.page .yt__box { box-shadow: 0 0 0 3px rgba(255, 45, 149, .65), 0 8px 30px rgba(155, 48, 255, .5), 0 0 50px rgba(0, 180, 255, .4) !important; }
+html body article.page .art-foto img { box-shadow: 0 0 0 3px rgba(255, 122, 0, .65), 0 10px 34px rgba(255, 45, 149, .5), 0 0 52px rgba(0, 180, 255, .4) !important; }
+html body article.page .soc__btn { color: #e0149b !important; border-color: #ff2d95 !important; }
+html body article.page .soc__btn:hover { background: linear-gradient(90deg, #ff2d95, #ff7a00) !important; color: #fff !important; }
+@media (prefers-reduced-motion: reduce) { html body article.page .page__content h2, html body article.page .page__content h2::after { animation: none; } }

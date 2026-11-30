@@ -15,7 +15,7 @@ tr: da_aggiornare
 tr_hash: 13m95h8
 ---
 
-<link rel="stylesheet" href="/assets/css/psichedelico.css?v=7">
+<link rel="stylesheet" href="/assets/css/psichedelico.css?v=8">
 <div class="psi-bg" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i></div>
 <script src="/assets/js/psichedelico.js?v=4" defer></script>
 <link rel="stylesheet" href="/assets/css/video-yt.css?v=2">
