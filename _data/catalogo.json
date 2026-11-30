@@ -10,6 +10,90 @@
           "nome": "Accessories"
         }
       }
+    },
+    {
+      "nome": "Amplificatori",
+      "id": "amplificatori",
+      "icona": "🔊",
+      "descrizione": "Amplificatori per chitarra e basso.",
+      "tr": {
+        "en": {
+          "nome": "Amplifiers",
+          "descrizione": "Amplifiers for guitar and bass."
+        }
+      }
+    },
+    {
+      "nome": "Bassi",
+      "id": "bassi",
+      "icona": "🎵",
+      "descrizione": "Bassi elettrici per band, studio e live.",
+      "tr": {
+        "en": {
+          "nome": "Basses",
+          "descrizione": "Electric basses for bands, studio and live."
+        }
+      }
+    },
+    {
+      "nome": "Batterie e percussioni",
+      "id": "batterie-percussioni",
+      "icona": "🥁",
+      "descrizione": "Batterie, rullanti e percussioni.",
+      "tr": {
+        "en": {
+          "nome": "Drums and percussion",
+          "descrizione": "Drums, snares and percussion."
+        }
+      }
+    },
+    {
+      "nome": "Chitarre acustiche",
+      "id": "chitarre-acustiche",
+      "icona": "🎶",
+      "descrizione": "Chitarre acustiche per suonare, accompagnare e studiare.",
+      "tr": {
+        "en": {
+          "nome": "Acoustic guitars",
+          "descrizione": "Acoustic guitars for playing, accompanying and practising."
+        }
+      }
+    },
+    {
+      "nome": "Chitarre classiche",
+      "id": "chitarre-classiche",
+      "icona": "🪕",
+      "descrizione": "Chitarre classiche con corde in nylon, per principianti e studio.",
+      "tr": {
+        "en": {
+          "nome": "Classical guitars",
+          "descrizione": "Nylon-string classical guitars, for beginners and study."
+        }
+      }
+    },
+    {
+      "nome": "Chitarre elettriche",
+      "id": "chitarre-elettriche",
+      "icona": "🎸",
+      "descrizione": "Chitarre elettriche per rock, blues e metal.",
+      "tr": {
+        "en": {
+          "nome": "Electric guitars",
+          "descrizione": "Electric guitars for rock, blues and metal."
+        }
+      }
+    },
+    {
+      "nome": "Handpan",
+      "id": "handpan",
+      "icona": "🌍",
+      "descrizione": "Handpan: lo strumento a percussione dal suono armonico.",
+      "tr": {
+        "en": {
+          "nome": "Handpan",
+          "descrizione": "Handpan: the harmonic percussion instrument."
+        }
+      }
     }
   ],
   "prodotti": [
