@@ -143,3 +143,7 @@ Tutto da Desktop Commander sul PC di Mirco, con Python. Il connettore GitHub non
 
 - Menu mobile (grid): un figlio con margin-left:auto dentro la griglia si restringe e va a destra; sul pannello .nv__panel mettere margin-left:0;width:100%;justify-self:stretch (30/11/2026).
 - Pannelli psichedelico.css: applicare il fondo bianco solo a 'header .page__meta', non a .page__meta (finisce anche nelle card correlate e diventa una pillola troppo larga).
+
+- Sfondo psichedelico a tutta pagina (30/11/2026): .psi-bg va spostato dal JS come primo figlio di body (dentro un pannello con backdrop-filter il fixed si riduce al pannello), wrapper (#main, .page, .page__inner-wrap) trasparenti solo con body.psi-on; menu e footer restano opachi. Backup prima del test: tag git backup-psichedelico-2026-11-30 + cartella ..\rockart_backup_psichedelico.
+- Verifica visiva senza aprire il browser: msedge --headless --screenshot (Edge in C:\Program Files (x86)\Microsoft\Edge\Application) e leggere il PNG in chat.
+- Con PowerShell 5 Set-Content -Encoding UTF8 aggiunge il BOM: usare [IO.File]::WriteAllText con UTF8Encoding($false) sui file md/js.
