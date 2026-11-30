@@ -114,3 +114,9 @@ html body .art-foto img{width:100%;height:auto;display:block;border-radius:2px}
 html body .art-foto figcaption{font-size:.78rem;line-height:1.4;color:var(--rk-mut);margin-top:.4rem}
 html body .art-foto figcaption a{color:var(--rk-amp-ink)}
 @media(max-width:700px){html body .art-foto{float:none;width:100%;margin:1rem 0}}
+
+/* foto piccole nelle classifiche */
+html body .art-mini{float:right;width:130px;margin:.2rem 0 .6rem 1rem}
+html body .art-mini img{width:100%;aspect-ratio:4/5;object-fit:cover;object-position:top;display:block;border-radius:2px}
+html body .art-mini ~ h2{clear:both}
+@media(max-width:700px){html body .art-mini{width:96px}}

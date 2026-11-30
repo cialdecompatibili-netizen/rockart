@@ -5,6 +5,8 @@ title: "I migliori bassisti rock di sempre: 10 nomi da conoscere"
 date: 2026-11-30
 permalink: /blog/classifiche/i-migliori-bassisti-rock-di-sempre/
 excerpt: "Dieci bassisti che hanno cambiato il suono delle band: stile, dischi chiave e perché ascoltarli."
+header:
+  teaser: /assets/images/artisti/jaco-pastorius.jpg
 categories:
   - Classifiche
 seo_title: "I migliori bassisti rock di sempre: 10 nomi"
@@ -14,33 +16,42 @@ seo_description: "Dieci bassisti che hanno cambiato il suono delle band, da Jaco
 Il basso si sente poco ma tiene in piedi la canzone. Questa è una scelta di Rock Art: dieci bassisti che hanno cambiato il suono delle loro band, con un disco da cui iniziare. Non è una classifica di valore.
 
 ## 1. Jaco Pastorius
+<figure class="art-mini"><img src="/assets/images/artisti/jaco-pastorius.jpg" alt="Jaco Pastorius" loading="lazy"></figure>
 Ha reso il basso fretless uno strumento solista, con armonici e linee melodiche. Disco: Jaco Pastorius (1976).
 
 ## 2. John Paul Jones
+<figure class="art-mini"><img src="/assets/images/artisti/john-paul-jones.jpg" alt="John Paul Jones" loading="lazy"></figure>
 Dei Led Zeppelin: bassista, tastierista e arrangiatore, il collante della band. Disco: Led Zeppelin IV (1971).
 
 ## 3. Geddy Lee
+<figure class="art-mini"><img src="/assets/images/artisti/geddy-lee.jpg" alt="Geddy Lee" loading="lazy"></figure>
 Dei Rush: basso agile e preciso, spesso insieme a voce e tastiere. Disco: Moving Pictures (1981).
 
 ## 4. Flea
+<figure class="art-mini"><img src="/assets/images/artisti/flea.jpg" alt="Flea" loading="lazy"></figure>
 Dei Red Hot Chili Peppers: slap, energia e groove funk nel rock. Disco: Blood Sugar Sex Magik (1991).
 
 ## 5. Paul McCartney
+<figure class="art-mini"><img src="/assets/images/artisti/paul-mccartney.jpg" alt="Paul McCartney" loading="lazy"></figure>
 Nei Beatles ha reso il basso melodico, con il suo Höfner a violino. Disco: Abbey Road (1969).
 
 ## 6. Lemmy Kilmister
+<figure class="art-mini"><img src="/assets/images/artisti/lemmy-kilmister.jpg" alt="Lemmy Kilmister" loading="lazy"></figure>
 Dei Motörhead: basso suonato quasi come una chitarra ritmica, sporco e aggressivo. Disco: Ace of Spades (1980).
 
 ## 7. Steve Harris
+<figure class="art-mini"><img src="/assets/images/artisti/steve-harris.jpg" alt="Steve Harris" loading="lazy"></figure>
 Degli Iron Maiden: linee veloci e melodiche, fondatore e autore della band. Disco: The Number of the Beast (1982).
 
 ## 8. Cliff Burton
+<figure class="art-mini"><img src="/assets/images/artisti/cliff-burton.jpg" alt="Cliff Burton" loading="lazy"></figure>
 Dei Metallica: ha portato armonia e melodia nel thrash metal. Disco: Master of Puppets (1986).
 
 ## 9. James Jamerson
 Il bassista dei dischi Motown: linee fantasiose che hanno influenzato generazioni di bassisti.
 
 ## 10. Les Claypool
+<figure class="art-mini"><img src="/assets/images/artisti/les-claypool.jpg" alt="Les Claypool" loading="lazy"></figure>
 Dei Primus: stile originale, slap e tecnica fuori dagli schemi. Disco: Sailing the Seas of Cheese (1991).
 
 ## Come usare questa lista

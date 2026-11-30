@@ -137,3 +137,4 @@ Tutto da Desktop Commander sul PC di Mirco, con Python. Il connettore GitHub non
 - Struttura testo: introduzione, stile, storia/band, strumenti, dischi da ascoltare, link a setup/vendita/assistenza e alla classifica. Solo fatti sicuri, niente prezzi o promesse sul negozio.
 - Dopo ogni articolo: `python automation/permalink_articoli.py --apply`, `python automation/allinea_hash.py en`, `..\pubblica.ps1 -Tutto`, verifica online. Script di esempio: claudetemp\artisti5.py e artisti6_page.py.
 - Le categorie senza articoli restano `noindex: true`; si toglie col primo articolo.
+- Classifiche: ogni voce `## N. Nome` ha sotto il titolo una foto piccola `<figure class="art-mini">` (file assets/images/artisti/<nome-slug>.jpg, da Commons, senza didascalia) e ogni classifica ha `header: teaser`. Se l'artista non ha foto libera adatta, nessuna foto (es. James Jamerson).
