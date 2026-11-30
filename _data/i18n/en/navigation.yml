@@ -5,6 +5,8 @@ main:
     url: /en/services/
   - title: "Courses"
     url: /en/courses/
+  - title: "Studio"
+    url: /en/studio/
   - title: "Blog"
     url: /en/blog/
   - title: "Shop"

@@ -51,3 +51,20 @@ Courses:
   - divider: true
   - title: "All courses"
     url: /en/courses/
+
+Studio:
+  - title: "Band and instrument recording"
+    url: /en/studio/band-and-instrument-recording/
+  - title: "Vocal recording"
+    url: /en/studio/vocal-recording/
+  - title: "Mixing and mastering"
+    url: /en/studio/mixing-and-mastering/
+  - title: "Music production and arrangement"
+    url: /en/studio/production-and-arrangement/
+  - title: "Podcast, voice over and audiobooks"
+    url: /en/studio/podcast-voice-over-and-audiobooks/
+  - title: "Rehearsal and live session recording"
+    url: /en/studio/rehearsal-and-live-session-recording/
+  - divider: true
+  - title: "The whole studio"
+    url: /en/studio/

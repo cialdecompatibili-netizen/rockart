@@ -14,6 +14,8 @@ main:
     url: /servizi/
   - title: "Corsi"
     url: /corsi/
+  - title: "Studio"
+    url: /studio/
   - title: "Blog"
     url: /blog/
   - title: "Shop"

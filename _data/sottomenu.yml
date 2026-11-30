@@ -83,3 +83,20 @@ Corsi:
   - divider: true
   - title: "Tutti i corsi"
     url: /corsi/
+
+Studio:
+  - title: "Registrazione di band e strumenti"
+    url: /studio/registrazione-band-e-strumenti/
+  - title: "Registrazione voce e canto"
+    url: /studio/registrazione-voce-e-canto/
+  - title: "Mixaggio e mastering"
+    url: /studio/mixaggio-e-mastering/
+  - title: "Produzione musicale e arrangiamento"
+    url: /studio/produzione-e-arrangiamento/
+  - title: "Podcast, voice over e audiolibri"
+    url: /studio/podcast-voice-over-e-audiolibri/
+  - title: "Registrazione prove e live session"
+    url: /studio/registrazione-prove-e-live-session/
+  - divider: true
+  - title: "Tutto lo studio"
+    url: /studio/
