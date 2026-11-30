@@ -67,9 +67,9 @@ Il momento che più lo lega al clima di quegli anni è **Woodstock, nell'agosto 
 <figure class="yt" data-id="TLV4_xaYynY" data-title="All Along the Watchtower"></figure>
 
 ## Dal canale ufficiale (si aggiorna da solo)
-Questi due riquadri leggono direttamente il [canale YouTube ufficiale di Jimi Hendrix](https://www.youtube.com/@jimihendrix): i video piÃ¹ popolari e le ultime uscite cambiano da soli, senza toccare la pagina.
+Questi due riquadri leggono direttamente il [canale YouTube ufficiale di Jimi Hendrix](https://www.youtube.com/@jimihendrix): i video più popolari e le ultime uscite cambiano da soli, senza toccare la pagina.
 
-<figure class="yt" data-list="UULPEqrtYLjy1o4hvaUI0J530w" data-title="Video piÃ¹ popolari del canale ufficiale"></figure>
+<figure class="yt" data-list="UULPEqrtYLjy1o4hvaUI0J530w" data-title="Video più popolari del canale ufficiale"></figure>
 
 <figure class="yt" data-list="UUEqrtYLjy1o4hvaUI0J530w" data-title="Ultimi video del canale ufficiale"></figure>
 
