@@ -13,7 +13,7 @@ categories:
   - Cantanti
 ---
 
-<figure class="art-foto"><img src="/assets/images/artisti/freddie-mercury.jpg" alt="Freddie Mercury dal vivo" loading="lazy"><figcaption>Freddie Mercury dal vivo con i Queen a New Haven, novembre 1977. Foto: Carl Lender, <a href="https://creativecommons.org/licenses/by-sa/3.0" rel="license noopener">CC BY-SA 3.0</a>, via <a href="https://commons.wikimedia.org/wiki/File:Freddie_Mercury_performing_in_New_Haven,_CT,_November_1977_cropped.jpg" rel="noopener">Wikimedia Commons</a>.</figcaption></figure>
+<figure class="art-foto"><img src="/assets/images/artisti/freddie-mercury.jpg" alt="Freddie Mercury dal vivo" loading="lazy"></figure>
 
 Freddie Mercury (nato Farrokh Bulsara a Zanzibar nel 1946, morto a Londra nel 1991) è la voce dei Queen e uno dei cantanti più amati del rock. Aveva un'estensione molto ampia, un vibrato riconoscibile e una presenza sul palco che riempiva gli stadi.
 

@@ -13,7 +13,7 @@ categories:
   - Batteristi
 ---
 
-<figure class="art-foto"><img src="/assets/images/artisti/john-bonham.jpg" alt="John Bonham alla batteria" loading="lazy"><figcaption>John Bonham. Foto: Dina Regine, <a href="https://creativecommons.org/licenses/by-sa/2.0" rel="license noopener">CC BY-SA 2.0</a>, via <a href="https://commons.wikimedia.org/wiki/File:John_Bonham-2.jpg" rel="noopener">Wikimedia Commons</a>.</figcaption></figure>
+<figure class="art-foto"><img src="/assets/images/artisti/john-bonham.jpg" alt="John Bonham alla batteria" loading="lazy"></figure>
 
 John Bonham (Redditch, 1948 - 1980) è il batterista dei Led Zeppelin e per molti il più potente di sempre. Aveva un suono enorme, un tempo solido e un modo di suonare i fill che si riconosce dopo poche battute.
 

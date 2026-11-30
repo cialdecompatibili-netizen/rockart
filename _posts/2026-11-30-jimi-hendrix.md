@@ -13,7 +13,7 @@ categories:
   - Chitarristi
 ---
 
-<figure class="art-foto"><img src="/assets/images/artisti/hendrix.jpg" alt="Jimi Hendrix" loading="lazy"><figcaption>Jimi Hendrix. Foto: original photographer unknown, pubblico dominio, via <a href="https://commons.wikimedia.org/wiki/File:Jimi_Hendrix_cropped.jpg" rel="noopener">Wikimedia Commons</a>.</figcaption></figure>
+<figure class="art-foto"><img src="/assets/images/artisti/hendrix.jpg" alt="Jimi Hendrix" loading="lazy"></figure>
 
 Jimi Hendrix (Seattle, 1942 - Londra, 1970) è il chitarrista che più di ogni altro ha cambiato il suono della chitarra elettrica. Mancino, suonava una Fender Stratocaster per destri girata al contrario, e in meno di quattro anni di carriera ha lasciato dischi che si ascoltano ancora oggi.
 

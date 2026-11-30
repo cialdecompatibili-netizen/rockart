@@ -12,10 +12,10 @@ header:
 categories:
   - Drummers
 tr: tradotto
-tr_hash: smsjxl
+tr_hash: 55ysr8
 ---
 
-<figure class="art-foto"><img src="/assets/images/artisti/john-bonham.jpg" alt="John Bonham at the drums" loading="lazy"><figcaption>John Bonham. Photo: Dina Regine, <a href="https://creativecommons.org/licenses/by-sa/2.0" rel="license noopener">CC BY-SA 2.0</a>, via <a href="https://commons.wikimedia.org/wiki/File:John_Bonham-2.jpg" rel="noopener">Wikimedia Commons</a>.</figcaption></figure>
+<figure class="art-foto"><img src="/assets/images/artisti/john-bonham.jpg" alt="John Bonham at the drums" loading="lazy"></figure>
 
 John Bonham (Redditch, 1948 - 1980) was the drummer of Led Zeppelin and, for many, the most powerful of all time. He had an enormous sound, a solid tempo and a way of playing fills you recognise after a few bars.
 

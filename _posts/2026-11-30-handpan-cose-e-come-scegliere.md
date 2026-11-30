@@ -13,7 +13,7 @@ categories:
   - Handpan
 ---
 
-<figure class="art-foto"><img src="/assets/images/artisti/handpan.jpg" alt="Un handpan" loading="lazy"><figcaption>Un handpan. Foto: Toglenn, <a href="https://creativecommons.org/licenses/by-sa/3.0" rel="license noopener">CC BY-SA 3.0</a>, via <a href="https://commons.wikimedia.org/wiki/File:Handpan_2014.jpg" rel="noopener">Wikimedia Commons</a>.</figcaption></figure>
+<figure class="art-foto"><img src="/assets/images/artisti/handpan.jpg" alt="Un handpan" loading="lazy"></figure>
 
 L'handpan è uno strumento a percussione melodico, suonato con le mani, dal suono morbido e lungo. Ricorda un campanello grande o una piccola cupola di metallo, e negli ultimi anni è diventato molto popolare tra chi cerca uno strumento facile da iniziare e dal suono rilassante.
 

@@ -12,10 +12,10 @@ header:
 categories:
   - Bassists
 tr: tradotto
-tr_hash: jugrag
+tr_hash: bosgtz
 ---
 
-<figure class="art-foto"><img src="/assets/images/artisti/jaco-pastorius.jpg" alt="Jaco Pastorius with his bass" loading="lazy"><figcaption>Jaco Pastorius, 1980. Photo: Chris Hakkens, <a href="https://creativecommons.org/licenses/by/2.0" rel="license noopener">CC BY 2.0</a>, via <a href="https://commons.wikimedia.org/wiki/File:Jaco_Pastorius_1980.jpg" rel="noopener">Wikimedia Commons</a>.</figcaption></figure>
+<figure class="art-foto"><img src="/assets/images/artisti/jaco-pastorius.jpg" alt="Jaco Pastorius with his bass" loading="lazy"></figure>
 
 Jaco Pastorius (Norristown, Pennsylvania, 1951 - Fort Lauderdale, 1987) is regarded as the bassist who changed how the electric bass is understood: no longer just accompaniment, but a melodic, singing solo instrument.
 

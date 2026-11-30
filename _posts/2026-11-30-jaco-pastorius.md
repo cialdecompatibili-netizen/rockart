@@ -13,7 +13,7 @@ categories:
   - Bassisti
 ---
 
-<figure class="art-foto"><img src="/assets/images/artisti/jaco-pastorius.jpg" alt="Jaco Pastorius con il basso" loading="lazy"><figcaption>Jaco Pastorius, 1980. Foto: Chris Hakkens, <a href="https://creativecommons.org/licenses/by/2.0" rel="license noopener">CC BY 2.0</a>, via <a href="https://commons.wikimedia.org/wiki/File:Jaco_Pastorius_1980.jpg" rel="noopener">Wikimedia Commons</a>.</figcaption></figure>
+<figure class="art-foto"><img src="/assets/images/artisti/jaco-pastorius.jpg" alt="Jaco Pastorius con il basso" loading="lazy"></figure>
 
 Jaco Pastorius (Norristown, Pennsylvania, 1951 - Fort Lauderdale, 1987) è considerato il bassista che ha cambiato il modo di intendere il basso elettrico: non più solo accompagnamento, ma uno strumento solista, melodico e cantabile.
 

@@ -12,10 +12,10 @@ header:
 categories:
   - Handpan
 tr: tradotto
-tr_hash: lifv79
+tr_hash: qwxwg6
 ---
 
-<figure class="art-foto"><img src="/assets/images/artisti/handpan.jpg" alt="A handpan" loading="lazy"><figcaption>A handpan. Photo: Toglenn, <a href="https://creativecommons.org/licenses/by-sa/3.0" rel="license noopener">CC BY-SA 3.0</a>, via <a href="https://commons.wikimedia.org/wiki/File:Handpan_2014.jpg" rel="noopener">Wikimedia Commons</a>.</figcaption></figure>
+<figure class="art-foto"><img src="/assets/images/artisti/handpan.jpg" alt="A handpan" loading="lazy"></figure>
 
 The handpan is a melodic percussion instrument played with the hands, with a soft, long-lasting sound. It looks like a large bell or a small metal dome, and in recent years it has become very popular with people looking for an instrument that is easy to start and relaxing to hear.
 

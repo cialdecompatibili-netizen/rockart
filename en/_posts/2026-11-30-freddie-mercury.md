@@ -12,10 +12,10 @@ header:
 categories:
   - Singers
 tr: tradotto
-tr_hash: 1kxd712
+tr_hash: umaokb
 ---
 
-<figure class="art-foto"><img src="/assets/images/artisti/freddie-mercury.jpg" alt="Freddie Mercury live" loading="lazy"><figcaption>Freddie Mercury live with Queen in New Haven, November 1977. Photo: Carl Lender, <a href="https://creativecommons.org/licenses/by-sa/3.0" rel="license noopener">CC BY-SA 3.0</a>, via <a href="https://commons.wikimedia.org/wiki/File:Freddie_Mercury_performing_in_New_Haven,_CT,_November_1977_cropped.jpg" rel="noopener">Wikimedia Commons</a>.</figcaption></figure>
+<figure class="art-foto"><img src="/assets/images/artisti/freddie-mercury.jpg" alt="Freddie Mercury live" loading="lazy"></figure>
 
 Freddie Mercury (born Farrokh Bulsara in Zanzibar in 1946, died in London in 1991) was the voice of Queen and one of the most loved rock singers. He had a very wide range, a recognisable vibrato and a stage presence that filled stadiums.
 

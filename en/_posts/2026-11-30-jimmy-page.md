@@ -12,10 +12,10 @@ header:
 categories:
   - Guitarists
 tr: tradotto
-tr_hash: 1lnb9l3
+tr_hash: 14rtpbg
 ---
 
-<figure class="art-foto"><img src="/assets/images/artisti/jimmy-page.jpg" alt="Jimmy Page with his guitar" loading="lazy"><figcaption>Jimmy Page at the A.R.M.S. concert, Oakland, 1983. Photo: Andrew Smith, <a href="https://creativecommons.org/licenses/by-sa/3.0" rel="license noopener">CC BY-SA 3.0</a>, via <a href="https://commons.wikimedia.org/wiki/File:Jimmy_Page_-_A.R.M.S._Concert,_Oakland,_Ca._1983.jpg" rel="noopener">Wikimedia Commons</a>.</figcaption></figure>
+<figure class="art-foto"><img src="/assets/images/artisti/jimmy-page.jpg" alt="Jimmy Page with his guitar" loading="lazy"></figure>
 
 Jimmy Page (born in London in 1944) is the guitarist, composer and producer of Led Zeppelin. He is the master of the riff and of layered arrangements: a Page record sounds like a construction, with overdubbed acoustic and electric guitars.
 

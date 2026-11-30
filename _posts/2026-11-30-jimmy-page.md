@@ -13,7 +13,7 @@ categories:
   - Chitarristi
 ---
 
-<figure class="art-foto"><img src="/assets/images/artisti/jimmy-page.jpg" alt="Jimmy Page con la chitarra" loading="lazy"><figcaption>Jimmy Page al concerto A.R.M.S., Oakland, 1983. Foto: Andrew Smith, <a href="https://creativecommons.org/licenses/by-sa/3.0" rel="license noopener">CC BY-SA 3.0</a>, via <a href="https://commons.wikimedia.org/wiki/File:Jimmy_Page_-_A.R.M.S._Concert,_Oakland,_Ca._1983.jpg" rel="noopener">Wikimedia Commons</a>.</figcaption></figure>
+<figure class="art-foto"><img src="/assets/images/artisti/jimmy-page.jpg" alt="Jimmy Page con la chitarra" loading="lazy"></figure>
 
 Jimmy Page (nato a Londra nel 1944) è il chitarrista, compositore e produttore dei Led Zeppelin. È il maestro del riff e degli arrangiamenti stratificati: un disco di Page suona come una costruzione, con chitarre sovrapposte, acustiche e elettriche.
 

@@ -12,10 +12,10 @@ header:
 categories:
   - Guitarists
 tr: tradotto
-tr_hash: uhcw8b
+tr_hash: 9j2h37
 ---
 
-<figure class="art-foto"><img src="/assets/images/artisti/hendrix.jpg" alt="Jimi Hendrix" loading="lazy"><figcaption>Jimi Hendrix. Photo: original photographer unknown, public domain, via <a href="https://commons.wikimedia.org/wiki/File:Jimi_Hendrix_cropped.jpg" rel="noopener">Wikimedia Commons</a>.</figcaption></figure>
+<figure class="art-foto"><img src="/assets/images/artisti/hendrix.jpg" alt="Jimi Hendrix" loading="lazy"></figure>
 
 Jimi Hendrix (Seattle, 1942 - London, 1970) is the guitarist who changed the sound of the electric guitar more than anyone else. Left-handed, he played a right-handed Fender Stratocaster turned upside down, and in less than four years he left records that are still played today.
 
