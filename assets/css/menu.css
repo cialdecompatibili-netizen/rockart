@@ -188,3 +188,12 @@ a.nv__dd-item.active, a.nv__dd-item.active:visited, a.nv__dd-item.active:hover {
   .nv__tools { padding-left: .35em; gap: .35em; }
   .nv__tools .search__toggle, .nv__cart { font-size: 1em; padding: .5em .55em; }
 }
+/* Numero in alto + icone telefono/WhatsApp (come villatrecolli). WhatsApp: span inattivo finche non c'e il numero */
+.nv__contact{display:inline-flex;align-items:center;gap:.45rem;margin-left:auto;margin-right:.9rem}
+.nv__tel{display:inline-flex;align-items:center;font-weight:600;font-size:.95rem;white-space:nowrap;text-decoration:none;color:var(--t-accent,#b08d57)}
+.nv__tel:hover{text-decoration:underline}
+.nv__ico-tel,.nv__wa{display:inline-flex;align-items:center;color:var(--t-accent,#b08d57);text-decoration:none}
+.nv__wa{cursor:default;opacity:.55}
+.nv__ico-tel:hover{opacity:.8}
+.nv__ico-tel svg,.nv__wa svg{width:16px;height:16px;display:block}
+@media(max-width:899.98px){.nv__inner{display:grid;grid-template-columns:1fr auto auto;column-gap:.25rem;align-items:center}.nv__brand{grid-column:1;grid-row:1}.nv__contact{grid-column:1;grid-row:2;margin:0 0 .35rem;justify-self:start}.nv__tel{font-size:.85rem}.nv__cart{grid-column:2;grid-row:1/3}.nv__toggle{grid-column:3;grid-row:1/3}.nv__panel{grid-column:1/-1;grid-row:3}}
