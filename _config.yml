@@ -1,4 +1,4 @@
-# =====================================================================================
+﻿# =====================================================================================
 # _config.yml  -  UNICO PUNTO DA CAMBIARE PER CLONARE IL TEMPLATE SU UN NUOVO SITO
 # (mistraltemplate1, vedi CLAUDE.md e PROGETTO_TEMPLATE.md)
 #
@@ -187,7 +187,7 @@ cms_homepage:
 #   Vuoto + whatsapp_demo:false = bottoni nascosti (DEFAULT del template)
 # Chi lo usa: _includes/footer/custom.html (bottone fluttuante), servizio-cta.html, _pages/contatti.md
 whatsapp: ""
-whatsapp_demo: false
+whatsapp_demo: true
 # contact_endpoint: indirizzo del servizio (worker) che inoltra il modulo contatti. Vuoto = il modulo non appare.
 contact_endpoint: ""
 
