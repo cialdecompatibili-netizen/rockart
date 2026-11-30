@@ -17,6 +17,12 @@ faq:
     a: "Sì, con le camere isolate si può registrare insieme o uno strumento alla volta. Per i dettagli passa in negozio o chiama il 06 90024091."
   - q: "Quanto costa?"
     a: "Dipende da durata e tipo di lavoro: chiedi disponibilità e costi in negozio o al 06 90024091."
+  - q: "Cosa devo portare?"
+    a: "I tuoi strumenti, i brani preparati e corde nuove. Per sapere se serve altro chiama il 06 90024091."
+  - q: "Dove si trova lo studio?"
+    a: "In Via Nomentana 339 a Fonte Nuova, vicino a Roma. Chiama il 06 90024091 per fissare."
+  - q: "Posso venire a vedere lo studio prima?"
+    a: "Certo: passa in negozio o chiama il 06 90024091, senza impegno."
 ---
 
 Lo studio di Rock Art ha camere isolate: ogni strumento può essere registrato senza che il suono degli altri entri nel microfono. Questo permette di registrare la band insieme, oppure uno strumento alla volta, e di correggere e rifare solo la parte che serve.
@@ -34,3 +40,14 @@ Prepara i brani e porta gli strumenti con le corde nuove: leggi [come cambiare l
 
 ## Come prenotare
 Per disponibilità, durata della sessione e costi passa in negozio in Via Nomentana 339 a Fonte Nuova (Roma) o chiama il 06 90024091. Vedi anche [mixaggio e mastering](/studio/mixaggio-e-mastering/) e la [produzione musicale](/studio/produzione-e-arrangiamento/).
+
+## Per chi è
+Questo servizio è pensato per: Band che vogliono una demo o un singolo, cantautori e musicisti che vogliono registrare il proprio strumento.
+
+## Errori comuni da evitare
+- Arrivare senza aver deciso tempo e struttura dei brani
+- Strumenti scordati o con corde vecchie
+- Voler registrare tutto in una sola sessione senza prepararsi
+
+## Prenota o chiedi informazioni
+Per disponibilità, durata e costi chiama il [06 90024091](tel:+390690024091) o passa in negozio in Via Nomentana 339 a Fonte Nuova (Roma). Se preferisci, [scrivici dalla pagina contatti](/contatti/).

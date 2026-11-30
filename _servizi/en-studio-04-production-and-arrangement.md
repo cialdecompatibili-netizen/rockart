@@ -20,6 +20,12 @@ faq:
     a: "No, you can start from a lyric or a phone-recorded melody and build the rest in the studio."
   - q: "Do you make beats for rappers?"
     a: "Yes, beats for vocals, rap and urban can be prepared. For details call 06 90024091."
+  - q: "I only have an idea or a demo: is that fine?"
+    a: "Yes, you can start from just an idea. To see how to work call 06 90024091."
+  - q: "Where is the studio?"
+    a: "At Via Nomentana 339 in Fonte Nuova, near Rome. Call 06 90024091."
+  - q: "Can I come and talk about it first?"
+    a: "Of course: come to the shop or call 06 90024091, no commitment."
 ---
 
 Do you have an idea, a lyric or a melody recorded on your phone and don't know how to turn it into a song? Production is for that: building the arrangement and the final sound with you.
@@ -38,3 +44,14 @@ If you want to learn how production works, there is the [music production and ho
 
 ## How to start
 Bring the idea, even just a phone recording: come to the shop at Via Nomentana 339 in Fonte Nuova (Rome) or call 06 90024091.
+
+## Who it is for
+This service is designed for: Writers and bands with songs to develop, and anyone with an idea who does not know how to turn it into a finished track.
+
+## Common mistakes to avoid
+- Adding too many instruments and losing the melody
+- Changing the song when the production is almost finished
+- Not recording a simple demo as a starting point
+
+## Book or ask for information
+For availability, length and costs call [06 90024091](tel:+390690024091) or come to the shop at Via Nomentana 339 in Fonte Nuova (Rome). If you prefer, [write to us from the contact page](/en/contact/).

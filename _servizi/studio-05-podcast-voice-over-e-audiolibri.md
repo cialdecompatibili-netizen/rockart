@@ -17,6 +17,12 @@ faq:
     a: "Sì, per i dettagli sul numero di persone e sui microfoni chiama il 06 90024091."
   - q: "Fate anche l'editing?"
     a: "Sì, si possono sistemare pause ed errori e preparare il file per la pubblicazione."
+  - q: "Cosa devo preparare?"
+    a: "Il testo o la scaletta e, se serve, il materiale da usare. Per i dettagli chiama il 06 90024091."
+  - q: "Dove si trova lo studio?"
+    a: "In Via Nomentana 339 a Fonte Nuova, vicino a Roma. Chiama il 06 90024091."
+  - q: "Posso venire a vedere la camera prima?"
+    a: "Certo: passa in negozio o chiama il 06 90024091, senza impegno."
 ---
 
 Non serve fare musica per usare lo studio: una camera isolata è anche il posto giusto per registrare parlato pulito, senza rumori di casa, eco o traffico.
@@ -36,3 +42,14 @@ Se hai un'attività e ti serve una voce per un video, un messaggio telefonico o 
 
 ## Come prenotare
 Per disponibilità e costi passa in negozio a Fonte Nuova (Via Nomentana 339) o chiama il 06 90024091.
+
+## Per chi è
+Questo servizio è pensato per: Podcaster, aziende, professionisti e creator che vogliono un audio pulito per video, corsi, spot o letture.
+
+## Errori comuni da evitare
+- Leggere un testo che non si è provato ad alta voce
+- Parlare troppo veloce o senza pause
+- Registrare in un ambiente rumoroso e sperare di sistemarlo dopo
+
+## Prenota o chiedi informazioni
+Per disponibilità, durata e costi chiama il [06 90024091](tel:+390690024091) o passa in negozio in Via Nomentana 339 a Fonte Nuova (Roma). Se preferisci, [scrivici dalla pagina contatti](/contatti/).

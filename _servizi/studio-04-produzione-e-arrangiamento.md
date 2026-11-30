@@ -17,6 +17,12 @@ faq:
     a: "No, puoi partire da un testo o da una melodia registrata col telefono e costruire il resto in studio."
   - q: "Fate basi per rapper?"
     a: "Sì, si possono preparare basi per voce, rap e urban. Per i dettagli chiama il 06 90024091."
+  - q: "Ho solo un'idea o un provino: va bene?"
+    a: "Sì, si può partire anche da un'idea. Per capire come lavorare chiama il 06 90024091."
+  - q: "Dove si trova lo studio?"
+    a: "In Via Nomentana 339 a Fonte Nuova, vicino a Roma. Chiama il 06 90024091."
+  - q: "Posso venire a parlarne prima?"
+    a: "Certo: passa in negozio o chiama il 06 90024091, senza impegno."
 ---
 
 Hai un'idea, un testo o una melodia registrata col telefono e non sai come trasformarla in un brano? La produzione serve a questo: costruire con te l'arrangiamento e il suono finale.
@@ -35,3 +41,14 @@ Se vuoi capire come si produce, c'è il corso di [produzione musicale e home rec
 
 ## Come iniziare
 Porta l'idea, anche solo una registrazione col telefono: passa in negozio in Via Nomentana 339 a Fonte Nuova (Roma) o chiama il 06 90024091.
+
+## Per chi è
+Questo servizio è pensato per: Autori e band con brani da sviluppare, e chi ha un'idea ma non sa come trasformarla in un pezzo finito.
+
+## Errori comuni da evitare
+- Aggiungere troppi strumenti e perdere la melodia
+- Cambiare idea sul brano a produzione quasi finita
+- Non registrare un provino semplice come punto di partenza
+
+## Prenota o chiedi informazioni
+Per disponibilità, durata e costi chiama il [06 90024091](tel:+390690024091) o passa in negozio in Via Nomentana 339 a Fonte Nuova (Roma). Se preferisci, [scrivici dalla pagina contatti](/contatti/).

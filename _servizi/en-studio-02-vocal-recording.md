@@ -20,6 +20,12 @@ faq:
     a: "Yes, you can bring the track you want to sing over. For accepted formats ask at the shop or on 06 90024091."
   - q: "Do I need to be an experienced singer?"
     a: "No: it is fine for first-timers too. If you want to prepare there is the modern singing course."
+  - q: "Do I need to sing well to record?"
+    a: "No: we start from where you are. To see how to work call 06 90024091 or come to the shop."
+  - q: "Where is the studio?"
+    a: "At Via Nomentana 339 in Fonte Nuova, near Rome. Call 06 90024091 to book."
+  - q: "Can I bring a backing track?"
+    a: "For format and details ask at the shop or on 06 90024091."
 ---
 
 The voice is the most important part of many songs, and in an isolated room you hear everything: breath, detail, interpretation. That is why recording it in a studio makes a difference that is hard to get at home.
@@ -38,3 +44,14 @@ It helps to train before recording: the [modern singing course](/en/courses/) wo
 
 ## How to book
 For availability and costs come to the shop in Fonte Nuova (Via Nomentana 339) or call 06 90024091.
+
+## Who it is for
+This service is designed for: Singers, songwriters, choirs and anyone who wants to record a voice for an audition or a song.
+
+## Common mistakes to avoid
+- Singing with a tired voice or after shouting
+- Learning the lyrics only in the recording room
+- Forgetting water and a little rest between takes
+
+## Book or ask for information
+For availability, length and costs call [06 90024091](tel:+390690024091) or come to the shop at Via Nomentana 339 in Fonte Nuova (Rome). If you prefer, [write to us from the contact page](/en/contact/).

@@ -20,6 +20,12 @@ faq:
     a: "Yes, you can bring tracks recorded at home or in another studio. For details call 06 90024091."
   - q: "What is the difference between mixing and mastering?"
     a: "Mixing balances the tracks of a song; mastering polishes the finished song for listening on any device."
+  - q: "Can I bring tracks recorded elsewhere?"
+    a: "For accepted formats and details call 06 90024091 or come to the shop."
+  - q: "Where is the studio?"
+    a: "At Via Nomentana 339 in Fonte Nuova, near Rome. Call 06 90024091."
+  - q: "Can I ask for information with no commitment?"
+    a: "Of course: come to the shop or call 06 90024091."
 ---
 
 After recording, the tracks need balancing and polishing: that is mixing and mastering, and it makes the song sound like a record rather than a rehearsal.
@@ -38,3 +44,14 @@ The separate tracks (stems) exported from your software, a reference song you li
 
 ## How to book
 For timing and costs come to the shop at Via Nomentana 339 in Fonte Nuova (Rome) or call 06 90024091. See also [music production](/en/studio/production-and-arrangement/).
+
+## Who it is for
+This service is designed for: People who have already recorded a song and want it to sound better, or want to prepare a track for release.
+
+## Common mistakes to avoid
+- Handing over tracks that are already heavily distorted or too loud
+- Expecting the mix to fix a careless recording
+- Not listening to the result on several systems (headphones, car, phone)
+
+## Book or ask for information
+For availability, length and costs call [06 90024091](tel:+390690024091) or come to the shop at Via Nomentana 339 in Fonte Nuova (Rome). If you prefer, [write to us from the contact page](/en/contact/).

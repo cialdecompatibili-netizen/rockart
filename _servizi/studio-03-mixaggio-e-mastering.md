@@ -17,6 +17,12 @@ faq:
     a: "Sì, puoi portare le tracce registrate a casa o in un altro studio. Per i dettagli chiama il 06 90024091."
   - q: "Che differenza c'è tra mix e master?"
     a: "Il mix bilancia le tracce del brano; il master rifinisce il brano finito per l'ascolto su ogni dispositivo."
+  - q: "Posso portare tracce registrate altrove?"
+    a: "Per i formati accettati e i dettagli chiama il 06 90024091 o passa in negozio."
+  - q: "Dove si trova lo studio?"
+    a: "In Via Nomentana 339 a Fonte Nuova, vicino a Roma. Chiama il 06 90024091."
+  - q: "Posso chiedere informazioni senza impegno?"
+    a: "Certo: passa in negozio o chiama il 06 90024091."
 ---
 
 Dopo la registrazione le tracce vanno bilanciate e rifinite: è il lavoro di mixaggio e mastering, che fa suonare il brano come un disco e non come una prova.
@@ -35,3 +41,14 @@ Le tracce separate (stem) esportate dal tuo programma, un brano di riferimento c
 
 ## Come prenotare
 Per tempi e costi passa in negozio in Via Nomentana 339 a Fonte Nuova (Roma) o chiama il 06 90024091. Vedi anche la [produzione musicale](/studio/produzione-e-arrangiamento/).
+
+## Per chi è
+Questo servizio è pensato per: Chi ha già registrato un brano e vuole farlo suonare meglio, e chi vuole preparare un pezzo per la pubblicazione.
+
+## Errori comuni da evitare
+- Consegnare tracce già molto distorte o troppo alte
+- Pretendere che il mix risolva una registrazione poco curata
+- Non ascoltare il risultato su piu' impianti (cuffie, auto, telefono)
+
+## Prenota o chiedi informazioni
+Per disponibilità, durata e costi chiama il [06 90024091](tel:+390690024091) o passa in negozio in Via Nomentana 339 a Fonte Nuova (Roma). Se preferisci, [scrivici dalla pagina contatti](/contatti/).

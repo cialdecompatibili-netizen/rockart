@@ -20,6 +20,12 @@ faq:
     a: "Yes, for details on the number of people and microphones call 06 90024091."
   - q: "Do you also edit?"
     a: "Yes, pauses and mistakes can be fixed and the file prepared for publishing."
+  - q: "What should I prepare?"
+    a: "The text or outline and, if needed, any material to use. For details call 06 90024091."
+  - q: "Where is the studio?"
+    a: "At Via Nomentana 339 in Fonte Nuova, near Rome. Call 06 90024091."
+  - q: "Can I see the room first?"
+    a: "Of course: come to the shop or call 06 90024091, no commitment."
 ---
 
 You do not need to make music to use the studio: an isolated room is also the right place to record clean speech, without home noise, echo or traffic.
@@ -39,3 +45,14 @@ If you run a business and need a voice for a video, a phone message or an online
 
 ## How to book
 For availability and costs come to the shop in Fonte Nuova (Via Nomentana 339) or call 06 90024091.
+
+## Who it is for
+This service is designed for: Podcasters, companies, professionals and creators who want clean audio for videos, courses, ads or readings.
+
+## Common mistakes to avoid
+- Reading a text you have not tried out loud
+- Speaking too fast or without pauses
+- Recording in a noisy place and hoping to fix it later
+
+## Book or ask for information
+For availability, length and costs call [06 90024091](tel:+390690024091) or come to the shop at Via Nomentana 339 in Fonte Nuova (Rome). If you prefer, [write to us from the contact page](/en/contact/).

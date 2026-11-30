@@ -17,6 +17,12 @@ faq:
     a: "Sì, puoi portare la base su cui vuoi registrare la voce. Per i formati accettati chiedi in negozio o al 06 90024091."
   - q: "Devo essere un cantante esperto?"
     a: "No: va bene anche per chi registra per la prima volta. Se vuoi prepararti c'è il corso di canto moderno."
+  - q: "Devo saper cantare bene per registrare?"
+    a: "No: si parte da dove sei. Per capire come lavorare chiama il 06 90024091 o passa in negozio."
+  - q: "Dove si trova lo studio?"
+    a: "In Via Nomentana 339 a Fonte Nuova, vicino a Roma. Chiama il 06 90024091 per fissare."
+  - q: "Posso portare una base?"
+    a: "Per i dettagli su formato e modalità chiedi in negozio o al 06 90024091."
 ---
 
 La voce è la parte più importante di molte canzoni, e in una camera isolata si sente tutto: respiro, dettagli, interpretazione. Per questo registrarla in studio fa una differenza che a casa è difficile ottenere.
@@ -35,3 +41,14 @@ Prima di registrare conviene allenarsi: nel [corso di canto moderno](/corsi/cant
 
 ## Come prenotare
 Per disponibilità e costi passa in negozio a Fonte Nuova (Via Nomentana 339) o chiama il 06 90024091.
+
+## Per chi è
+Questo servizio è pensato per: Cantanti, cantautori, cori e chi vuole registrare una voce per un provino o un brano.
+
+## Errori comuni da evitare
+- Cantare con la voce stanca o dopo aver gridato
+- Imparare il testo solo in sala di registrazione
+- Dimenticare acqua e un po' di riposo tra una ripresa e l'altra
+
+## Prenota o chiedi informazioni
+Per disponibilità, durata e costi chiama il [06 90024091](tel:+390690024091) o passa in negozio in Via Nomentana 339 a Fonte Nuova (Roma). Se preferisci, [scrivici dalla pagina contatti](/contatti/).
