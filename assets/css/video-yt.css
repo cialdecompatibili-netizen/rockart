@@ -9,3 +9,5 @@
 .yt__cap { display: flex; flex-wrap: wrap; justify-content: space-between; gap: .3rem .8rem; margin-top: .45rem; font-size: .9rem; line-height: 1.35; }
 .yt__cap a { font-weight: 600; }
 @media (max-width: 600px) { .yt { margin: 1.2rem 0; } .yt__box { border-radius: 8px; } .yt__btn::after { width: 56px; height: 40px; margin: -20px 0 0 -28px; } .yt__btn::before { margin: -8px 0 0 -5px; border-width: 8px 0 8px 15px; } }
+.yt__btn--list { background: linear-gradient(135deg, #2a0f3d, #7a1f5c 55%, #f58a1f); }
+.yt__lbl { position: absolute; z-index: 1; left: 0; right: 0; bottom: 14%; padding: 0 1rem; color: #fff; font-weight: 700; font-size: 1.05rem; text-align: center; text-shadow: 0 1px 6px rgba(0,0,0,.6); }

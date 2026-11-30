@@ -16,8 +16,8 @@ categories:
 <link rel="stylesheet" href="/assets/css/psichedelico.css?v=4">
 <div class="psi-bg" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i></div>
 <script src="/assets/js/psichedelico.js?v=4" defer></script>
-<link rel="stylesheet" href="/assets/css/video-yt.css?v=1">
-<script src="/assets/js/video-yt.js?v=1" defer></script>
+<link rel="stylesheet" href="/assets/css/video-yt.css?v=2">
+<script src="/assets/js/video-yt.js?v=2" defer></script>
 
 <figure class="art-foto"><img src="/assets/images/artisti/hendrix.jpg" alt="Jimi Hendrix" loading="lazy"></figure>
 
@@ -65,6 +65,13 @@ Il momento che più lo lega al clima di quegli anni è **Woodstock, nell'agosto 
 - ***Band of Gypsys*** (1970): dal vivo, più funk.
 
 <figure class="yt" data-id="TLV4_xaYynY" data-title="All Along the Watchtower"></figure>
+
+## Dal canale ufficiale (si aggiorna da solo)
+Questi due riquadri leggono direttamente il [canale YouTube ufficiale di Jimi Hendrix](https://www.youtube.com/@jimihendrix): i video piÃ¹ popolari e le ultime uscite cambiano da soli, senza toccare la pagina.
+
+<figure class="yt" data-list="UULPEqrtYLjy1o4hvaUI0J530w" data-title="Video piÃ¹ popolari del canale ufficiale"></figure>
+
+<figure class="yt" data-list="UUEqrtYLjy1o4hvaUI0J530w" data-title="Ultimi video del canale ufficiale"></figure>
 
 ## Il suo suono sulla tua chitarra
 Una **Stratocaster ben regolata** fa gran parte del lavoro: leggi [che cos'è il setup](/blog/guide/che-cose-il-setup-di-una-chitarra/). Per una chitarra nuova guarda la [vendita di strumenti](/servizi/vendita-strumenti-musicali/); per farla sistemare c'è l'[assistenza tecnica](/servizi/assistenza-tecnica/).

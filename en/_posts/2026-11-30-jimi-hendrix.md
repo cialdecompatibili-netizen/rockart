@@ -18,8 +18,8 @@ tr_hash: 13m95h8
 <link rel="stylesheet" href="/assets/css/psichedelico.css?v=4">
 <div class="psi-bg" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i></div>
 <script src="/assets/js/psichedelico.js?v=4" defer></script>
-<link rel="stylesheet" href="/assets/css/video-yt.css?v=1">
-<script src="/assets/js/video-yt.js?v=1" defer></script>
+<link rel="stylesheet" href="/assets/css/video-yt.css?v=2">
+<script src="/assets/js/video-yt.js?v=2" defer></script>
 
 <figure class="art-foto"><img src="/assets/images/artisti/hendrix.jpg" alt="Jimi Hendrix" loading="lazy"></figure>
 
@@ -67,6 +67,13 @@ The moment that ties him most closely to the mood of those years is **Woodstock,
 - ***Band of Gypsys*** (1970): live, more funk.
 
 <figure class="yt" data-id="TLV4_xaYynY" data-title="All Along the Watchtower"></figure>
+
+## From the official channel (updates itself)
+These two players read the [official Jimi Hendrix YouTube channel](https://www.youtube.com/@jimihendrix) directly: the most popular videos and the latest uploads change on their own, with no edits to this page.
+
+<figure class="yt" data-list="UULPEqrtYLjy1o4hvaUI0J530w" data-title="Most popular videos on the official channel"></figure>
+
+<figure class="yt" data-list="UUEqrtYLjy1o4hvaUI0J530w" data-title="Latest videos on the official channel"></figure>
 
 ## His sound on your guitar
 A **well set-up Stratocaster** does most of the work: read [what a setup is](/en/blog/guides/guitar-setup/). For a new guitar see the [instruments for sale](/en/services/musical-instruments-for-sale/); to have yours adjusted there is [technical support](/en/services/technical-support/).
