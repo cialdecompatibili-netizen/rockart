@@ -10,7 +10,6 @@ permalink: /en/courses/handpan/
 tipo: corso
 ordine: 7
 in_home: false
-noindex: true
 categories:
   - corsi
 author_profile: true

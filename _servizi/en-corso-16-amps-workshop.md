@@ -10,7 +10,6 @@ permalink: /en/courses/amps-workshop/
 tipo: corso
 ordine: 16
 in_home: false
-noindex: true
 categories:
   - corsi
 author_profile: true

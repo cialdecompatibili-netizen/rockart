@@ -5,7 +5,6 @@ permalink: /corsi/
 ref: corsi
 author_profile: false
 toc: false
-noindex: true
 seo_title: "Corsi di musica a Fonte Nuova (Roma)"
 seo_description: "Corsi di chitarra, basso, batteria, canto, handpan, cajón e altro da Rock Art, a Fonte Nuova, vicino a Roma."
 ---

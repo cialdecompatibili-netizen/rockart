@@ -7,7 +7,6 @@ permalink: /corsi/workshop-setup-e-corde/
 tipo: corso
 ordine: 15
 in_home: false
-noindex: true
 categories:
   - corsi
 author_profile: true

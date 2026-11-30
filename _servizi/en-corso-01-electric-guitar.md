@@ -10,7 +10,6 @@ permalink: /en/courses/electric-guitar/
 tipo: corso
 ordine: 1
 in_home: false
-noindex: true
 categories:
   - corsi
 author_profile: true

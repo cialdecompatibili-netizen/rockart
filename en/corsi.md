@@ -8,7 +8,6 @@ lang: en
 locale: en
 tr: tradotto
 permalink: /en/courses/
-noindex: true
 seo_title: "Music courses in Fonte Nuova (Rome)"
 seo_description: "Guitar, bass, drums, singing, handpan, cajón courses and more at Rock Art, in Fonte Nuova, near Rome."
 ---

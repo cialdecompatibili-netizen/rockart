@@ -7,7 +7,6 @@ permalink: /corsi/basso-elettrico/
 tipo: corso
 ordine: 4
 in_home: false
-noindex: true
 categories:
   - corsi
 author_profile: true

@@ -7,7 +7,6 @@ permalink: /corsi/chitarra-classica/
 tipo: corso
 ordine: 3
 in_home: false
-noindex: true
 categories:
   - corsi
 author_profile: true

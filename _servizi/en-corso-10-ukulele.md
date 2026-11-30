@@ -10,7 +10,6 @@ permalink: /en/courses/ukulele/
 tipo: corso
 ordine: 10
 in_home: false
-noindex: true
 categories:
   - corsi
 author_profile: true

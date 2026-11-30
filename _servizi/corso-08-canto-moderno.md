@@ -7,7 +7,6 @@ permalink: /corsi/canto-moderno/
 tipo: corso
 ordine: 8
 in_home: false
-noindex: true
 categories:
   - corsi
 author_profile: true

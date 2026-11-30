@@ -10,7 +10,6 @@ permalink: /en/courses/music-for-kids/
 tipo: corso
 ordine: 13
 in_home: false
-noindex: true
 categories:
   - corsi
 author_profile: true

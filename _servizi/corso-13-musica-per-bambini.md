@@ -7,7 +7,6 @@ permalink: /corsi/musica-per-bambini/
 tipo: corso
 ordine: 13
 in_home: false
-noindex: true
 categories:
   - corsi
 author_profile: true

@@ -10,7 +10,6 @@ permalink: /en/courses/ensemble-playing/
 tipo: corso
 ordine: 12
 in_home: false
-noindex: true
 categories:
   - corsi
 author_profile: true

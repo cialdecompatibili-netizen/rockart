@@ -10,7 +10,6 @@ permalink: /en/courses/setup-and-strings-workshop/
 tipo: corso
 ordine: 15
 in_home: false
-noindex: true
 categories:
   - corsi
 author_profile: true

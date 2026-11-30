@@ -7,7 +7,6 @@ permalink: /corsi/workshop-amplificatori/
 tipo: corso
 ordine: 16
 in_home: false
-noindex: true
 categories:
   - corsi
 author_profile: true

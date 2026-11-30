@@ -10,7 +10,6 @@ permalink: /en/courses/acoustic-guitar/
 tipo: corso
 ordine: 2
 in_home: false
-noindex: true
 categories:
   - corsi
 author_profile: true

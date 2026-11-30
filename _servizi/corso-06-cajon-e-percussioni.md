@@ -7,7 +7,6 @@ permalink: /corsi/cajon-e-percussioni/
 tipo: corso
 ordine: 6
 in_home: false
-noindex: true
 categories:
   - corsi
 author_profile: true

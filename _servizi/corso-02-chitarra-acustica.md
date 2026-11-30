@@ -7,7 +7,6 @@ permalink: /corsi/chitarra-acustica/
 tipo: corso
 ordine: 2
 in_home: false
-noindex: true
 categories:
   - corsi
 author_profile: true

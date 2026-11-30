@@ -10,7 +10,6 @@ permalink: /en/courses/piano-and-keyboard/
 tipo: corso
 ordine: 9
 in_home: false
-noindex: true
 categories:
   - corsi
 author_profile: true

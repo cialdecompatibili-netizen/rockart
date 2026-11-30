@@ -7,7 +7,6 @@ permalink: /corsi/produzione-musicale/
 tipo: corso
 ordine: 14
 in_home: false
-noindex: true
 categories:
   - corsi
 author_profile: true

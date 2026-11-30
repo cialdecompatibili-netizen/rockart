@@ -10,7 +10,6 @@ permalink: /en/courses/music-theory-and-reading/
 tipo: corso
 ordine: 11
 in_home: false
-noindex: true
 categories:
   - corsi
 author_profile: true

@@ -7,7 +7,6 @@ permalink: /corsi/batteria/
 tipo: corso
 ordine: 5
 in_home: false
-noindex: true
 categories:
   - corsi
 author_profile: true
