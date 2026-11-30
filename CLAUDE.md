@@ -1,4 +1,4 @@
-# mistraltemplate1 - guida per Claude (template Jekyll adattivo)
+﻿# mistraltemplate1 - guida per Claude (template Jekyll adattivo)
 
 Template Jekyll per GitHub Pages: si clona, si cambia quasi solo `_config.yml` e il sito si adatta (lingua, URL, brand, menu, shop). Obiettivo e stato del lavoro: `PROGETTO_TEMPLATE.md`.
 
@@ -76,6 +76,8 @@ Lezioni dalla migrazione "pelletteria" -> "pelletteria2" (24/10/2026)
 - Togliere i segnaposto che non servono (`_pages/servizi.md`, articolo di esempio, categoria/prodotto di esempio): restano online e indicizzati.
 - Il modulo contatti resta spento senza `contact_endpoint` (il vecchio sito usava il worker del modello: non riusarlo, serve il worker del cliente).
 - Questo template ha molti file non committati: le modifiche shop (shop-url.html, negozio-categoria, patch ai link) sono nel working tree ma NON committate; non usare `pubblica.ps1 -Tutto` qui.
+
+- Sfondo/pannelli di un articolo (psichedelico.css): i pannelli chiari vanno su `header .page__meta` e non su `.page__meta` nudo, altrimenti si allargano anche nelle card 'Potrebbe interessarti anche'. Dopo ogni modifica al CSS alzare `?v=` nel tag link di IT e EN (30/11/2026).
 
 ## Lezioni dal clone pelletteria2 (24/10/2026)
 - FOOTER: _includes/footer/custom.html mette di default © anno nome-sito - Design, Development & Digital Marketing by webtomars.it; site.footer_text nel _config.yml lo sovrascrive. Nei cloni non serve rifarlo.
