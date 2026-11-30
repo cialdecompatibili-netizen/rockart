@@ -93,27 +93,27 @@ body.psi-on .page__footer { background-color: var(--ex-deep, #fff); position: re
 /* ---- Viola "Purple Haze" (solo articolo Hendrix, perche' questo file e' caricato solo li') ----
    Titoli h2, link, grassetti e dettagli dei riquadri video in viola. Niente bordi laterali colorati.
    Colori: #5b21b6 (testo/titoli, leggibile su sfondo chiaro) e #8b3df0 (filetti). NON usare su altri articoli. */
-article.page h2 { color: #5b21b6; position: relative; padding-bottom: .35em; border-bottom: 0; }
-article.page h2::after { content: ""; position: absolute; left: 0; bottom: 0; width: 3.2rem; height: 3px; border-radius: 3px; background: linear-gradient(90deg, #8b3df0, #e879f9); }
-article.page .page__content a, article.page .page__content a:visited { color: #6d28d9; text-decoration-color: rgba(139, 61, 240, .45); }
-article.page .page__content a:hover { color: #4c1d95; }
-article.page .page__content strong { color: #4c1d95; }
-article.page .page__content em { color: #6d28d9; }
-article.page .yt__cap { color: #5b21b6; }
-article.page .yt__cap a { color: #6d28d9; font-weight: 600; }
-article.page .yt__lbl { background: rgba(76, 29, 149, .88); color: #fff; }
-article.page .yt__box { box-shadow: 0 6px 22px rgba(109, 40, 217, .22); }
-article.page .soc__btn { color: #5b21b6; border-color: #8b3df0; }
-article.page .soc__btn:hover { background: #5b21b6; color: #fff; }
-article.page .page__content li::marker { color: #8b3df0; }
+html body article.page h2 { color: #5b21b6 !important; position: relative; padding-bottom: .35em; border-bottom: 0; }
+html body article.page h2::after { content: ""; position: absolute; left: 0; bottom: 0; width: 3.2rem; height: 3px; border-radius: 3px; background: linear-gradient(90deg, #8b3df0, #e879f9) !important; }
+html body article.page .page__content a, html body article.page .page__content a:visited { color: #6d28d9 !important; text-decoration-color: rgba(139, 61, 240, .45); }
+html body article.page .page__content a:hover { color: #4c1d95 !important; }
+html body article.page .page__content strong { color: #4c1d95 !important; }
+html body article.page .page__content em { color: #6d28d9 !important; }
+html body article.page .yt__cap { color: #5b21b6 !important; }
+html body article.page .yt__cap a { color: #6d28d9 !important; font-weight: 600; }
+html body article.page .yt__lbl { background: rgba(76, 29, 149, .88) !important; color: #fff !important; }
+html body article.page .yt__box { box-shadow: 0 6px 22px rgba(109, 40, 217, .22) !important; }
+html body article.page .soc__btn { color: #5b21b6 !important; border-color: #8b3df0; }
+html body article.page .soc__btn:hover { background: #5b21b6 !important; color: #fff !important; }
+html body article.page .page__content li::marker { color: #8b3df0 !important; }
 
 /* ---- Purple psichedelico (v6): sovrascrive il viola sopra con gradienti animati. Solo articolo Hendrix. ---- */
 @keyframes psi-h2 { to { background-position: 300% 0; } }
-article.page h2 { color: #6d28d9; background: linear-gradient(90deg, #5b21b6, #c026d3, #7c3aed, #0891b2, #5b21b6); background-size: 300% 100%; -webkit-background-clip: text; background-clip: text; -webkit-text-fill-color: transparent; animation: psi-h2 9s linear infinite; }
-article.page h2::after { width: 5.5rem; height: 4px; background: linear-gradient(90deg, #7c3aed, #e879f9, #22d3ee, #7c3aed); background-size: 300% 100%; box-shadow: 0 0 12px rgba(192, 38, 211, .65); animation: psi-h2 6s linear infinite; }
-article.page .page__content strong { color: #5b21b6; text-shadow: 0 0 14px rgba(192, 38, 211, .35); }
-article.page .page__content a:hover { color: #c026d3; text-shadow: 0 0 12px rgba(192, 38, 211, .45); }
-article.page .yt__box { box-shadow: 0 0 0 2px rgba(192, 38, 211, .4), 0 8px 30px rgba(124, 58, 237, .4), 0 0 46px rgba(34, 211, 238, .25); }
-article.page .yt__lbl { background: linear-gradient(90deg, #5b21b6, #c026d3); }
-article.page .art-foto img { box-shadow: 0 0 0 2px rgba(192, 38, 211, .4), 0 10px 34px rgba(124, 58, 237, .4), 0 0 50px rgba(34, 211, 238, .22); }
-@media (prefers-reduced-motion: reduce) { article.page h2, article.page h2::after { animation: none; } }
+html body article.page h2 { color: #6d28d9 !important; background: linear-gradient(90deg, #5b21b6, #c026d3, #7c3aed, #0891b2, #5b21b6) !important; background-size: 300% 100%; -webkit-background-clip: text; background-clip: text; -webkit-text-fill-color: transparent !important; animation: psi-h2 9s linear infinite; }
+html body article.page h2::after { width: 5.5rem; height: 4px; background: linear-gradient(90deg, #7c3aed, #e879f9, #22d3ee, #7c3aed) !important; background-size: 300% 100%; box-shadow: 0 0 12px rgba(192, 38, 211, .65) !important; animation: psi-h2 6s linear infinite; }
+html body article.page .page__content strong { color: #5b21b6 !important; text-shadow: 0 0 14px rgba(192, 38, 211, .35) !important; }
+html body article.page .page__content a:hover { color: #c026d3 !important; text-shadow: 0 0 12px rgba(192, 38, 211, .45) !important; }
+html body article.page .yt__box { box-shadow: 0 0 0 2px rgba(192, 38, 211, .4), 0 8px 30px rgba(124, 58, 237, .4), 0 0 46px rgba(34, 211, 238, .25) !important; }
+html body article.page .yt__lbl { background: linear-gradient(90deg, #5b21b6, #c026d3) !important; }
+html body article.page .art-foto img { box-shadow: 0 0 0 2px rgba(192, 38, 211, .4), 0 10px 34px rgba(124, 58, 237, .4), 0 0 50px rgba(34, 211, 238, .22) !important; }
+@media (prefers-reduced-motion: reduce) { article.page h2, html body article.page h2::after { animation: none; } }
