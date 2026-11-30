@@ -15,7 +15,7 @@ tr: da_aggiornare
 tr_hash: 13m95h8
 ---
 
-<link rel="stylesheet" href="/assets/css/psichedelico.css?v=5">
+<link rel="stylesheet" href="/assets/css/psichedelico.css?v=6">
 <div class="psi-bg" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i></div>
 <script src="/assets/js/psichedelico.js?v=4" defer></script>
 <link rel="stylesheet" href="/assets/css/video-yt.css?v=2">
@@ -32,6 +32,8 @@ Before becoming Hendrix, Jimi was a backing guitarist on the American rhythm and
 
 ## A symbol of the counterculture?
 **Largely yes, with one caveat.** In January 1967 San Francisco held the Human Be-In, and over the summer more than a hundred thousand young people flocked to the Haight-Ashbury district: this was the **Summer of Love**, when hippie culture (peace, free love, rejection of war, psychedelic music) became a mass phenomenon. The **Monterey festival, on 16-18 June 1967**, is regarded as the informal opening of that summer, and it is where Hendrix introduced himself to American audiences. He was introduced by Brian Jones of the Rolling Stones, the show ended with his **guitar set on fire**, and his legend began that night.
+
+<figure class="art-foto"><img src="/assets/images/artisti/hendrix-summer-of-love.jpg" alt="Open-air concert in front of a huge crowd, in the atmosphere of the Summer of Love" loading="lazy"></figure>
 
 **The caveat:** Hendrix did not come out of the San Francisco scene. He was a Black musician raised in rhythm and blues who found fame by way of London. The "hippie" label was largely given to him by audiences and the press; his music, between blues, soul, rock and experimentation, is wider than any label.
 

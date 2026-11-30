@@ -13,7 +13,7 @@ categories:
   - Chitarristi
 ---
 
-<link rel="stylesheet" href="/assets/css/psichedelico.css?v=5">
+<link rel="stylesheet" href="/assets/css/psichedelico.css?v=6">
 <div class="psi-bg" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i></div>
 <script src="/assets/js/psichedelico.js?v=4" defer></script>
 <link rel="stylesheet" href="/assets/css/video-yt.css?v=2">
@@ -30,6 +30,8 @@ Prima di diventare Hendrix, Jimi è un chitarrista di accompagnamento nei circui
 
 ## Un simbolo della controcultura?
 **In gran parte sì, ma con una precisazione.** Nel gennaio 1967 a San Francisco si tiene lo Human Be-In, e in estate oltre centomila giovani arrivano nel quartiere di Haight-Ashbury: è il **Summer of Love**, il momento in cui la cultura hippie (pace, amore libero, rifiuto della guerra, musica psichedelica) diventa un fenomeno di massa. Il **festival di Monterey, il 16-18 giugno 1967**, viene considerato l'apertura informale di quell'estate, ed è lì che Hendrix si presenta al pubblico americano. Lo introduce Brian Jones dei Rolling Stones, lo spettacolo finisce con la **chitarra data alle fiamme** e la sua leggenda comincia da quella sera.
+
+<figure class="art-foto"><img src="/assets/images/artisti/hendrix-summer-of-love.jpg" alt="Concerto all'aperto davanti a una folla enorme, nell'atmosfera del Summer of Love" loading="lazy"></figure>
 
 **La precisazione:** Hendrix non nasce dalla scena di San Francisco. Era un musicista nero, cresciuto nel rhythm and blues, arrivato alla fama passando per Londra. L'etichetta "hippie" gli è stata in buona parte data dal pubblico e dalla stampa; la sua musica, tra blues, soul, rock e sperimentazione, è più larga di qualsiasi etichetta.
 
