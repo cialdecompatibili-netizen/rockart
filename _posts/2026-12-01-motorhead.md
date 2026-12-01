@@ -8,11 +8,11 @@ excerpt: "Chi sono i Motörhead: la band di Lemmy Kilmister, tra rock'n'roll, pu
 seo_title: "Motörhead"
 seo_description: "Chi sono i Motörhead: la band di Lemmy Kilmister, tra rock'n'roll, punk e metal, il basso distorto e i dischi da cui partire."
 header:
-  teaser: /assets/images/band/motorhead.webp
+  teaser: /assets/images/band/motorhead.jpg
 categories:
   - Band
 ---
-<figure class="art-foto"><img src="/assets/images/band/motorhead.webp" alt="Motörhead, illustrazione" loading="lazy"></figure>
+<figure class="art-foto"><img src="/assets/images/band/motorhead.jpg" alt="Motörhead" loading="lazy"></figure>
 
 I **Motörhead** nascono a **Londra** nel **1975** attorno a **Lemmy Kilmister**, voce e basso: una band che unisce **rock'n'roll**, **punk** e **heavy metal** con un suono veloce, sporco e senza compromessi.
 

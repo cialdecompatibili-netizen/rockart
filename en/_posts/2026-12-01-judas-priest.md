@@ -8,13 +8,13 @@ excerpt: "Who are Judas Priest: Rob Halford's Birmingham band, twin guitars, the
 seo_title: "Judas Priest"
 seo_description: "Who are Judas Priest: Rob Halford's Birmingham band, twin guitars, the leather-and-studs look and the records to start with."
 header:
-  teaser: /assets/images/band/judas-priest.webp
+  teaser: /assets/images/band/judas-priest.jpg
 categories:
   - Bands
 tr: tradotto
-tr_hash: 1788d3d
+tr_hash: 6qiduj
 ---
-<figure class="art-foto"><img src="/assets/images/band/judas-priest.webp" alt="Judas Priest, illustration" loading="lazy"></figure>
+<figure class="art-foto"><img src="/assets/images/band/judas-priest.jpg" alt="Judas Priest" loading="lazy"></figure>
 
 **Judas Priest** formed in **Birmingham** in **1969** and defined the sound and image of heavy metal: vocals by **Rob Halford**, guitars by **Glenn Tipton** and **K.K. Downing**.
 

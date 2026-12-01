@@ -8,11 +8,11 @@ excerpt: "Chi sono i Metallica: la band di Los Angeles del thrash metal, i riff 
 seo_title: "Metallica"
 seo_description: "Chi sono i Metallica: la band di Los Angeles del thrash metal, i riff di James Hetfield e i dischi da cui partire."
 header:
-  teaser: /assets/images/band/metallica.webp
+  teaser: /assets/images/band/metallica.jpg
 categories:
   - Band
 ---
-<figure class="art-foto"><img src="/assets/images/band/metallica.webp" alt="Metallica, illustrazione" loading="lazy"></figure>
+<figure class="art-foto"><img src="/assets/images/band/metallica.jpg" alt="Metallica" loading="lazy"></figure>
 
 I **Metallica** nascono a **Los Angeles** nel **1981** per iniziativa di **James Hetfield** (voce e chitarra) e **Lars Ulrich** (batteria), e sono tra le band più importanti del **thrash metal** e del metal in generale.
 

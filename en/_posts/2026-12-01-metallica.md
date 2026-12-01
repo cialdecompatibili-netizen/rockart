@@ -8,13 +8,13 @@ excerpt: "Who are Metallica: the Los Angeles thrash metal band, James Hetfield's
 seo_title: "Metallica"
 seo_description: "Who are Metallica: the Los Angeles thrash metal band, James Hetfield's riffs and the records to start with."
 header:
-  teaser: /assets/images/band/metallica.webp
+  teaser: /assets/images/band/metallica.jpg
 categories:
   - Bands
 tr: tradotto
-tr_hash: 1a4a5gl
+tr_hash: 12sfx5j
 ---
-<figure class="art-foto"><img src="/assets/images/band/metallica.webp" alt="Metallica, illustration" loading="lazy"></figure>
+<figure class="art-foto"><img src="/assets/images/band/metallica.jpg" alt="Metallica" loading="lazy"></figure>
 
 **Metallica** formed in **Los Angeles** in **1981** around **James Hetfield** (vocals and guitar) and **Lars Ulrich** (drums), and are among the most important bands in **thrash metal** and metal as a whole.
 

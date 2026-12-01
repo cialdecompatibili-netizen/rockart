@@ -8,11 +8,11 @@ excerpt: "Chi sono i Black Sabbath: la band di Birmingham che ha inventato l'hea
 seo_title: "Black Sabbath"
 seo_description: "Chi sono i Black Sabbath: la band di Birmingham che ha inventato l'heavy metal, il suono cupo di Tony Iommi e i dischi da cui partire."
 header:
-  teaser: /assets/images/band/black-sabbath.webp
+  teaser: /assets/images/band/black-sabbath.jpg
 categories:
   - Band
 ---
-<figure class="art-foto"><img src="/assets/images/band/black-sabbath.webp" alt="Black Sabbath, illustrazione" loading="lazy"></figure>
+<figure class="art-foto"><img src="/assets/images/band/black-sabbath.jpg" alt="Black Sabbath" loading="lazy"></figure>
 
 **Black Sabbath** sono una band di **Birmingham** (Inghilterra) nata nel **1968**, considerata la culla dell'**heavy metal**: **Ozzy Osbourne** (voce), **Tony Iommi** (chitarra), **Geezer Butler** (basso) e **Bill Ward** (batteria).
 

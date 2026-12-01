@@ -8,11 +8,11 @@ excerpt: "Chi sono i Cannibal Corpse: la band americana di death metal brutale, 
 seo_title: "Cannibal Corpse"
 seo_description: "Chi sono i Cannibal Corpse: la band americana di death metal brutale, voce gutturale, velocità e i dischi da cui partire."
 header:
-  teaser: /assets/images/band/cannibal-corpse.webp
+  teaser: /assets/images/band/cannibal-corpse.jpg
 categories:
   - Band
 ---
-<figure class="art-foto"><img src="/assets/images/band/cannibal-corpse.webp" alt="Cannibal Corpse, illustrazione" loading="lazy"></figure>
+<figure class="art-foto"><img src="/assets/images/band/cannibal-corpse.jpg" alt="Cannibal Corpse" loading="lazy"></figure>
 
 I **Cannibal Corpse** nascono a **Buffalo** (New York) nel **1988** e sono uno dei nomi più noti del **death metal** brutale, con il cantante **George "Corpsegrinder" Fisher** dal 1995.
 

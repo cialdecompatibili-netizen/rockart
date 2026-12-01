@@ -8,13 +8,13 @@ excerpt: "Who are Motörhead: Lemmy Kilmister's band, between rock'n'roll, punk 
 seo_title: "Motörhead"
 seo_description: "Who are Motörhead: Lemmy Kilmister's band, between rock'n'roll, punk and metal, distorted bass and the records to start with."
 header:
-  teaser: /assets/images/band/motorhead.webp
+  teaser: /assets/images/band/motorhead.jpg
 categories:
   - Bands
 tr: tradotto
-tr_hash: 1skedbu
+tr_hash: 1g9ofos
 ---
-<figure class="art-foto"><img src="/assets/images/band/motorhead.webp" alt="Motörhead, illustration" loading="lazy"></figure>
+<figure class="art-foto"><img src="/assets/images/band/motorhead.jpg" alt="Motörhead" loading="lazy"></figure>
 
 **Motörhead** formed in **London** in **1975** around **Lemmy Kilmister**, vocals and bass: a band blending **rock'n'roll**, **punk** and **heavy metal** into a fast, dirty, uncompromising sound.
 

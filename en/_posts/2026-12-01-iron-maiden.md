@@ -8,13 +8,13 @@ excerpt: "Who are Iron Maiden: the London band of the New Wave of British Heavy 
 seo_title: "Iron Maiden"
 seo_description: "Who are Iron Maiden: the London band of the New Wave of British Heavy Metal, twin guitars, Steve Harris's bass and the records to start with."
 header:
-  teaser: /assets/images/band/iron-maiden.webp
+  teaser: /assets/images/band/iron-maiden.jpg
 categories:
   - Bands
 tr: tradotto
-tr_hash: tg16wb
+tr_hash: 7j055p
 ---
-<figure class="art-foto"><img src="/assets/images/band/iron-maiden.webp" alt="Iron Maiden, illustration" loading="lazy"></figure>
+<figure class="art-foto"><img src="/assets/images/band/iron-maiden.jpg" alt="Iron Maiden" loading="lazy"></figure>
 
 **Iron Maiden** formed in **London** in **1975** around bassist **Steve Harris** and are a leading name of the **New Wave of British Heavy Metal**, with singer **Bruce Dickinson** since 1981.
 

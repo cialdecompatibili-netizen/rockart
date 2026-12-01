@@ -8,11 +8,11 @@ excerpt: "Chi sono gli Iron Maiden: la band londinese della New Wave of British 
 seo_title: "Iron Maiden"
 seo_description: "Chi sono gli Iron Maiden: la band londinese della New Wave of British Heavy Metal, le doppie chitarre, il basso di Steve Harris e i dischi da cui partire."
 header:
-  teaser: /assets/images/band/iron-maiden.webp
+  teaser: /assets/images/band/iron-maiden.jpg
 categories:
   - Band
 ---
-<figure class="art-foto"><img src="/assets/images/band/iron-maiden.webp" alt="Iron Maiden, illustrazione" loading="lazy"></figure>
+<figure class="art-foto"><img src="/assets/images/band/iron-maiden.jpg" alt="Iron Maiden" loading="lazy"></figure>
 
 Gli **Iron Maiden** nascono a **Londra** nel **1975** per iniziativa del bassista **Steve Harris** e sono tra i nomi principali della **New Wave of British Heavy Metal**, con il cantante **Bruce Dickinson** dal 1981.
 

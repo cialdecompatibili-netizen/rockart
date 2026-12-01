@@ -8,11 +8,11 @@ excerpt: "Chi sono i Judas Priest: la band di Birmingham di Rob Halford, le dopp
 seo_title: "Judas Priest"
 seo_description: "Chi sono i Judas Priest: la band di Birmingham di Rob Halford, le doppie chitarre, l'estetica in pelle e borchie e i dischi da cui partire."
 header:
-  teaser: /assets/images/band/judas-priest.webp
+  teaser: /assets/images/band/judas-priest.jpg
 categories:
   - Band
 ---
-<figure class="art-foto"><img src="/assets/images/band/judas-priest.webp" alt="Judas Priest, illustrazione" loading="lazy"></figure>
+<figure class="art-foto"><img src="/assets/images/band/judas-priest.jpg" alt="Judas Priest" loading="lazy"></figure>
 
 I **Judas Priest** nascono a **Birmingham** nel **1969** e hanno definito il suono e l'immagine dell'heavy metal: voce di **Rob Halford**, chitarre di **Glenn Tipton** e **K.K. Downing**.
 

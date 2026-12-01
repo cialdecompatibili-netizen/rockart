@@ -8,13 +8,13 @@ excerpt: "Who are Cannibal Corpse: the American brutal death metal band, guttura
 seo_title: "Cannibal Corpse"
 seo_description: "Who are Cannibal Corpse: the American brutal death metal band, guttural vocals, speed and the records to start with."
 header:
-  teaser: /assets/images/band/cannibal-corpse.webp
+  teaser: /assets/images/band/cannibal-corpse.jpg
 categories:
   - Bands
 tr: tradotto
-tr_hash: 3kexl4
+tr_hash: 1wxov96
 ---
-<figure class="art-foto"><img src="/assets/images/band/cannibal-corpse.webp" alt="Cannibal Corpse, illustration" loading="lazy"></figure>
+<figure class="art-foto"><img src="/assets/images/band/cannibal-corpse.jpg" alt="Cannibal Corpse" loading="lazy"></figure>
 
 **Cannibal Corpse** formed in **Buffalo** (New York) in **1988** and are one of the best-known names in brutal **death metal**, with singer **George "Corpsegrinder" Fisher** since 1995.
 
