@@ -24,6 +24,11 @@ categories:
 ## La storia
 L'omonimo ***Black Sabbath*** (**1970**) e ***Paranoid*** (**1970**) fissano il suono che ispirerà doom, thrash e death metal. Gli anni seguenti portano dischi più sperimentali e cambi di formazione, ma il loro stile resta il punto di partenza di tutto il metal.
 
+<link rel="stylesheet" href="/assets/css/video-yt.css?v=2">
+<script src="/assets/js/video-yt.js?v=2" defer></script>
+
+<figure class="yt" data-id="cen1SvpTsYk" data-title="Dal vivo: Black Sabbath"></figure>
+
 ## Dischi da ascoltare
 - ***Black Sabbath*** (1970): il primo disco, l'atmosfera nasce qui.
 - ***Paranoid*** (1970): il più famoso, con Iron Man e Paranoid.

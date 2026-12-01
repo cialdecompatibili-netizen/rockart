@@ -24,6 +24,11 @@ I **Cannibal Corpse** nascono a **Buffalo** (New York) nel **1988** e sono uno d
 ## La storia
 Con ***Butchered at Birth*** (**1991**), ***Tomb of the Mutilated*** (**1992**) e ***The Bleeding*** (**1994**) diventano un riferimento del genere, con uno stile riconoscibile e coerente nel tempo.
 
+<link rel="stylesheet" href="/assets/css/video-yt.css?v=2">
+<script src="/assets/js/video-yt.js?v=2" defer></script>
+
+<figure class="yt" data-id="AKAGz4IFYxk" data-title="Dal vivo: Cannibal Corpse"></figure>
+
 ## Dischi da ascoltare
 - ***Butchered at Birth*** (1991): brutale e diretto.
 - ***Tomb of the Mutilated*** (1992): il disco più noto.

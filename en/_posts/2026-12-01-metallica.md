@@ -12,7 +12,7 @@ header:
 categories:
   - Bands
 tr: tradotto
-tr_hash: 12sfx5j
+tr_hash: s84hzk
 ---
 <figure class="art-foto"><img src="/assets/images/band/metallica.jpg" alt="Metallica" loading="lazy"></figure>
 
@@ -25,6 +25,11 @@ tr_hash: 12sfx5j
 
 ## The story
 With ***Kill 'Em All*** (**1983**), ***Ride the Lightning*** (**1984**) and ***Master of Puppets*** (**1986**) they built the sound of thrash. The self-titled ***Metallica*** (**1991**), the "Black Album", brought them to the mainstream.
+
+<link rel="stylesheet" href="/assets/css/video-yt.css?v=2">
+<script src="/assets/js/video-yt.js?v=2" defer></script>
+
+<figure class="yt" data-id="mJje9Xpp5GE" data-title="Live: Metallica"></figure>
 
 ## Records to hear
 - ***Kill 'Em All*** (1983): the debut, raw and fast thrash.

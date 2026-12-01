@@ -12,7 +12,7 @@ header:
 categories:
   - Bands
 tr: tradotto
-tr_hash: 7j055p
+tr_hash: 8ev5wk
 ---
 <figure class="art-foto"><img src="/assets/images/band/iron-maiden.jpg" alt="Iron Maiden" loading="lazy"></figure>
 
@@ -25,6 +25,11 @@ tr_hash: 7j055p
 
 ## The story
 ***The Number of the Beast*** (**1982**) took them worldwide. In the eighties they released a run of records that remain a reference for classic heavy metal, and they have kept playing live around the world ever since.
+
+<link rel="stylesheet" href="/assets/css/video-yt.css?v=2">
+<script src="/assets/js/video-yt.js?v=2" defer></script>
+
+<figure class="yt" data-id="xqUa5SbLU_c" data-title="Live: Iron Maiden"></figure>
 
 ## Records to hear
 - ***Iron Maiden*** (1980): the debut, still close to punk.

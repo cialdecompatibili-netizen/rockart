@@ -12,7 +12,7 @@ header:
 categories:
   - Bands
 tr: tradotto
-tr_hash: 1g9ofos
+tr_hash: 1tmx8qh
 ---
 <figure class="art-foto"><img src="/assets/images/band/motorhead.jpg" alt="Motörhead" loading="lazy"></figure>
 
@@ -25,6 +25,11 @@ tr_hash: 1g9ofos
 
 ## The story
 With ***Overkill*** (**1979**), ***Bomber*** (**1979**) and ***Ace of Spades*** (**1980**) they became a reference for punk and metal. The live ***No Sleep 'til Hammersmith*** (**1981**) is considered one of rock's best live albums.
+
+<link rel="stylesheet" href="/assets/css/video-yt.css?v=2">
+<script src="/assets/js/video-yt.js?v=2" defer></script>
+
+<figure class="yt" data-id="lhl-e-2vseo" data-title="Live: Motörhead"></figure>
 
 ## Records to hear
 - ***Overkill*** (1979): the Motörhead sound at full throttle.

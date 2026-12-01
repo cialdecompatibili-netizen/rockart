@@ -24,6 +24,11 @@ I **Metallica** nascono a **Los Angeles** nel **1981** per iniziativa di **James
 ## La storia
 Con ***Kill 'Em All*** (**1983**), ***Ride the Lightning*** (**1984**) e ***Master of Puppets*** (**1986**) costruiscono il suono del thrash. Il disco omonimo ***Metallica*** (**1991**), il "Black Album", li porta al grande pubblico.
 
+<link rel="stylesheet" href="/assets/css/video-yt.css?v=2">
+<script src="/assets/js/video-yt.js?v=2" defer></script>
+
+<figure class="yt" data-id="mJje9Xpp5GE" data-title="Dal vivo: Metallica"></figure>
+
 ## Dischi da ascoltare
 - ***Kill 'Em All*** (1983): il debutto, thrash crudo e veloce.
 - ***Master of Puppets*** (1986): il vertice del thrash metal.

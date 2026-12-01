@@ -12,7 +12,7 @@ header:
 categories:
   - Bands
 tr: tradotto
-tr_hash: 1wxov96
+tr_hash: kw7vs0
 ---
 <figure class="art-foto"><img src="/assets/images/band/cannibal-corpse.jpg" alt="Cannibal Corpse" loading="lazy"></figure>
 
@@ -25,6 +25,11 @@ tr_hash: 1wxov96
 
 ## The story
 With ***Butchered at Birth*** (**1991**), ***Tomb of the Mutilated*** (**1992**) and ***The Bleeding*** (**1994**) they became a reference for the genre, with a recognizable style that stays consistent over time.
+
+<link rel="stylesheet" href="/assets/css/video-yt.css?v=2">
+<script src="/assets/js/video-yt.js?v=2" defer></script>
+
+<figure class="yt" data-id="AKAGz4IFYxk" data-title="Live: Cannibal Corpse"></figure>
 
 ## Records to hear
 - ***Butchered at Birth*** (1991): brutal and direct.

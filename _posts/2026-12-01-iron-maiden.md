@@ -24,6 +24,11 @@ Gli **Iron Maiden** nascono a **Londra** nel **1975** per iniziativa del bassist
 ## La storia
 Con ***The Number of the Beast*** (**1982**) arrivano al successo mondiale. Negli anni ottanta pubblicano una serie di dischi che sono ancora un riferimento dell'heavy metal classico, e da allora continuano a suonare dal vivo in tutto il mondo.
 
+<link rel="stylesheet" href="/assets/css/video-yt.css?v=2">
+<script src="/assets/js/video-yt.js?v=2" defer></script>
+
+<figure class="yt" data-id="xqUa5SbLU_c" data-title="Dal vivo: Iron Maiden"></figure>
+
 ## Dischi da ascoltare
 - ***Iron Maiden*** (1980): il debutto, ancora vicino al punk.
 - ***The Number of the Beast*** (1982): il disco della consacrazione.

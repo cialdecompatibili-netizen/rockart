@@ -24,6 +24,11 @@ I **Motörhead** nascono a **Londra** nel **1975** attorno a **Lemmy Kilmister**
 ## La storia
 Con ***Overkill*** (**1979**), ***Bomber*** (**1979**) e ***Ace of Spades*** (**1980**) diventano un riferimento per punk e metal. Il live ***No Sleep 'til Hammersmith*** (**1981**) è considerato uno dei migliori album dal vivo del rock.
 
+<link rel="stylesheet" href="/assets/css/video-yt.css?v=2">
+<script src="/assets/js/video-yt.js?v=2" defer></script>
+
+<figure class="yt" data-id="lhl-e-2vseo" data-title="Dal vivo: Motörhead"></figure>
+
 ## Dischi da ascoltare
 - ***Overkill*** (1979): il suono Motörhead al massimo.
 - ***Ace of Spades*** (1980): il disco più famoso, con il brano omonimo.

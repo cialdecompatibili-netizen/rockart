@@ -12,7 +12,7 @@ header:
 categories:
   - Bands
 tr: tradotto
-tr_hash: aynth5
+tr_hash: 7wcm7f
 ---
 <figure class="art-foto"><img src="/assets/images/band/black-sabbath.jpg" alt="Black Sabbath" loading="lazy"></figure>
 
@@ -25,6 +25,11 @@ tr_hash: aynth5
 
 ## The story
 The self-titled ***Black Sabbath*** (**1970**) and ***Paranoid*** (**1970**) set the sound that would inspire doom, thrash and death metal. Later years brought more experimental records and line-up changes, but their style remains the starting point of all metal.
+
+<link rel="stylesheet" href="/assets/css/video-yt.css?v=2">
+<script src="/assets/js/video-yt.js?v=2" defer></script>
+
+<figure class="yt" data-id="cen1SvpTsYk" data-title="Live: Black Sabbath"></figure>
 
 ## Records to hear
 - ***Black Sabbath*** (1970): the first record, where the atmosphere is born.
