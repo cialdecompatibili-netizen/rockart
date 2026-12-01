@@ -11,8 +11,8 @@ header:
   teaser: /assets/images/artisti/tony-iommi.jpg
 categories:
   - Guitarists
-tr: da_aggiornare
-tr_hash: 1dwuckf
+tr: tradotto
+tr_hash: 1tezrco
 ---
 
 <figure class="art-foto"><img src="/assets/images/artisti/tony-iommi.jpg" alt="Tony Iommi with his guitar" loading="lazy"></figure>

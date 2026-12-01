@@ -11,6 +11,8 @@ header:
   teaser: /assets/images/artisti/leonard-cohen.jpg
 categories:
   - Singers
+tr: tradotto
+tr_hash: 1qo6gtw
 ---
 <figure class="art-foto"><img src="/assets/images/artisti/leonard-cohen.jpg" alt="Leonard Cohen" loading="lazy"></figure>
 

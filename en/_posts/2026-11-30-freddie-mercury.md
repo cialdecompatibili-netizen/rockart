@@ -11,8 +11,8 @@ header:
   teaser: /assets/images/artisti/freddie-mercury.jpg
 categories:
   - Singers
-tr: da_aggiornare
-tr_hash: umaokb
+tr: tradotto
+tr_hash: 1uzyamh
 ---
 
 <figure class="art-foto"><img src="/assets/images/artisti/freddie-mercury.jpg" alt="Freddie Mercury live" loading="lazy"></figure>

@@ -11,6 +11,8 @@ header:
   teaser: /assets/images/artisti/patti-smith.jpg
 categories:
   - Singers
+tr: tradotto
+tr_hash: d39up1
 ---
 <figure class="art-foto"><img src="/assets/images/artisti/patti-smith.jpg" alt="Patti Smith" loading="lazy"></figure>
 

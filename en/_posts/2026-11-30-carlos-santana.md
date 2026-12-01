@@ -11,6 +11,8 @@ header:
   teaser: /assets/images/artisti/carlos-santana.jpg
 categories:
   - Guitarists
+tr: tradotto
+tr_hash: 1xl1ats
 ---
 <figure class="art-foto"><img src="/assets/images/artisti/carlos-santana.jpg" alt="Carlos Santana" loading="lazy"></figure>
 

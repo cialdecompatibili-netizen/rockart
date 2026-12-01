@@ -11,6 +11,8 @@ header:
   teaser: /assets/images/artisti/kirk-hammett.jpg
 categories:
   - Guitarists
+tr: tradotto
+tr_hash: ftydhe
 ---
 <figure class="art-foto"><img src="/assets/images/artisti/kirk-hammett.jpg" alt="Kirk Hammett" loading="lazy"></figure>
 

@@ -11,6 +11,8 @@ header:
   teaser: /assets/images/artisti/jeff-buckley.jpg
 categories:
   - Singers
+tr: tradotto
+tr_hash: y8t8fy
 ---
 <link rel="stylesheet" href="/assets/css/video-yt.css?v=2">
 <script src="/assets/js/video-yt.js?v=2" defer></script>

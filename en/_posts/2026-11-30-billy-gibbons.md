@@ -11,6 +11,8 @@ header:
   teaser: /assets/images/artisti/billy-gibbons.jpg
 categories:
   - Guitarists
+tr: tradotto
+tr_hash: nh8j4n
 ---
 <link rel="stylesheet" href="/assets/css/video-yt.css?v=2">
 <script src="/assets/js/video-yt.js?v=2" defer></script>

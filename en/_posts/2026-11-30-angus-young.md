@@ -11,8 +11,8 @@ header:
   teaser: /assets/images/artisti/angus-young.jpg
 categories:
   - Guitarists
-tr: da_aggiornare
-tr_hash: etsvry
+tr: tradotto
+tr_hash: hhmrpe
 ---
 
 <figure class="art-foto"><img src="/assets/images/artisti/angus-young.jpg" alt="Angus Young with his guitar" loading="lazy"></figure>

@@ -9,8 +9,8 @@ seo_title: "James Jamerson"
 seo_description: "James Jamerson: who he is, the bassist of the Funk Brothers and Motown, My Girl, What's Going On and the songs to hear."
 categories:
   - Bassists
-tr: da_aggiornare
-tr_hash: ls06a3
+tr: tradotto
+tr_hash: 1j2tl99
 header:
   teaser: /assets/images/guide/jamerson-basso-vintage.webp
 ---

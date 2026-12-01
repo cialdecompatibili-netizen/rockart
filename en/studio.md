@@ -10,6 +10,7 @@ author_profile: false
 toc: false
 seo_title: "Recording studio in Fonte Nuova (Rome)"
 seo_description: "Recording studio in Fonte Nuova, near Rome: isolated rooms, band and vocal recording, mixing, mastering, production, podcasts and voice over."
+tr_hash: lnlflr
 ---
 At Rock Art, besides the shop and the courses, there is a large **recording studio** with **isolated rooms** and rooms where lessons are also taught. You record without noise and without instruments bleeding into each other, and you can hear the difference.
 

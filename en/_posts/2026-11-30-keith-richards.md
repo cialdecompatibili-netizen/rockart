@@ -11,6 +11,8 @@ header:
   teaser: /assets/images/artisti/keith-richards.jpg
 categories:
   - Guitarists
+tr: tradotto
+tr_hash: 8gjfd7
 ---
 <figure class="art-foto"><img src="/assets/images/artisti/keith-richards.jpg" alt="Keith Richards" loading="lazy"></figure>
 

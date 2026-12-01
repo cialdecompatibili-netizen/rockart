@@ -11,8 +11,8 @@ header:
   teaser: /assets/images/artisti/stevie-ray-vaughan.jpg
 categories:
   - Guitarists
-tr: da_aggiornare
-tr_hash: 1wgr7r2
+tr: tradotto
+tr_hash: 1m6w0px
 ---
 
 <figure class="art-foto"><img src="/assets/images/artisti/stevie-ray-vaughan.jpg" alt="Stevie Ray Vaughan with his guitar" loading="lazy"></figure>

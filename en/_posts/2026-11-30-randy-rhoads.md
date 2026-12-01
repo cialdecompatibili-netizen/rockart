@@ -11,6 +11,8 @@ header:
   teaser: /assets/images/artisti/randy-rhoads.jpg
 categories:
   - Guitarists
+tr: tradotto
+tr_hash: 1snc10k
 ---
 <figure class="art-foto"><img src="/assets/images/artisti/randy-rhoads.jpg" alt="Randy Rhoads" loading="lazy"></figure>
 

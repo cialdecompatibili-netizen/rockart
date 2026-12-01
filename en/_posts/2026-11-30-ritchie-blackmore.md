@@ -11,6 +11,8 @@ header:
   teaser: /assets/images/artisti/ritchie-blackmore.jpg
 categories:
   - Guitarists
+tr: tradotto
+tr_hash: g56z33
 ---
 <figure class="art-foto"><img src="/assets/images/artisti/ritchie-blackmore.jpg" alt="Ritchie Blackmore" loading="lazy"></figure>
 

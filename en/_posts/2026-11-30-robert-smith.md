@@ -11,6 +11,8 @@ header:
   teaser: /assets/images/artisti/robert-smith.jpg
 categories:
   - Singers
+tr: tradotto
+tr_hash: l7i4ef
 ---
 <link rel="stylesheet" href="/assets/css/video-yt.css?v=2">
 <script src="/assets/js/video-yt.js?v=2" defer></script>

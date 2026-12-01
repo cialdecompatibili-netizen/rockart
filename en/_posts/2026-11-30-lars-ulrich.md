@@ -11,6 +11,8 @@ header:
   teaser: /assets/images/artisti/lars-ulrich.jpg
 categories:
   - Drummers
+tr: tradotto
+tr_hash: lgxzyj
 ---
 <link rel="stylesheet" href="/assets/css/video-yt.css?v=2">
 <script src="/assets/js/video-yt.js?v=2" defer></script>

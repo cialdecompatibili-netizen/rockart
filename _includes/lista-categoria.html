@@ -22,7 +22,7 @@ NON toccare: gli attributi data-pg* abilitano la paginazione del sito (assets/js
 {%- endif -%}
 {%- assign posts_l = site.posts | where: "lang", page.lang -%}
 {%- comment -%}Categorie di artisti: ordine alfabetico per titolo (le altre per data).{%- endcomment -%}
-{%- assign artisti_cat = "Bassisti,Batteristi,Chitarristi,Cantanti" | split: "," -%}
+{%- assign artisti_cat = "Band,Bassisti,Batteristi,Chitarristi,Cantanti" | split: "," -%}
 {%- if artisti_cat contains cat_nome -%}{%- assign posts_l = posts_l | sort_natural: "title" -%}{%- endif -%}
 {%- assign cdat_all = site.data.i18n[L].categorie | default: site.data.categorie -%}
 {%- assign cdata = cdat_all | where: "nome", cat_nome | first -%}

@@ -11,6 +11,8 @@ header:
   teaser: /assets/images/artisti/mark-knopfler.jpg
 categories:
   - Guitarists
+tr: tradotto
+tr_hash: 1gitetk
 ---
 <figure class="art-foto"><img src="/assets/images/artisti/mark-knopfler.jpg" alt="Mark Knopfler" loading="lazy"></figure>
 

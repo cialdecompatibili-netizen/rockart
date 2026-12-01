@@ -11,8 +11,8 @@ header:
   teaser: /assets/images/artisti/david-gilmour.jpg
 categories:
   - Guitarists
-tr: da_aggiornare
-tr_hash: 106abzj
+tr: tradotto
+tr_hash: j8fj7u
 ---
 
 <figure class="art-foto"><img src="/assets/images/artisti/david-gilmour.jpg" alt="David Gilmour with his guitar" loading="lazy"></figure>

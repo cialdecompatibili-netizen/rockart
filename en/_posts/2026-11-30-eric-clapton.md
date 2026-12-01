@@ -11,8 +11,8 @@ header:
   teaser: /assets/images/artisti/eric-clapton.jpg
 categories:
   - Guitarists
-tr: da_aggiornare
-tr_hash: 1fxronv
+tr: tradotto
+tr_hash: 1urmpv
 ---
 
 <figure class="art-foto"><img src="/assets/images/artisti/eric-clapton.jpg" alt="Eric Clapton with his guitar" loading="lazy"></figure>
